@@ -1,0 +1,1172 @@
+{
+ "genere_a": "2026-12-05T09:14:04+00:00",
+ "version_modele": "v0.1.0",
+ "historique_sha256": "6a09285837a17b33",
+ "sources": [
+  {
+   "nom": "openfootball",
+   "usage": "historique des résultats et calendrier",
+   "licence": "domaine public (CC0)",
+   "url": "https://github.com/openfootball"
+  },
+  {
+   "nom": "Wikipédia",
+   "usage": "résultats de la saison en cours ; jours, heures et stades des matchs (pages de saison des clubs)",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://en.wikipedia.org/"
+  }
+ ],
+ "limites": [
+  "Prévisions expérimentales, calculées à partir des scores passés seulement : ni blessures, ni compositions, ni actualité.",
+  "Une probabilité n'est pas une promesse : un résultat annoncé à 60 % ne se produit pas dans 4 cas sur 10.",
+  "Le jour et l'heure d'un match ne sont affichés que s'ils sont confirmés par la page de saison d'un des deux clubs ; sinon l'application annonce seulement le week-end.",
+  "Le relevé des résultats peut avoir quelques matchs de retard.",
+  "Le moteur ne publie ni cote ni conseil de pari."
+ ],
+ "essai_historique": {
+  "domicile_gagne": 0.4389,
+  "saisons": [
+   "2019-20",
+   "2025-26"
+  ],
+  "matchs": 7657,
+  "favori_juste": 0.5219,
+  "score_exact": 0.125,
+  "rps": {
+   "moteur": 0.2029,
+   "frequences": 0.2303,
+   "elo": 0.2048
+  },
+  "par_competition": [
+   {
+    "competition": "Premier League",
+    "matchs": 2660,
+    "moteur": 0.203,
+    "frequences": 0.2336,
+    "elo": 0.2052
+   },
+   {
+    "competition": "Liga",
+    "matchs": 2660,
+    "moteur": 0.1983,
+    "frequences": 0.225,
+    "elo": 0.1993
+   },
+   {
+    "competition": "Ligue 1",
+    "matchs": 2337,
+    "moteur": 0.2079,
+    "frequences": 0.2325,
+    "elo": 0.2107
+   }
+  ],
+  "calibration": [
+   {
+    "tranche": "0-10 %",
+    "cas": 456,
+    "annonce": 0.0755,
+    "observe": 0.0768,
+    "dans_intervalle": true
+   },
+   {
+    "tranche": "10-20 %",
+    "cas": 2801,
+    "annonce": 0.1611,
+    "observe": 0.1485,
+    "dans_intervalle": true
+   },
+   {
+    "tranche": "20-30 %",
+    "cas": 9160,
+    "annonce": 0.2536,
+    "observe": 0.252,
+    "dans_intervalle": true
+   },
+   {
+    "tranche": "30-40 %",
+    "cas": 4223,
+    "annonce": 0.3426,
+    "observe": 0.3367,
+    "dans_intervalle": true
+   },
+   {
+    "tranche": "40-50 %",
+    "cas": 2862,
+    "annonce": 0.4478,
+    "observe": 0.4528,
+    "dans_intervalle": true
+   },
+   {
+    "tranche": "50-60 %",
+    "cas": 1863,
+    "annonce": 0.546,
+    "observe": 0.5507,
+    "dans_intervalle": true
+   },
+   {
+    "tranche": "60-70 %",
+    "cas": 1034,
+    "annonce": 0.6435,
+    "observe": 0.6896,
+    "dans_intervalle": false
+   },
+   {
+    "tranche": "70-80 %",
+    "cas": 439,
+    "annonce": 0.7433,
+    "observe": 0.7494,
+    "dans_intervalle": true
+   },
+   {
+    "tranche": "80-90 %",
+    "cas": 129,
+    "annonce": 0.8346,
+    "observe": 0.8372,
+    "dans_intervalle": true
+   },
+   {
+    "tranche": "90-100 %",
+    "cas": 4,
+    "annonce": 0.9209,
+    "observe": 1.0,
+    "dans_intervalle": true
+   }
+  ]
+ },
+ "direct": {
+  "matchs": 49,
+  "favori_juste": 24,
+  "rps_moyen": 0.2199,
+  "lignes": [
+   {
+    "id": "LIGA:2026-27:deportivo-alaves:espanyol-barcelona",
+    "jour": "2026-12-06",
+    "date_confirmee": true,
+    "competition": "LIGA",
+    "domicile": "Alavés",
+    "exterieur": "Espanyol Barcelone",
+    "p": [
+     0.4454,
+     0.2901,
+     0.2644
+    ],
+    "score": [
+     2,
+     2
+    ],
+    "issue": 1,
+    "favori_juste": false,
+    "rps": 0.1342,
+    "publie_a": "2026-12-04T02:05:04+00:00"
+   },
+   {
+    "id": "L1:2026-27:toulouse:paris-saint-germain",
+    "jour": "2026-12-04",
+    "date_confirmee": true,
+    "competition": "L1",
+    "domicile": "Toulouse",
+    "exterieur": "Paris Saint-Germain",
+    "p": [
+     0.2155,
+     0.2347,
+     0.5498
+    ],
+    "score": [
+     0,
+     2
+    ],
+    "issue": 2,
+    "favori_juste": true,
+    "rps": 0.1246,
+    "publie_a": "2026-12-04T02:05:04+00:00"
+   },
+   {
+    "id": "PL:2026-27:tottenham-hotspur:fulham",
+    "jour": "2026-12-03",
+    "date_confirmee": true,
+    "competition": "PL",
+    "domicile": "Tottenham",
+    "exterieur": "Fulham",
+    "p": [
+     0.4126,
+     0.2827,
+     0.3047
+    ],
+    "score": [
+     1,
+     1
+    ],
+    "issue": 1,
+    "favori_juste": false,
+    "rps": 0.1315,
+    "publie_a": "2026-12-02T00:00:05+00:00"
+   },
+   {
+    "id": "PL:2026-27:aston-villa:everton",
+    "jour": "2026-12-02",
+    "date_confirmee": true,
+    "competition": "PL",
+    "domicile": "Aston Villa",
+    "exterieur": "Everton",
+    "p": [
+     0.4744,
+     0.2687,
+     0.2568
+    ],
+    "score": [
+     2,
+     1
+    ],
+    "issue": 0,
+    "favori_juste": true,
+    "rps": 0.1711,
+    "publie_a": "2026-12-02T00:00:05+00:00"
+   },
+   {
+    "id": "PL:2026-27:bournemouth:brighton-and-hove-albion",
+    "jour": "2026-12-02",
+    "date_confirmee": true,
+    "competition": "PL",
+    "domicile": "Bournemouth",
+    "exterieur": "Brighton",
+    "p": [
+     0.4008,
+     0.2644,
+     0.3348
+    ],
+    "score": [
+     0,
+     0
+    ],
+    "issue": 1,
+    "favori_juste": false,
+    "rps": 0.1364,
+    "publie_a": "2026-12-02T00:00:05+00:00"
+   },
+   {
+    "id": "PL:2026-27:brentford:arsenal",
+    "jour": "2026-12-02",
+    "date_confirmee": true,
+    "competition": "PL",
+    "domicile": "Brentford",
+    "exterieur": "Arsenal",
+    "p": [
+     0.276,
+     0.2766,
+     0.4474
+    ],
+    "score": [
+     1,
+     1
+    ],
+    "issue": 1,
+    "favori_juste": false,
+    "rps": 0.1382,
+    "publie_a": "2026-12-02T00:00:05+00:00"
+   },
+   {
+    "id": "PL:2026-27:chelsea:crystal-palace",
+    "jour": "2026-12-02",
+    "date_confirmee": true,
+    "competition": "PL",
+    "domicile": "Chelsea",
+    "exterieur": "Crystal Palace",
+    "p": [
+     0.5933,
+     0.2134,
+     0.1934
+    ],
+    "score": [
+     2,
+     1
+    ],
+    "issue": 0,
+    "favori_juste": true,
+    "rps": 0.1014,
+    "publie_a": "2026-12-02T00:00:05+00:00"
+   },
+   {
+    "id": "PL:2026-27:hull-city:nottingham-forest",
+    "jour": "2026-12-02",
+    "date_confirmee": true,
+    "competition": "PL",
+    "domicile": "Hull City",
+    "exterieur": "Nottingham Forest",
+    "p": [
+     0.4337,
+     0.2895,
+     0.2768
+    ],
+    "score": [
+     1,
+     1
+    ],
+    "issue": 1,
+    "favori_juste": false,
+    "rps": 0.1324,
+    "publie_a": "2026-12-02T00:00:05+00:00"
+   },
+   {
+    "id": "PL:2026-27:liverpool:sunderland",
+    "jour": "2026-12-02",
+    "date_confirmee": true,
+    "competition": "PL",
+    "domicile": "Liverpool",
+    "exterieur": "Sunderland",
+    "p": [
+     0.6312,
+     0.2249,
+     0.1439
+    ],
+    "score": [
+     2,
+     1
+    ],
+    "issue": 0,
+    "favori_juste": true,
+    "rps": 0.0784,
+    "publie_a": "2026-12-02T00:00:05+00:00"
+   },
+   {
+    "id": "PL:2026-27:manchester-city:leeds-united",
+    "jour": "2026-12-02",
+    "date_confirmee": true,
+    "competition": "PL",
+    "domicile": "Manchester City",
+    "exterieur": "Leeds",
+    "p": [
+     0.578,
+     0.2377,
+     0.1843
+    ],
+    "score": [
+     2,
+     0
+    ],
+    "issue": 0,
+    "favori_juste": true,
+    "rps": 0.106,
+    "publie_a": "2026-12-02T00:00:05+00:00"
+   },
+   {
+    "id": "PL:2026-27:newcastle-united:manchester-united",
+    "jour": "2026-12-02",
+    "date_confirmee": true,
+    "competition": "PL",
+    "domicile": "Newcastle",
+    "exterieur": "Manchester United",
+    "p": [
+     0.4771,
+     0.2369,
+     0.286
+    ],
+    "score": [
+     2,
+     1
+    ],
+    "issue": 0,
+    "favori_juste": true,
+    "rps": 0.1776,
+    "publie_a": "2026-12-02T00:00:05+00:00"
+   },
+   {
+    "id": "LIGA:2026-27:real-sociedad:real-madrid",
+    "jour": "2026-12-02",
+    "date_confirmee": true,
+    "competition": "LIGA",
+    "domicile": "Real Sociedad",
+    "exterieur": "Real Madrid",
+    "p": [
+     0.2172,
+     0.2143,
+     0.5685
+    ],
+    "score": [
+     0,
+     4
+    ],
+    "issue": 2,
+    "favori_juste": true,
+    "rps": 0.1167,
+    "publie_a": "2026-12-02T00:00:05+00:00"
+   },
+   {
+    "id": "LIGA:2026-27:barcelona:atletico-madrid",
+    "jour": "2026-12-02",
+    "date_confirmee": true,
+    "competition": "LIGA",
+    "domicile": "FC Barcelone",
+    "exterieur": "Atlético de Madrid",
+    "p": [
+     0.6457,
+     0.1847,
+     0.1696
+    ],
+    "score": [
+     2,
+     1
+    ],
+    "issue": 0,
+    "favori_juste": true,
+    "rps": 0.0771,
+    "publie_a": "2026-12-02T00:00:05+00:00"
+   },
+   {
+    "id": "PL:2026-27:coventry-city:ipswich-town",
+    "jour": "2026-12-01",
+    "date_confirmee": true,
+    "competition": "PL",
+    "domicile": "Coventry",
+    "exterieur": "Ipswich",
+    "p": [
+     0.4295,
+     0.2357,
+     0.3348
+    ],
+    "score": [
+     2,
+     0
+    ],
+    "issue": 0,
+    "favori_juste": true,
+    "rps": 0.2188,
+    "publie_a": "2026-12-01T03:58:04+00:00"
+   },
+   {
+    "id": "PL:2026-27:brighton-and-hove-albion:newcastle-united",
+    "jour": "2026-11-29",
+    "date_confirmee": true,
+    "competition": "PL",
+    "domicile": "Brighton",
+    "exterieur": "Newcastle",
+    "p": [
+     0.5242,
+     0.2381,
+     0.2377
+    ],
+    "score": [
+     0,
+     1
+    ],
+    "issue": 2,
+    "favori_juste": false,
+    "rps": 0.4279,
+    "publie_a": "2026-11-29T02:15:06+00:00"
+   },
+   {
+    "id": "PL:2026-27:crystal-palace:hull-city",
+    "jour": "2026-11-29",
+    "date_confirmee": true,
+    "competition": "PL",
+    "domicile": "Crystal Palace",
+    "exterieur": "Hull City",
+    "p": [
+     0.3452,
+     0.3016,
+     0.3532
+    ],
+    "score": [
+     2,
+     3
+    ],
+    "issue": 2,
+    "favori_juste": true,
+    "rps": 0.2688,
+    "publie_a": "2026-11-29T02:15:06+00:00"
+   },
+   {
+    "id": "PL:2026-27:fulham:bournemouth",
+    "jour": "2026-11-29",
+    "date_confirmee": true,
+    "competition": "PL",
+    "domicile": "Fulham",
+    "exterieur": "Bournemouth",
+    "p": [
+     0.3628,
+     0.2835,
+     0.3537
+    ],
+    "score": [
+     1,
+     2
+    ],
+    "issue": 2,
+    "favori_juste": false,
+    "rps": 0.2747,
+    "publie_a": "2026-11-29T02:15:06+00:00"
+   },
+   {
+    "id": "PL:2026-27:sunderland:tottenham-hotspur",
+    "jour": "2026-11-29",
+    "date_confirmee": true,
+    "competition": "PL",
+    "domicile": "Sunderland",
+    "exterieur": "Tottenham",
+    "p": [
+     0.3849,
+     0.2962,
+     0.3188
+    ],
+    "score": [
+     0,
+     2
+    ],
+    "issue": 2,
+    "favori_juste": false,
+    "rps": 0.306,
+    "publie_a": "2026-11-29T02:15:06+00:00"
+   },
+   {
+    "id": "LIGA:2026-27:celta-vigo:villarreal",
+    "jour": "2026-11-29",
+    "date_confirmee": true,
+    "competition": "LIGA",
+    "domicile": "Celta Vigo",
+    "exterieur": "Villarreal",
+    "p": [
+     0.3686,
+     0.2636,
+     0.3678
+    ],
+    "score": [
+     1,
+     2
+    ],
+    "issue": 2,
+    "favori_juste": false,
+    "rps": 0.2678,
+    "publie_a": "2026-11-29T02:15:06+00:00"
+   },
+   {
+    "id": "LIGA:2026-27:deportivo-la-coruna:barcelona",
+    "jour": "2026-11-29",
+    "date_confirmee": true,
+    "competition": "LIGA",
+    "domicile": "La Corogne",
+    "exterieur": "FC Barcelone",
+    "p": [
+     0.1325,
+     0.1725,
+     0.695
+    ],
+    "score": [
+     1,
+     5
+    ],
+    "issue": 2,
+    "favori_juste": true,
+    "rps": 0.0553,
+    "publie_a": "2026-11-29T02:15:06+00:00"
+   },
+   {
+    "id": "LIGA:2026-27:elche:atletico-madrid",
+    "jour": "2026-11-29",
+    "date_confirmee": false,
+    "competition": "LIGA",
+    "domicile": "Elche",
+    "exterieur": "Atlético de Madrid",
+    "p": [
+     0.2498,
+     0.2538,
+     0.4963
+    ],
+    "score": [
+     2,
+     3
+    ],
+    "issue": 2,
+    "favori_juste": true,
+    "rps": 0.158,
+    "publie_a": "2026-11-28T00:36:05+00:00"
+   },
+   {
+    "id": "LIGA:2026-27:espanyol-barcelona:getafe",
+    "jour": "2026-11-29",
+    "date_confirmee": true,
+    "competition": "LIGA",
+    "domicile": "Espanyol Barcelone",
+    "exterieur": "Getafe",
+    "p": [
+     0.4446,
+     0.3241,
+     0.2313
+    ],
+    "score": [
+     0,
+     0
+    ],
+    "issue": 1,
+    "favori_juste": false,
+    "rps": 0.1256,
+    "publie_a": "2026-11-29T02:15:06+00:00"
+   },
+   {
+    "id": "LIGA:2026-27:malaga:athletic",
+    "jour": "2026-11-29",
+    "date_confirmee": true,
+    "competition": "LIGA",
+    "domicile": "Malaga",
+    "exterieur": "Athletic Bilbao",
+    "p": [
+     0.2243,
+     0.2841,
+     0.4917
+    ],
+    "score": [
+     3,
+     4
+    ],
+    "issue": 2,
+    "favori_juste": true,
+    "rps": 0.1544,
+    "publie_a": "2026-11-28T00:36:05+00:00"
+   },
+   {
+    "id": "LIGA:2026-27:real-betis-balompie:rayo-vallecano-madrid",
+    "jour": "2026-11-29",
+    "date_confirmee": false,
+    "competition": "LIGA",
+    "domicile": "Betis Séville",
+    "exterieur": "Rayo Vallecano",
+    "p": [
+     0.5599,
+     0.2453,
+     0.1948
+    ],
+    "score": [
+     0,
+     1
+    ],
+    "issue": 2,
+    "favori_juste": false,
+    "rps": 0.4809,
+    "publie_a": "2026-11-28T00:36:05+00:00"
+   },
+   {
+    "id": "LIGA:2026-27:real-madrid:deportivo-alaves",
+    "jour": "2026-11-29",
+    "date_confirmee": false,
+    "competition": "LIGA",
+    "domicile": "Real Madrid",
+    "exterieur": "Alavés",
+    "p": [
+     0.7406,
+     0.1658,
+     0.0936
+    ],
+    "score": [
+     1,
+     2
+    ],
+    "issue": 2,
+    "favori_juste": false,
+    "rps": 0.685,
+    "publie_a": "2026-11-28T00:36:05+00:00"
+   },
+   {
+    "id": "LIGA:2026-27:real-sociedad:sevilla",
+    "jour": "2026-11-29",
+    "date_confirmee": true,
+    "competition": "LIGA",
+    "domicile": "Real Sociedad",
+    "exterieur": "FC Séville",
+    "p": [
+     0.5172,
+     0.2306,
+     0.2521
+    ],
+    "score": [
+     2,
+     4
+    ],
+    "issue": 2,
+    "favori_juste": false,
+    "rps": 0.4134,
+    "publie_a": "2026-11-29T02:15:06+00:00"
+   },
+   {
+    "id": "LIGA:2026-27:valencia:osasuna",
+    "jour": "2026-11-29",
+    "date_confirmee": true,
+    "competition": "LIGA",
+    "domicile": "Valence",
+    "exterieur": "Osasuna",
+    "p": [
+     0.4504,
+     0.2797,
+     0.2699
+    ],
+    "score": [
+     1,
+     1
+    ],
+    "issue": 1,
+    "favori_juste": false,
+    "rps": 0.1379,
+    "publie_a": "2026-11-29T02:15:06+00:00"
+   },
+   {
+    "id": "L1:2026-27:auxerre:marseille",
+    "jour": "2026-11-29",
+    "date_confirmee": true,
+    "competition": "L1",
+    "domicile": "Auxerre",
+    "exterieur": "Marseille",
+    "p": [
+     0.2761,
+     0.2389,
+     0.485
+    ],
+    "score": [
+     0,
+     2
+    ],
+    "issue": 2,
+    "favori_juste": true,
+    "rps": 0.1707,
+    "publie_a": "2026-11-29T02:15:06+00:00"
+   },
+   {
+    "id": "L1:2026-27:lyonnais:monaco",
+    "jour": "2026-11-29",
+    "date_confirmee": true,
+    "competition": "L1",
+    "domicile": "Lyon",
+    "exterieur": "Monaco",
+    "p": [
+     0.4688,
+     0.2528,
+     0.2784
+    ],
+    "score": [
+     1,
+     3
+    ],
+    "issue": 2,
+    "favori_juste": false,
+    "rps": 0.3702,
+    "publie_a": "2026-11-29T02:15:06+00:00"
+   },
+   {
+    "id": "L1:2026-27:toulouse:rennais",
+    "jour": "2026-11-29",
+    "date_confirmee": false,
+    "competition": "L1",
+    "domicile": "Toulouse",
+    "exterieur": "Rennes",
+    "p": [
+     0.4219,
+     0.2438,
+     0.3343
+    ],
+    "score": [
+     3,
+     2
+    ],
+    "issue": 0,
+    "favori_juste": true,
+    "rps": 0.223,
+    "publie_a": "2026-11-29T02:15:06+00:00"
+   },
+   {
+    "id": "PL:2026-27:ipswich-town:aston-villa",
+    "jour": "2026-11-28",
+    "date_confirmee": true,
+    "competition": "PL",
+    "domicile": "Ipswich",
+    "exterieur": "Aston Villa",
+    "p": [
+     0.2729,
+     0.2364,
+     0.4907
+    ],
+    "score": [
+     2,
+     2
+    ],
+    "issue": 1,
+    "favori_juste": false,
+    "rps": 0.1576,
+    "publie_a": "2026-11-28T00:36:05+00:00"
+   },
+   {
+    "id": "PL:2026-27:leeds-united:coventry-city",
+    "jour": "2026-11-28",
+    "date_confirmee": true,
+    "competition": "PL",
+    "domicile": "Leeds",
+    "exterieur": "Coventry",
+    "p": [
+     0.5635,
+     0.2402,
+     0.1963
+    ],
+    "score": [
+     3,
+     0
+    ],
+    "issue": 0,
+    "favori_juste": true,
+    "rps": 0.1145,
+    "publie_a": "2026-11-28T00:36:05+00:00"
+   },
+   {
+    "id": "PL:2026-27:manchester-united:brentford",
+    "jour": "2026-11-28",
+    "date_confirmee": true,
+    "competition": "PL",
+    "domicile": "Manchester United",
+    "exterieur": "Brentford",
+    "p": [
+     0.4037,
+     0.2495,
+     0.3468
+    ],
+    "score": [
+     0,
+     4
+    ],
+    "issue": 2,
+    "favori_juste": false,
+    "rps": 0.2948,
+    "publie_a": "2026-11-28T00:36:05+00:00"
+   },
+   {
+    "id": "L1:2026-27:angers:lens",
+    "jour": "2026-11-28",
+    "date_confirmee": false,
+    "competition": "L1",
+    "domicile": "Angers",
+    "exterieur": "Lens",
+    "p": [
+     0.1788,
+     0.2418,
+     0.5794
+    ],
+    "score": [
+     2,
+     5
+    ],
+    "issue": 2,
+    "favori_juste": true,
+    "rps": 0.1044,
+    "publie_a": "2026-11-28T00:36:05+00:00"
+   },
+   {
+    "id": "L1:2026-27:le-havre:strasbourg-alsace",
+    "jour": "2026-11-28",
+    "date_confirmee": false,
+    "competition": "L1",
+    "domicile": "Le Havre",
+    "exterieur": "Strasbourg",
+    "p": [
+     0.277,
+     0.2455,
+     0.4774
+    ],
+    "score": [
+     1,
+     3
+    ],
+    "issue": 2,
+    "favori_juste": true,
+    "rps": 0.1749,
+    "publie_a": "2026-11-28T00:36:05+00:00"
+   },
+   {
+    "id": "L1:2026-27:le-mans:lille",
+    "jour": "2026-11-28",
+    "date_confirmee": true,
+    "competition": "L1",
+    "domicile": "Le Mans",
+    "exterieur": "Lille",
+    "p": [
+     0.2552,
+     0.269,
+     0.4758
+    ],
+    "score": [
+     2,
+     1
+    ],
+    "issue": 0,
+    "favori_juste": false,
+    "rps": 0.3906,
+    "publie_a": "2026-11-28T00:36:05+00:00"
+   },
+   {
+    "id": "L1:2026-27:nice:troyes",
+    "jour": "2026-11-28",
+    "date_confirmee": false,
+    "competition": "L1",
+    "domicile": "Nice",
+    "exterieur": "Troyes",
+    "p": [
+     0.5321,
+     0.2512,
+     0.2167
+    ],
+    "score": [
+     4,
+     1
+    ],
+    "issue": 0,
+    "favori_juste": true,
+    "rps": 0.1329,
+    "publie_a": "2026-11-28T00:36:05+00:00"
+   },
+   {
+    "id": "L1:2026-27:paris-saint-germain:lorient",
+    "jour": "2026-11-28",
+    "date_confirmee": true,
+    "competition": "L1",
+    "domicile": "Paris Saint-Germain",
+    "exterieur": "Lorient",
+    "p": [
+     0.6865,
+     0.1931,
+     0.1204
+    ],
+    "score": [
+     2,
+     0
+    ],
+    "issue": 0,
+    "favori_juste": true,
+    "rps": 0.0564,
+    "publie_a": "2026-11-28T00:36:05+00:00"
+   },
+   {
+    "id": "PL:2026-27:nottingham-forest:chelsea",
+    "jour": "2026-11-27",
+    "date_confirmee": true,
+    "competition": "PL",
+    "domicile": "Nottingham Forest",
+    "exterieur": "Chelsea",
+    "p": [
+     0.359,
+     0.2677,
+     0.3733
+    ],
+    "score": [
+     3,
+     2
+    ],
+    "issue": 0,
+    "favori_juste": false,
+    "rps": 0.2751,
+    "publie_a": "2026-11-27T03:12:07+00:00"
+   },
+   {
+    "id": "LIGA:2026-27:levante:real-racing-santander",
+    "jour": "2026-11-27",
+    "date_confirmee": true,
+    "competition": "LIGA",
+    "domicile": "Levante",
+    "exterieur": "Racing Santander",
+    "p": [
+     0.6116,
+     0.1898,
+     0.1985
+    ],
+    "score": [
+     1,
+     3
+    ],
+    "issue": 2,
+    "favori_juste": false,
+    "rps": 0.5081,
+    "publie_a": "2026-11-27T03:12:07+00:00"
+   },
+   {
+    "id": "L1:2026-27:brestois:paris",
+    "jour": "2026-11-27",
+    "date_confirmee": true,
+    "competition": "L1",
+    "domicile": "Brest",
+    "exterieur": "Paris FC",
+    "p": [
+     0.3575,
+     0.2642,
+     0.3782
+    ],
+    "score": [
+     1,
+     0
+    ],
+    "issue": 0,
+    "favori_juste": false,
+    "rps": 0.278,
+    "publie_a": "2026-11-27T03:12:07+00:00"
+   },
+   {
+    "id": "LIGA:2026-27:barcelona:villarreal",
+    "jour": "2026-11-22",
+    "date_confirmee": true,
+    "competition": "LIGA",
+    "domicile": "FC Barcelone",
+    "exterieur": "Villarreal",
+    "p": [
+     0.756,
+     0.1386,
+     0.1053
+    ],
+    "score": [
+     3,
+     2
+    ],
+    "issue": 0,
+    "favori_juste": true,
+    "rps": 0.0353,
+    "publie_a": "2026-11-22T12:48:13+00:00"
+   },
+   {
+    "id": "LIGA:2026-27:getafe:atletico-madrid",
+    "jour": "2026-11-22",
+    "date_confirmee": true,
+    "competition": "LIGA",
+    "domicile": "Getafe",
+    "exterieur": "Atlético de Madrid",
+    "p": [
+     0.226,
+     0.3037,
+     0.4703
+    ],
+    "score": [
+     0,
+     3
+    ],
+    "issue": 2,
+    "favori_juste": true,
+    "rps": 0.1658,
+    "publie_a": "2026-11-22T12:48:13+00:00"
+   },
+   {
+    "id": "LIGA:2026-27:levante:elche",
+    "jour": "2026-11-23",
+    "date_confirmee": true,
+    "competition": "LIGA",
+    "domicile": "Levante",
+    "exterieur": "Elche",
+    "p": [
+     0.4718,
+     0.2481,
+     0.2802
+    ],
+    "score": [
+     1,
+     1
+    ],
+    "issue": 1,
+    "favori_juste": false,
+    "rps": 0.1505,
+    "publie_a": "2026-11-22T12:48:13+00:00"
+   },
+   {
+    "id": "LIGA:2026-27:real-racing-santander:real-sociedad",
+    "jour": "2026-11-22",
+    "date_confirmee": true,
+    "competition": "LIGA",
+    "domicile": "Racing Santander",
+    "exterieur": "Real Sociedad",
+    "p": [
+     0.303,
+     0.2133,
+     0.4837
+    ],
+    "score": [
+     3,
+     2
+    ],
+    "issue": 0,
+    "favori_juste": false,
+    "rps": 0.3599,
+    "publie_a": "2026-11-22T12:48:13+00:00"
+   },
+   {
+    "id": "L1:2026-27:marseille:le-mans",
+    "jour": "2026-11-22",
+    "date_confirmee": true,
+    "competition": "L1",
+    "domicile": "Marseille",
+    "exterieur": "Le Mans",
+    "p": [
+     0.6876,
+     0.18,
+     0.1325
+    ],
+    "score": [
+     2,
+     3
+    ],
+    "issue": 2,
+    "favori_juste": false,
+    "rps": 0.6128,
+    "publie_a": "2026-11-22T12:48:13+00:00"
+   },
+   {
+    "id": "L1:2026-27:paris:angers",
+    "jour": "2026-11-22",
+    "date_confirmee": true,
+    "competition": "L1",
+    "domicile": "Paris FC",
+    "exterieur": "Angers",
+    "p": [
+     0.6293,
+     0.2303,
+     0.1404
+    ],
+    "score": [
+     4,
+     0
+    ],
+    "issue": 0,
+    "favori_juste": true,
+    "rps": 0.0786,
+    "publie_a": "2026-11-22T12:48:13+00:00"
+   },
+   {
+    "id": "PL:2026-27:brentford:everton",
+    "jour": "2026-11-23",
+    "date_confirmee": true,
+    "competition": "PL",
+    "domicile": "Brentford",
+    "exterieur": "Everton",
+    "p": [
+     0.469,
+     0.2754,
+     0.2556
+    ],
+    "score": [
+     4,
+     0
+    ],
+    "issue": 0,
+    "favori_juste": true,
+    "rps": 0.1736,
+    "publie_a": "2026-11-22T12:50:31+00:00"
+   },
+   {
+    "id": "PL:2026-27:hull-city:brighton-and-hove-albion",
+    "jour": "2026-11-22",
+    "date_confirmee": true,
+    "competition": "PL",
+    "domicile": "Hull City",
+    "exterieur": "Brighton",
+    "p": [
+     0.2846,
+     0.2926,
+     0.4228
+    ],
+    "score": [
+     2,
+     0
+    ],
+    "issue": 0,
+    "favori_juste": false,
+    "rps": 0.3453,
+    "publie_a": "2026-11-22T12:50:31+00:00"
+   }
+  ]
+ }
+}
