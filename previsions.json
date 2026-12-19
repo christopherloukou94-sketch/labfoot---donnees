@@ -1,0 +1,10294 @@
+{
+ "genere_a": "2026-12-19T06:28:05+00:00",
+ "version_modele": "v0.1.0",
+ "historique_sha256": "35c4060b5bce0d03",
+ "sources": [
+  {
+   "nom": "openfootball",
+   "usage": "historique des résultats et calendrier",
+   "licence": "domaine public (CC0)",
+   "url": "https://github.com/openfootball"
+  },
+  {
+   "nom": "Wikipédia",
+   "usage": "résultats de la saison en cours ; jours, heures et stades des matchs (pages de saison des clubs)",
+   "licence": "CC BY-SA 4.0",
+   "url": "https://en.wikipedia.org/"
+  }
+ ],
+ "limites": [
+  "Prévisions expérimentales, calculées à partir des scores passés seulement : ni blessures, ni compositions, ni actualité.",
+  "Une probabilité n'est pas une promesse : un résultat annoncé à 60 % ne se produit pas dans 4 cas sur 10.",
+  "Le jour et l'heure d'un match ne sont affichés que s'ils sont confirmés par la page de saison d'un des deux clubs ; sinon l'application annonce seulement le week-end.",
+  "Le relevé des résultats peut avoir quelques matchs de retard.",
+  "Le moteur ne publie ni cote ni conseil de pari."
+ ],
+ "etat_des_donnees": {
+  "PL": {
+   "nom": "Premier League",
+   "matchs_connus": 1658,
+   "matchs_de_la_saison": 138,
+   "dernier_resultat": "2026-12-12",
+   "matchs_par_equipe": [
+    11,
+    15
+   ]
+  },
+  "LIGA": {
+   "nom": "Liga",
+   "matchs_connus": 1677,
+   "matchs_de_la_saison": 157,
+   "dernier_resultat": "2026-12-14",
+   "matchs_par_equipe": [
+    14,
+    17
+   ]
+  },
+  "L1": {
+   "nom": "Ligue 1",
+   "matchs_connus": 1421,
+   "matchs_de_la_saison": 123,
+   "dernier_resultat": "2026-12-12",
+   "matchs_par_equipe": [
+    13,
+    14
+   ]
+  }
+ },
+ "calendrier": {
+  "releve_a": "2026-12-19T06:27:26+00:00",
+  "pages_absentes": 10,
+  "pages_lues": 48
+ },
+ "releve_direct": {
+  "PL": {
+   "page": "2026–27 Premier League",
+   "abreviations": {
+    "arsenal": "ARS",
+    "aston-villa": "AVL",
+    "bournemouth": "BOU",
+    "brentford": "BRE",
+    "brighton-and-hove-albion": "BHA",
+    "chelsea": "CHE",
+    "coventry-city": "COV",
+    "crystal-palace": "CRY",
+    "everton": "EVE",
+    "fulham": "FUL",
+    "hull-city": "HUL",
+    "ipswich-town": "IPS",
+    "leeds-united": "LEE",
+    "liverpool": "LIV",
+    "manchester-city": "MCI",
+    "manchester-united": "MUN",
+    "newcastle-united": "NEW",
+    "nottingham-forest": "NFO",
+    "sunderland": "SUN",
+    "tottenham-hotspur": "TOT"
+   }
+  },
+  "LIGA": {
+   "page": "Template:2026–27 La Liga table",
+   "abreviations": {
+    "deportivo-alaves": "ALA",
+    "athletic": "ATH",
+    "atletico-madrid": "ATM",
+    "barcelona": "BAR",
+    "celta-vigo": "CEL",
+    "deportivo-la-coruna": "DEP",
+    "elche": "ELC",
+    "espanyol-barcelona": "ESP",
+    "getafe": "GET",
+    "levante": "LEV",
+    "malaga": "MAL",
+    "osasuna": "OSA",
+    "real-racing-santander": "RAC",
+    "rayo-vallecano-madrid": "RAY",
+    "real-betis-balompie": "BET",
+    "real-madrid": "RMA",
+    "real-sociedad": "RSO",
+    "sevilla": "SEV",
+    "valencia": "VAL",
+    "villarreal": "VIL"
+   }
+  },
+  "L1": {
+   "page": "Template:2026–27 Ligue 1 table",
+   "abreviations": {
+    "angers": "ANG",
+    "auxerre": "AUX",
+    "brestois": "BRE",
+    "le-havre": "LEH",
+    "le-mans": "LMA",
+    "lens": "LEN",
+    "lille": "LIL",
+    "lorient": "LOR",
+    "lyonnais": "OL",
+    "marseille": "OM",
+    "monaco": "ASM",
+    "nice": "NIC",
+    "paris": "PFC",
+    "paris-saint-germain": "PSG",
+    "rennais": "REN",
+    "strasbourg-alsace": "STR",
+    "toulouse": "TFC",
+    "troyes": "TRO"
+   }
+  }
+ },
+ "matchs": [
+  {
+   "id": "PL:2026-27:arsenal:manchester-united",
+   "competition": "PL",
+   "competition_nom": "Premier League",
+   "jour": "2026-12-20",
+   "date_confirmee": true,
+   "coup_d_envoi": "2026-12-20T16:30+00:00",
+   "stade": "Emirates Stadium",
+   "journee": 16,
+   "source_date": {
+    "pages": [
+     "2026–27 Arsenal F.C. season"
+    ],
+    "modifiee_a": "2026-12-17T19:29:03Z"
+   },
+   "periode": {
+    "cle": "2026-12-18",
+    "libelle": "Week-end du 18 au 21 décembre"
+   },
+   "domicile": {
+    "id": "arsenal",
+    "nom": "Arsenal",
+    "court": "Arsenal"
+   },
+   "exterieur": {
+    "id": "manchester-united",
+    "nom": "Manchester United",
+    "court": "Man. United"
+   },
+   "contexte": {
+    "titre": "Net avantage pour Arsenal",
+    "lecture": [
+     "Selon le moteur, Arsenal gagne environ 7 fois sur 10. Dans les 3 autres cas, c'est le nul ou Manchester United.",
+     "Au classement : Arsenal 1er avec 32 points, Manchester United 19e avec 10 points.",
+     "Forme du moment : Arsenal a pris 11 points sur 15 lors de ses 5 derniers matchs, Manchester United 4."
+    ],
+    "angles_morts": [
+     "Les absents, les suspendus et les retours de blessure.",
+     "Les compositions et les choix des entraîneurs.",
+     "La fatigue d'un match de coupe d'Europe ou d'un long déplacement, l'enjeu et la météo."
+    ],
+    "domicile": {
+     "table": {
+      "joues": 13,
+      "v": 10,
+      "n": 2,
+      "d": 1,
+      "bp": 22,
+      "bc": 9,
+      "points": 32,
+      "rang": 1
+     },
+     "forme": [
+      {
+       "adversaire": "Bournemouth",
+       "lieu": "D",
+       "score": [
+        4,
+        1
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Brentford",
+       "lieu": "E",
+       "score": [
+        1,
+        1
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Newcastle",
+       "lieu": "E",
+       "score": [
+        2,
+        2
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Hull City",
+       "lieu": "D",
+       "score": [
+        1,
+        0
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Liverpool",
+       "lieu": "E",
+       "score": [
+        1,
+        0
+       ],
+       "issue": "V"
+      }
+     ],
+     "lieu": {
+      "joues": 6,
+      "v": 6,
+      "n": 0,
+      "d": 0,
+      "bp": 14,
+      "bc": 3
+     },
+     "forces": {
+      "attaque": 2,
+      "defense": 1,
+      "sur": 20
+     }
+    },
+    "exterieur": {
+     "table": {
+      "joues": 13,
+      "v": 2,
+      "n": 4,
+      "d": 7,
+      "bp": 18,
+      "bc": 27,
+      "points": 10,
+      "rang": 19
+     },
+     "forme": [
+      {
+       "adversaire": "Crystal Palace",
+       "lieu": "E",
+       "score": [
+        1,
+        2
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Coventry",
+       "lieu": "D",
+       "score": [
+        3,
+        1
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Newcastle",
+       "lieu": "E",
+       "score": [
+        1,
+        2
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Brentford",
+       "lieu": "D",
+       "score": [
+        0,
+        4
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Aston Villa",
+       "lieu": "D",
+       "score": [
+        4,
+        4
+       ],
+       "issue": "N"
+      }
+     ],
+     "lieu": {
+      "joues": 6,
+      "v": 0,
+      "n": 2,
+      "d": 4,
+      "bp": 5,
+      "bc": 11
+     },
+     "forces": {
+      "attaque": 8,
+      "defense": 17,
+      "sur": 20
+     }
+    },
+    "face_a_face": {
+     "depuis": "2012-13",
+     "bilan": {
+      "joues": 28,
+      "v": 11,
+      "n": 8,
+      "d": 9,
+      "bp": 41,
+      "bc": 33
+     },
+     "bilan_ici": {
+      "joues": 14,
+      "v": 8,
+      "n": 3,
+      "d": 3,
+      "bp": 25,
+      "bc": 13
+     },
+     "derniers": [
+      {
+       "saison": "2025-26",
+       "domicile": "Arsenal",
+       "exterieur": "Manchester United",
+       "score": [
+        2,
+        3
+       ]
+      },
+      {
+       "saison": "2025-26",
+       "domicile": "Manchester United",
+       "exterieur": "Arsenal",
+       "score": [
+        0,
+        1
+       ]
+      },
+      {
+       "saison": "2024-25",
+       "domicile": "Manchester United",
+       "exterieur": "Arsenal",
+       "score": [
+        1,
+        1
+       ]
+      },
+      {
+       "saison": "2024-25",
+       "domicile": "Arsenal",
+       "exterieur": "Manchester United",
+       "score": [
+        2,
+        0
+       ]
+      },
+      {
+       "saison": "2023-24",
+       "domicile": "Manchester United",
+       "exterieur": "Arsenal",
+       "score": [
+        0,
+        1
+       ]
+      },
+      {
+       "saison": "2023-24",
+       "domicile": "Arsenal",
+       "exterieur": "Manchester United",
+       "score": [
+        3,
+        1
+       ]
+      }
+     ]
+    },
+    "equipes_au_classement": 20
+   },
+   "enquete": null,
+   "p_domicile": 0.675,
+   "p_nul": 0.2053,
+   "p_exterieur": 0.1196,
+   "buts_attendus": [
+    2.16,
+    0.81
+   ],
+   "scores_probables": [
+    {
+     "domicile": 2,
+     "exterieur": 0,
+     "p": 0.1196
+    },
+    {
+     "domicile": 1,
+     "exterieur": 0,
+     "p": 0.1025
+    },
+    {
+     "domicile": 1,
+     "exterieur": 1,
+     "p": 0.098
+    },
+    {
+     "domicile": 2,
+     "exterieur": 1,
+     "p": 0.097
+    }
+   ],
+   "promu_sans_passe": [],
+   "date_a_confirmer": false
+  },
+  {
+   "id": "PL:2026-27:bournemouth:coventry-city",
+   "competition": "PL",
+   "competition_nom": "Premier League",
+   "jour": "2026-12-19",
+   "date_confirmee": true,
+   "coup_d_envoi": "2026-12-19T15:00+00:00",
+   "stade": "Dean Court",
+   "journee": 16,
+   "source_date": {
+    "pages": [
+     "2026–27 AFC Bournemouth season",
+     "2026–27 Coventry City F.C. season"
+    ],
+    "modifiee_a": "2026-12-18T18:20:08Z"
+   },
+   "periode": {
+    "cle": "2026-12-18",
+    "libelle": "Week-end du 18 au 21 décembre"
+   },
+   "domicile": {
+    "id": "bournemouth",
+    "nom": "Bournemouth",
+    "court": "Bournemouth"
+   },
+   "exterieur": {
+    "id": "coventry-city",
+    "nom": "Coventry",
+    "court": "Coventry"
+   },
+   "contexte": {
+    "titre": "Net avantage pour Bournemouth",
+    "lecture": [
+     "Selon le moteur, Bournemouth gagne environ 7 fois sur 10. Dans les 3 autres cas, c'est le nul ou Coventry.",
+     "Au classement : Bournemouth 9e avec 22 points, Coventry 15e avec 15 points.",
+     "Forme proche sur les 5 derniers matchs : 7 points sur 15 pour Bournemouth, 6 pour Coventry.",
+     "Match annoncé ouvert : 3,4 buts attendus au total."
+    ],
+    "angles_morts": [
+     "Les absents, les suspendus et les retours de blessure.",
+     "Les compositions et les choix des entraîneurs.",
+     "La fatigue d'un match de coupe d'Europe ou d'un long déplacement, l'enjeu et la météo."
+    ],
+    "domicile": {
+     "table": {
+      "joues": 15,
+      "v": 6,
+      "n": 4,
+      "d": 5,
+      "bp": 21,
+      "bc": 21,
+      "points": 22,
+      "rang": 9
+     },
+     "forme": [
+      {
+       "adversaire": "Arsenal",
+       "lieu": "E",
+       "score": [
+        1,
+        4
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Hull City",
+       "lieu": "D",
+       "score": [
+        0,
+        2
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Brighton",
+       "lieu": "D",
+       "score": [
+        0,
+        0
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Fulham",
+       "lieu": "E",
+       "score": [
+        2,
+        1
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Nottingham Forest",
+       "lieu": "D",
+       "score": [
+        2,
+        0
+       ],
+       "issue": "V"
+      }
+     ],
+     "lieu": {
+      "joues": 8,
+      "v": 3,
+      "n": 3,
+      "d": 2,
+      "bp": 9,
+      "bc": 6
+     },
+     "forces": {
+      "attaque": 10,
+      "defense": 11,
+      "sur": 20
+     }
+    },
+    "exterieur": {
+     "table": {
+      "joues": 15,
+      "v": 5,
+      "n": 0,
+      "d": 10,
+      "bp": 16,
+      "bc": 33,
+      "points": 15,
+      "rang": 15
+     },
+     "forme": [
+      {
+       "adversaire": "Aston Villa",
+       "lieu": "D",
+       "score": [
+        0,
+        6
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Manchester United",
+       "lieu": "E",
+       "score": [
+        1,
+        3
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Ipswich",
+       "lieu": "D",
+       "score": [
+        2,
+        0
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Leeds",
+       "lieu": "E",
+       "score": [
+        0,
+        3
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Crystal Palace",
+       "lieu": "D",
+       "score": [
+        3,
+        2
+       ],
+       "issue": "V"
+      }
+     ],
+     "lieu": {
+      "joues": 7,
+      "v": 1,
+      "n": 0,
+      "d": 6,
+      "bp": 4,
+      "bc": 16
+     },
+     "forces": {
+      "attaque": 19,
+      "defense": 20,
+      "sur": 20
+     }
+    },
+    "face_a_face": {
+     "depuis": null,
+     "bilan": {
+      "joues": 0,
+      "v": 0,
+      "n": 0,
+      "d": 0,
+      "bp": 0,
+      "bc": 0
+     },
+     "bilan_ici": {
+      "joues": 0,
+      "v": 0,
+      "n": 0,
+      "d": 0,
+      "bp": 0,
+      "bc": 0
+     },
+     "derniers": []
+    },
+    "equipes_au_classement": 20
+   },
+   "enquete": null,
+   "p_domicile": 0.6927,
+   "p_nul": 0.1843,
+   "p_exterieur": 0.123,
+   "buts_attendus": [
+    2.46,
+    0.97
+   ],
+   "scores_probables": [
+    {
+     "domicile": 2,
+     "exterieur": 0,
+     "p": 0.0978
+    },
+    {
+     "domicile": 2,
+     "exterieur": 1,
+     "p": 0.0951
+    },
+    {
+     "domicile": 1,
+     "exterieur": 1,
+     "p": 0.0844
+    },
+    {
+     "domicile": 3,
+     "exterieur": 0,
+     "p": 0.0802
+    }
+   ],
+   "promu_sans_passe": [],
+   "date_a_confirmer": false
+  },
+  {
+   "id": "PL:2026-27:brentford:newcastle-united",
+   "competition": "PL",
+   "competition_nom": "Premier League",
+   "jour": "2026-12-19",
+   "date_confirmee": true,
+   "coup_d_envoi": "2026-12-19T12:30+00:00",
+   "stade": "Brentford Community Stadium",
+   "journee": 16,
+   "source_date": {
+    "pages": [
+     "2026–27 Brentford F.C. season",
+     "2026–27 Newcastle United F.C. season"
+    ],
+    "modifiee_a": "2026-12-16T11:44:36Z"
+   },
+   "periode": {
+    "cle": "2026-12-18",
+    "libelle": "Week-end du 18 au 21 décembre"
+   },
+   "domicile": {
+    "id": "brentford",
+    "nom": "Brentford",
+    "court": "Brentford"
+   },
+   "exterieur": {
+    "id": "newcastle-united",
+    "nom": "Newcastle",
+    "court": "Newcastle"
+   },
+   "contexte": {
+    "titre": "Léger avantage pour Brentford",
+    "lecture": [
+     "Selon le moteur, Brentford gagne environ 5 fois sur 10. Dans les 5 autres cas, c'est le nul ou Newcastle.",
+     "Au classement : Brentford 5e avec 22 points, Newcastle 8e avec 22 points.",
+     "Forme proche sur les 5 derniers matchs : 8 points sur 15 pour Brentford, 11 pour Newcastle."
+    ],
+    "angles_morts": [
+     "Les absents, les suspendus et les retours de blessure.",
+     "Les compositions et les choix des entraîneurs.",
+     "La fatigue d'un match de coupe d'Europe ou d'un long déplacement, l'enjeu et la météo."
+    ],
+    "domicile": {
+     "table": {
+      "joues": 14,
+      "v": 5,
+      "n": 7,
+      "d": 2,
+      "bp": 26,
+      "bc": 13,
+      "points": 22,
+      "rang": 5
+     },
+     "forme": [
+      {
+       "adversaire": "Manchester City",
+       "lieu": "D",
+       "score": [
+        1,
+        1
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Arsenal",
+       "lieu": "D",
+       "score": [
+        1,
+        1
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Manchester United",
+       "lieu": "E",
+       "score": [
+        4,
+        0
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Everton",
+       "lieu": "D",
+       "score": [
+        4,
+        0
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Brighton",
+       "lieu": "E",
+       "score": [
+        0,
+        2
+       ],
+       "issue": "D"
+      }
+     ],
+     "lieu": {
+      "joues": 8,
+      "v": 4,
+      "n": 3,
+      "d": 1,
+      "bp": 16,
+      "bc": 5
+     },
+     "forces": {
+      "attaque": 6,
+      "defense": 7,
+      "sur": 20
+     }
+    },
+    "exterieur": {
+     "table": {
+      "joues": 14,
+      "v": 6,
+      "n": 4,
+      "d": 4,
+      "bp": 21,
+      "bc": 19,
+      "points": 22,
+      "rang": 8
+     },
+     "forme": [
+      {
+       "adversaire": "Ipswich",
+       "lieu": "E",
+       "score": [
+        3,
+        0
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Manchester United",
+       "lieu": "D",
+       "score": [
+        2,
+        1
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Brighton",
+       "lieu": "E",
+       "score": [
+        1,
+        0
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Arsenal",
+       "lieu": "D",
+       "score": [
+        2,
+        2
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Fulham",
+       "lieu": "E",
+       "score": [
+        1,
+        1
+       ],
+       "issue": "N"
+      }
+     ],
+     "lieu": {
+      "joues": 7,
+      "v": 4,
+      "n": 1,
+      "d": 2,
+      "bp": 11,
+      "bc": 9
+     },
+     "forces": {
+      "attaque": 7,
+      "defense": 12,
+      "sur": 20
+     }
+    },
+    "face_a_face": {
+     "depuis": "2021-22",
+     "bilan": {
+      "joues": 10,
+      "v": 3,
+      "n": 1,
+      "d": 6,
+      "bp": 18,
+      "bc": 24
+     },
+     "bilan_ici": {
+      "joues": 5,
+      "v": 2,
+      "n": 0,
+      "d": 3,
+      "bp": 10,
+      "bc": 11
+     },
+     "derniers": [
+      {
+       "saison": "2025-26",
+       "domicile": "Newcastle",
+       "exterieur": "Brentford",
+       "score": [
+        2,
+        3
+       ]
+      },
+      {
+       "saison": "2025-26",
+       "domicile": "Brentford",
+       "exterieur": "Newcastle",
+       "score": [
+        3,
+        1
+       ]
+      },
+      {
+       "saison": "2024-25",
+       "domicile": "Newcastle",
+       "exterieur": "Brentford",
+       "score": [
+        2,
+        1
+       ]
+      },
+      {
+       "saison": "2024-25",
+       "domicile": "Brentford",
+       "exterieur": "Newcastle",
+       "score": [
+        4,
+        2
+       ]
+      },
+      {
+       "saison": "2023-24",
+       "domicile": "Brentford",
+       "exterieur": "Newcastle",
+       "score": [
+        2,
+        4
+       ]
+      },
+      {
+       "saison": "2023-24",
+       "domicile": "Newcastle",
+       "exterieur": "Brentford",
+       "score": [
+        1,
+        0
+       ]
+      }
+     ]
+    },
+    "equipes_au_classement": 20
+   },
+   "enquete": null,
+   "p_domicile": 0.4856,
+   "p_nul": 0.2529,
+   "p_exterieur": 0.2615,
+   "buts_attendus": [
+    1.77,
+    1.26
+   ],
+   "scores_probables": [
+    {
+     "domicile": 1,
+     "exterieur": 1,
+     "p": 0.1176
+    },
+    {
+     "domicile": 2,
+     "exterieur": 1,
+     "p": 0.0955
+    },
+    {
+     "domicile": 2,
+     "exterieur": 0,
+     "p": 0.076
+    },
+    {
+     "domicile": 1,
+     "exterieur": 0,
+     "p": 0.0759
+    }
+   ],
+   "promu_sans_passe": [],
+   "date_a_confirmer": false
+  },
+  {
+   "id": "PL:2026-27:brighton-and-hove-albion:ipswich-town",
+   "competition": "PL",
+   "competition_nom": "Premier League",
+   "jour": "2026-12-20",
+   "date_confirmee": true,
+   "coup_d_envoi": "2026-12-20T14:00+00:00",
+   "stade": "Falmer Stadium",
+   "journee": 16,
+   "source_date": {
+    "pages": [
+     "2026–27 Brighton & Hove Albion F.C. season",
+     "2026–27 Ipswich Town F.C. season"
+    ],
+    "modifiee_a": "2026-12-18T19:05:26Z"
+   },
+   "periode": {
+    "cle": "2026-12-18",
+    "libelle": "Week-end du 18 au 21 décembre"
+   },
+   "domicile": {
+    "id": "brighton-and-hove-albion",
+    "nom": "Brighton",
+    "court": "Brighton"
+   },
+   "exterieur": {
+    "id": "ipswich-town",
+    "nom": "Ipswich",
+    "court": "Ipswich"
+   },
+   "contexte": {
+    "titre": "Net avantage pour Brighton",
+    "lecture": [
+     "Selon le moteur, Brighton gagne environ 7 fois sur 10. Dans les 3 autres cas, c'est le nul ou Ipswich.",
+     "Au classement : Brighton 2e avec 24 points, Ipswich 17e avec 12 points.",
+     "Forme du moment : Brighton a pris 5 points sur 15 lors de ses 5 derniers matchs, Ipswich 1.",
+     "Match annoncé ouvert : 3,2 buts attendus au total."
+    ],
+    "angles_morts": [
+     "Les absents, les suspendus et les retours de blessure.",
+     "Les compositions et les choix des entraîneurs.",
+     "La fatigue d'un match de coupe d'Europe ou d'un long déplacement, l'enjeu et la météo."
+    ],
+    "domicile": {
+     "table": {
+      "joues": 14,
+      "v": 7,
+      "n": 3,
+      "d": 4,
+      "bp": 23,
+      "bc": 11,
+      "points": 24,
+      "rang": 2
+     },
+     "forme": [
+      {
+       "adversaire": "Everton",
+       "lieu": "D",
+       "score": [
+        2,
+        1
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Nottingham Forest",
+       "lieu": "E",
+       "score": [
+        0,
+        0
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Bournemouth",
+       "lieu": "E",
+       "score": [
+        0,
+        0
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Newcastle",
+       "lieu": "D",
+       "score": [
+        0,
+        1
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Hull City",
+       "lieu": "E",
+       "score": [
+        0,
+        2
+       ],
+       "issue": "D"
+      }
+     ],
+     "lieu": {
+      "joues": 6,
+      "v": 4,
+      "n": 1,
+      "d": 1,
+      "bp": 12,
+      "bc": 3
+     },
+     "forces": {
+      "attaque": 9,
+      "defense": 4,
+      "sur": 20
+     }
+    },
+    "exterieur": {
+     "table": {
+      "joues": 15,
+      "v": 3,
+      "n": 3,
+      "d": 9,
+      "bp": 18,
+      "bc": 31,
+      "points": 12,
+      "rang": 17
+     },
+     "forme": [
+      {
+       "adversaire": "Newcastle",
+       "lieu": "D",
+       "score": [
+        0,
+        3
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Leeds",
+       "lieu": "E",
+       "score": [
+        1,
+        2
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Coventry",
+       "lieu": "E",
+       "score": [
+        0,
+        2
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Aston Villa",
+       "lieu": "D",
+       "score": [
+        2,
+        2
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Tottenham",
+       "lieu": "E",
+       "score": [
+        0,
+        2
+       ],
+       "issue": "D"
+      }
+     ],
+     "lieu": {
+      "joues": 8,
+      "v": 1,
+      "n": 1,
+      "d": 6,
+      "bp": 10,
+      "bc": 19
+     },
+     "forces": {
+      "attaque": 18,
+      "defense": 19,
+      "sur": 20
+     }
+    },
+    "face_a_face": {
+     "depuis": "2024-25",
+     "bilan": {
+      "joues": 2,
+      "v": 1,
+      "n": 1,
+      "d": 0,
+      "bp": 2,
+      "bc": 0
+     },
+     "bilan_ici": {
+      "joues": 1,
+      "v": 0,
+      "n": 1,
+      "d": 0,
+      "bp": 0,
+      "bc": 0
+     },
+     "derniers": [
+      {
+       "saison": "2024-25",
+       "domicile": "Ipswich",
+       "exterieur": "Brighton",
+       "score": [
+        0,
+        2
+       ]
+      },
+      {
+       "saison": "2024-25",
+       "domicile": "Brighton",
+       "exterieur": "Ipswich",
+       "score": [
+        0,
+        0
+       ]
+      }
+     ]
+    },
+    "equipes_au_classement": 20
+   },
+   "enquete": null,
+   "p_domicile": 0.7022,
+   "p_nul": 0.1868,
+   "p_exterieur": 0.1111,
+   "buts_attendus": [
+    2.37,
+    0.86
+   ],
+   "scores_probables": [
+    {
+     "domicile": 2,
+     "exterieur": 0,
+     "p": 0.1113
+    },
+    {
+     "domicile": 2,
+     "exterieur": 1,
+     "p": 0.0956
+    },
+    {
+     "domicile": 1,
+     "exterieur": 1,
+     "p": 0.0881
+    },
+    {
+     "domicile": 3,
+     "exterieur": 0,
+     "p": 0.0879
+    }
+   ],
+   "promu_sans_passe": [],
+   "date_a_confirmer": false
+  },
+  {
+   "id": "PL:2026-27:chelsea:aston-villa",
+   "competition": "PL",
+   "competition_nom": "Premier League",
+   "jour": "2026-12-21",
+   "date_confirmee": true,
+   "coup_d_envoi": "2026-12-21T20:00+00:00",
+   "stade": "Stamford Bridge",
+   "journee": 16,
+   "source_date": {
+    "pages": [
+     "2026–27 Aston Villa F.C. season",
+     "2026–27 Chelsea F.C. season"
+    ],
+    "modifiee_a": "2026-12-16T01:34:13Z"
+   },
+   "periode": {
+    "cle": "2026-12-18",
+    "libelle": "Week-end du 18 au 21 décembre"
+   },
+   "domicile": {
+    "id": "chelsea",
+    "nom": "Chelsea",
+    "court": "Chelsea"
+   },
+   "exterieur": {
+    "id": "aston-villa",
+    "nom": "Aston Villa",
+    "court": "Aston Villa"
+   },
+   "contexte": {
+    "titre": "Léger avantage pour Chelsea",
+    "lecture": [
+     "Selon le moteur, Chelsea gagne environ 5 fois sur 10. Dans les 5 autres cas, c'est le nul ou Aston Villa.",
+     "Au classement : Chelsea 10e avec 20 points, Aston Villa 7e avec 22 points.",
+     "Forme proche sur les 5 derniers matchs : 7 points sur 15 pour Chelsea, 9 pour Aston Villa.",
+     "Match annoncé ouvert : 3,4 buts attendus au total."
+    ],
+    "angles_morts": [
+     "Les absents, les suspendus et les retours de blessure.",
+     "Les compositions et les choix des entraîneurs.",
+     "La fatigue d'un match de coupe d'Europe ou d'un long déplacement, l'enjeu et la météo."
+    ],
+    "domicile": {
+     "table": {
+      "joues": 12,
+      "v": 6,
+      "n": 2,
+      "d": 4,
+      "bp": 26,
+      "bc": 21,
+      "points": 20,
+      "rang": 10
+     },
+     "forme": [
+      {
+       "adversaire": "Manchester City",
+       "lieu": "E",
+       "score": [
+        3,
+        3
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Crystal Palace",
+       "lieu": "D",
+       "score": [
+        2,
+        1
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Nottingham Forest",
+       "lieu": "E",
+       "score": [
+        2,
+        3
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Sunderland",
+       "lieu": "E",
+       "score": [
+        0,
+        1
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Manchester United",
+       "lieu": "D",
+       "score": [
+        2,
+        0
+       ],
+       "issue": "V"
+      }
+     ],
+     "lieu": {
+      "joues": 5,
+      "v": 4,
+      "n": 1,
+      "d": 0,
+      "bp": 15,
+      "bc": 7
+     },
+     "forces": {
+      "attaque": 4,
+      "defense": 15,
+      "sur": 20
+     }
+    },
+    "exterieur": {
+     "table": {
+      "joues": 15,
+      "v": 5,
+      "n": 7,
+      "d": 3,
+      "bp": 27,
+      "bc": 23,
+      "points": 22,
+      "rang": 7
+     },
+     "forme": [
+      {
+       "adversaire": "Coventry",
+       "lieu": "E",
+       "score": [
+        6,
+        0
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Crystal Palace",
+       "lieu": "D",
+       "score": [
+        3,
+        3
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Everton",
+       "lieu": "D",
+       "score": [
+        2,
+        1
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Ipswich",
+       "lieu": "E",
+       "score": [
+        2,
+        2
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Sunderland",
+       "lieu": "D",
+       "score": [
+        0,
+        0
+       ],
+       "issue": "N"
+      }
+     ],
+     "lieu": {
+      "joues": 7,
+      "v": 3,
+      "n": 3,
+      "d": 1,
+      "bp": 16,
+      "bc": 12
+     },
+     "forces": {
+      "attaque": 5,
+      "defense": 14,
+      "sur": 20
+     }
+    },
+    "face_a_face": {
+     "depuis": "2012-13",
+     "bilan": {
+      "joues": 22,
+      "v": 14,
+      "n": 2,
+      "d": 6,
+      "bp": 48,
+      "bc": 20
+     },
+     "bilan_ici": {
+      "joues": 11,
+      "v": 7,
+      "n": 1,
+      "d": 3,
+      "bp": 25,
+      "bc": 8
+     },
+     "derniers": [
+      {
+       "saison": "2025-26",
+       "domicile": "Aston Villa",
+       "exterieur": "Chelsea",
+       "score": [
+        1,
+        4
+       ]
+      },
+      {
+       "saison": "2025-26",
+       "domicile": "Chelsea",
+       "exterieur": "Aston Villa",
+       "score": [
+        1,
+        2
+       ]
+      },
+      {
+       "saison": "2024-25",
+       "domicile": "Aston Villa",
+       "exterieur": "Chelsea",
+       "score": [
+        2,
+        1
+       ]
+      },
+      {
+       "saison": "2024-25",
+       "domicile": "Chelsea",
+       "exterieur": "Aston Villa",
+       "score": [
+        3,
+        0
+       ]
+      },
+      {
+       "saison": "2023-24",
+       "domicile": "Aston Villa",
+       "exterieur": "Chelsea",
+       "score": [
+        2,
+        2
+       ]
+      },
+      {
+       "saison": "2023-24",
+       "domicile": "Chelsea",
+       "exterieur": "Aston Villa",
+       "score": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    "equipes_au_classement": 20
+   },
+   "enquete": null,
+   "p_domicile": 0.4569,
+   "p_nul": 0.2383,
+   "p_exterieur": 0.3047,
+   "buts_attendus": [
+    1.91,
+    1.54
+   ],
+   "scores_probables": [
+    {
+     "domicile": 1,
+     "exterieur": 1,
+     "p": 0.1023
+    },
+    {
+     "domicile": 2,
+     "exterieur": 1,
+     "p": 0.0893
+    },
+    {
+     "domicile": 1,
+     "exterieur": 2,
+     "p": 0.0719
+    },
+    {
+     "domicile": 2,
+     "exterieur": 2,
+     "p": 0.0686
+    }
+   ],
+   "promu_sans_passe": [],
+   "date_a_confirmer": false
+  },
+  {
+   "id": "PL:2026-27:leeds-united:fulham",
+   "competition": "PL",
+   "competition_nom": "Premier League",
+   "jour": "2026-12-19",
+   "date_confirmee": true,
+   "coup_d_envoi": "2026-12-19T15:00+00:00",
+   "stade": "Elland Road",
+   "journee": 16,
+   "source_date": {
+    "pages": [
+     "2026–27 Fulham F.C. season",
+     "2026–27 Leeds United F.C. season"
+    ],
+    "modifiee_a": "2026-12-17T19:40:25Z"
+   },
+   "periode": {
+    "cle": "2026-12-18",
+    "libelle": "Week-end du 18 au 21 décembre"
+   },
+   "domicile": {
+    "id": "leeds-united",
+    "nom": "Leeds",
+    "court": "Leeds"
+   },
+   "exterieur": {
+    "id": "fulham",
+    "nom": "Fulham",
+    "court": "Fulham"
+   },
+   "contexte": {
+    "titre": "Léger avantage pour Leeds",
+    "lecture": [
+     "Selon le moteur, Leeds gagne environ 4 fois sur 10. Dans les 6 autres cas, c'est le nul ou Fulham.",
+     "Au classement : Leeds 11e avec 20 points, Fulham 16e avec 13 points.",
+     "Forme du moment : Leeds a pris 10 points sur 15 lors de ses 5 derniers matchs, Fulham 4."
+    ],
+    "angles_morts": [
+     "Les absents, les suspendus et les retours de blessure.",
+     "Les compositions et les choix des entraîneurs.",
+     "La fatigue d'un match de coupe d'Europe ou d'un long déplacement, l'enjeu et la météo."
+    ],
+    "domicile": {
+     "table": {
+      "joues": 13,
+      "v": 5,
+      "n": 5,
+      "d": 3,
+      "bp": 14,
+      "bc": 10,
+      "points": 20,
+      "rang": 11
+     },
+     "forme": [
+      {
+       "adversaire": "Liverpool",
+       "lieu": "E",
+       "score": [
+        0,
+        0
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Ipswich",
+       "lieu": "D",
+       "score": [
+        2,
+        1
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Manchester City",
+       "lieu": "E",
+       "score": [
+        0,
+        2
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Coventry",
+       "lieu": "D",
+       "score": [
+        3,
+        0
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Tottenham",
+       "lieu": "D",
+       "score": [
+        1,
+        0
+       ],
+       "issue": "V"
+      }
+     ],
+     "lieu": {
+      "joues": 6,
+      "v": 4,
+      "n": 2,
+      "d": 0,
+      "bp": 11,
+      "bc": 3
+     },
+     "forces": {
+      "attaque": 15,
+      "defense": 6,
+      "sur": 20
+     }
+    },
+    "exterieur": {
+     "table": {
+      "joues": 14,
+      "v": 2,
+      "n": 7,
+      "d": 5,
+      "bp": 15,
+      "bc": 18,
+      "points": 13,
+      "rang": 16
+     },
+     "forme": [
+      {
+       "adversaire": "Everton",
+       "lieu": "E",
+       "score": [
+        2,
+        2
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Tottenham",
+       "lieu": "E",
+       "score": [
+        1,
+        1
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Bournemouth",
+       "lieu": "D",
+       "score": [
+        1,
+        2
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Manchester City",
+       "lieu": "E",
+       "score": [
+        1,
+        1
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Newcastle",
+       "lieu": "D",
+       "score": [
+        1,
+        1
+       ],
+       "issue": "N"
+      }
+     ],
+     "lieu": {
+      "joues": 8,
+      "v": 1,
+      "n": 5,
+      "d": 2,
+      "bp": 7,
+      "bc": 8
+     },
+     "forces": {
+      "attaque": 16,
+      "defense": 8,
+      "sur": 20
+     }
+    },
+    "face_a_face": {
+     "depuis": "2020-21",
+     "bilan": {
+      "joues": 6,
+      "v": 3,
+      "n": 0,
+      "d": 3,
+      "bp": 10,
+      "bc": 10
+     },
+     "bilan_ici": {
+      "joues": 3,
+      "v": 2,
+      "n": 0,
+      "d": 1,
+      "bp": 7,
+      "bc": 6
+     },
+     "derniers": [
+      {
+       "saison": "2025-26",
+       "domicile": "Leeds",
+       "exterieur": "Fulham",
+       "score": [
+        1,
+        0
+       ]
+      },
+      {
+       "saison": "2025-26",
+       "domicile": "Fulham",
+       "exterieur": "Leeds",
+       "score": [
+        1,
+        0
+       ]
+      },
+      {
+       "saison": "2022-23",
+       "domicile": "Fulham",
+       "exterieur": "Leeds",
+       "score": [
+        2,
+        1
+       ]
+      },
+      {
+       "saison": "2022-23",
+       "domicile": "Leeds",
+       "exterieur": "Fulham",
+       "score": [
+        2,
+        3
+       ]
+      },
+      {
+       "saison": "2020-21",
+       "domicile": "Fulham",
+       "exterieur": "Leeds",
+       "score": [
+        1,
+        2
+       ]
+      },
+      {
+       "saison": "2020-21",
+       "domicile": "Leeds",
+       "exterieur": "Fulham",
+       "score": [
+        4,
+        3
+       ]
+      }
+     ]
+    },
+    "equipes_au_classement": 20
+   },
+   "enquete": null,
+   "p_domicile": 0.4273,
+   "p_nul": 0.3088,
+   "p_exterieur": 0.2639,
+   "buts_attendus": [
+    1.27,
+    0.95
+   ],
+   "scores_probables": [
+    {
+     "domicile": 1,
+     "exterieur": 1,
+     "p": 0.1429
+    },
+    {
+     "domicile": 1,
+     "exterieur": 0,
+     "p": 0.1265
+    },
+    {
+     "domicile": 0,
+     "exterieur": 0,
+     "p": 0.1208
+    },
+    {
+     "domicile": 0,
+     "exterieur": 1,
+     "p": 0.0909
+    }
+   ],
+   "promu_sans_passe": [],
+   "date_a_confirmer": false
+  },
+  {
+   "id": "PL:2026-27:liverpool:tottenham-hotspur",
+   "competition": "PL",
+   "competition_nom": "Premier League",
+   "jour": "2026-12-19",
+   "date_confirmee": true,
+   "coup_d_envoi": "2026-12-19T17:30+00:00",
+   "stade": "Anfield",
+   "journee": 16,
+   "source_date": {
+    "pages": [
+     "2026–27 Liverpool F.C. season",
+     "2026–27 Tottenham Hotspur F.C. season"
+    ],
+    "modifiee_a": "2026-12-18T21:30:45Z"
+   },
+   "periode": {
+    "cle": "2026-12-18",
+    "libelle": "Week-end du 18 au 21 décembre"
+   },
+   "domicile": {
+    "id": "liverpool",
+    "nom": "Liverpool",
+    "court": "Liverpool"
+   },
+   "exterieur": {
+    "id": "tottenham-hotspur",
+    "nom": "Tottenham",
+    "court": "Tottenham"
+   },
+   "contexte": {
+    "titre": "Avantage pour Liverpool",
+    "lecture": [
+     "Selon le moteur, Liverpool gagne environ 6 fois sur 10. Dans les 4 autres cas, c'est le nul ou Tottenham.",
+     "Au classement : Liverpool 6e avec 22 points, Tottenham 13e avec 16 points.",
+     "Forme proche sur les 5 derniers matchs : 10 points sur 15 pour Liverpool, 7 pour Tottenham."
+    ],
+    "angles_morts": [
+     "Les absents, les suspendus et les retours de blessure.",
+     "Les compositions et les choix des entraîneurs.",
+     "La fatigue d'un match de coupe d'Europe ou d'un long déplacement, l'enjeu et la météo."
+    ],
+    "domicile": {
+     "table": {
+      "joues": 11,
+      "v": 6,
+      "n": 4,
+      "d": 1,
+      "bp": 16,
+      "bc": 8,
+      "points": 22,
+      "rang": 6
+     },
+     "forme": [
+      {
+       "adversaire": "Leeds",
+       "lieu": "D",
+       "score": [
+        0,
+        0
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Sunderland",
+       "lieu": "D",
+       "score": [
+        2,
+        1
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Crystal Palace",
+       "lieu": "E",
+       "score": [
+        3,
+        1
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Arsenal",
+       "lieu": "D",
+       "score": [
+        0,
+        1
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Brighton",
+       "lieu": "D",
+       "score": [
+        2,
+        0
+       ],
+       "issue": "V"
+      }
+     ],
+     "lieu": {
+      "joues": 6,
+      "v": 2,
+      "n": 3,
+      "d": 1,
+      "bp": 6,
+      "bc": 4
+     },
+     "forces": {
+      "attaque": 3,
+      "defense": 5,
+      "sur": 20
+     }
+    },
+    "exterieur": {
+     "table": {
+      "joues": 13,
+      "v": 4,
+      "n": 4,
+      "d": 5,
+      "bp": 13,
+      "bc": 14,
+      "points": 16,
+      "rang": 13
+     },
+     "forme": [
+      {
+       "adversaire": "Hull City",
+       "lieu": "E",
+       "score": [
+        0,
+        2
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Fulham",
+       "lieu": "D",
+       "score": [
+        1,
+        1
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Sunderland",
+       "lieu": "E",
+       "score": [
+        2,
+        0
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Ipswich",
+       "lieu": "D",
+       "score": [
+        2,
+        0
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Leeds",
+       "lieu": "E",
+       "score": [
+        0,
+        1
+       ],
+       "issue": "D"
+      }
+     ],
+     "lieu": {
+      "joues": 6,
+      "v": 1,
+      "n": 2,
+      "d": 3,
+      "bp": 3,
+      "bc": 7
+     },
+     "forces": {
+      "attaque": 14,
+      "defense": 16,
+      "sur": 20
+     }
+    },
+    "face_a_face": {
+     "depuis": "2012-13",
+     "bilan": {
+      "joues": 28,
+      "v": 18,
+      "n": 7,
+      "d": 3,
+      "bp": 66,
+      "bc": 36
+     },
+     "bilan_ici": {
+      "joues": 14,
+      "v": 10,
+      "n": 4,
+      "d": 0,
+      "bp": 36,
+      "bc": 18
+     },
+     "derniers": [
+      {
+       "saison": "2025-26",
+       "domicile": "Liverpool",
+       "exterieur": "Tottenham",
+       "score": [
+        1,
+        1
+       ]
+      },
+      {
+       "saison": "2025-26",
+       "domicile": "Tottenham",
+       "exterieur": "Liverpool",
+       "score": [
+        1,
+        2
+       ]
+      },
+      {
+       "saison": "2024-25",
+       "domicile": "Liverpool",
+       "exterieur": "Tottenham",
+       "score": [
+        5,
+        1
+       ]
+      },
+      {
+       "saison": "2024-25",
+       "domicile": "Tottenham",
+       "exterieur": "Liverpool",
+       "score": [
+        3,
+        6
+       ]
+      },
+      {
+       "saison": "2023-24",
+       "domicile": "Liverpool",
+       "exterieur": "Tottenham",
+       "score": [
+        4,
+        2
+       ]
+      },
+      {
+       "saison": "2023-24",
+       "domicile": "Tottenham",
+       "exterieur": "Liverpool",
+       "score": [
+        2,
+        1
+       ]
+      }
+     ]
+    },
+    "equipes_au_classement": 20
+   },
+   "enquete": null,
+   "p_domicile": 0.5963,
+   "p_nul": 0.2321,
+   "p_exterieur": 0.1716,
+   "buts_attendus": [
+    1.97,
+    0.98
+   ],
+   "scores_probables": [
+    {
+     "domicile": 1,
+     "exterieur": 1,
+     "p": 0.1102
+    },
+    {
+     "domicile": 2,
+     "exterieur": 0,
+     "p": 0.1019
+    },
+    {
+     "domicile": 2,
+     "exterieur": 1,
+     "p": 0.0995
+    },
+    {
+     "domicile": 1,
+     "exterieur": 0,
+     "p": 0.0941
+    }
+   ],
+   "promu_sans_passe": [],
+   "date_a_confirmer": false
+  },
+  {
+   "id": "PL:2026-27:manchester-city:hull-city",
+   "competition": "PL",
+   "competition_nom": "Premier League",
+   "jour": "2026-12-19",
+   "date_confirmee": true,
+   "coup_d_envoi": "2026-12-19T15:00+00:00",
+   "stade": "Etihad Stadium",
+   "journee": 16,
+   "source_date": {
+    "pages": [
+     "2026–27 Hull City A.F.C. season",
+     "2026–27 Manchester City F.C. season"
+    ],
+    "modifiee_a": "2026-12-18T19:19:14Z"
+   },
+   "periode": {
+    "cle": "2026-12-18",
+    "libelle": "Week-end du 18 au 21 décembre"
+   },
+   "domicile": {
+    "id": "manchester-city",
+    "nom": "Manchester City",
+    "court": "Man. City"
+   },
+   "exterieur": {
+    "id": "hull-city",
+    "nom": "Hull City",
+    "court": "Hull"
+   },
+   "contexte": {
+    "titre": "Léger avantage pour Manchester City",
+    "lecture": [
+     "Selon le moteur, Manchester City gagne environ 5 fois sur 10. Dans les 5 autres cas, c'est le nul ou Hull City.",
+     "Au classement : Manchester City 3e avec 24 points, Hull City 4e avec 24 points.",
+     "Forme du moment : Hull City a pris 13 points sur 15 lors de ses 5 derniers matchs, Manchester City 6."
+    ],
+    "angles_morts": [
+     "Les absents, les suspendus et les retours de blessure.",
+     "Les compositions et les choix des entraîneurs.",
+     "La fatigue d'un match de coupe d'Europe ou d'un long déplacement, l'enjeu et la météo."
+    ],
+    "domicile": {
+     "table": {
+      "joues": 13,
+      "v": 7,
+      "n": 3,
+      "d": 3,
+      "bp": 25,
+      "bc": 18,
+      "points": 24,
+      "rang": 3
+     },
+     "forme": [
+      {
+       "adversaire": "Chelsea",
+       "lieu": "D",
+       "score": [
+        3,
+        3
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Brentford",
+       "lieu": "E",
+       "score": [
+        1,
+        1
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Leeds",
+       "lieu": "D",
+       "score": [
+        2,
+        0
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Fulham",
+       "lieu": "D",
+       "score": [
+        1,
+        1
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Nottingham Forest",
+       "lieu": "E",
+       "score": [
+        1,
+        3
+       ],
+       "issue": "D"
+      }
+     ],
+     "lieu": {
+      "joues": 8,
+      "v": 5,
+      "n": 2,
+      "d": 1,
+      "bp": 17,
+      "bc": 11
+     },
+     "forces": {
+      "attaque": 1,
+      "defense": 3,
+      "sur": 20
+     }
+    },
+    "exterieur": {
+     "table": {
+      "joues": 15,
+      "v": 6,
+      "n": 6,
+      "d": 3,
+      "bp": 21,
+      "bc": 14,
+      "points": 24,
+      "rang": 4
+     },
+     "forme": [
+      {
+       "adversaire": "Tottenham",
+       "lieu": "D",
+       "score": [
+        2,
+        0
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Bournemouth",
+       "lieu": "E",
+       "score": [
+        2,
+        0
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Nottingham Forest",
+       "lieu": "D",
+       "score": [
+        1,
+        1
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Crystal Palace",
+       "lieu": "E",
+       "score": [
+        3,
+        2
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Brighton",
+       "lieu": "D",
+       "score": [
+        2,
+        0
+       ],
+       "issue": "V"
+      }
+     ],
+     "lieu": {
+      "joues": 7,
+      "v": 3,
+      "n": 1,
+      "d": 3,
+      "bp": 9,
+      "bc": 8
+     },
+     "forces": {
+      "attaque": 11,
+      "defense": 2,
+      "sur": 20
+     }
+    },
+    "face_a_face": {
+     "depuis": "2013-14",
+     "bilan": {
+      "joues": 6,
+      "v": 5,
+      "n": 1,
+      "d": 0,
+      "bp": 15,
+      "bc": 4
+     },
+     "bilan_ici": {
+      "joues": 3,
+      "v": 2,
+      "n": 1,
+      "d": 0,
+      "bp": 6,
+      "bc": 2
+     },
+     "derniers": [
+      {
+       "saison": "2016-17",
+       "domicile": "Manchester City",
+       "exterieur": "Hull City",
+       "score": [
+        3,
+        1
+       ]
+      },
+      {
+       "saison": "2016-17",
+       "domicile": "Hull City",
+       "exterieur": "Manchester City",
+       "score": [
+        0,
+        3
+       ]
+      },
+      {
+       "saison": "2014-15",
+       "domicile": "Manchester City",
+       "exterieur": "Hull City",
+       "score": [
+        1,
+        1
+       ]
+      },
+      {
+       "saison": "2014-15",
+       "domicile": "Hull City",
+       "exterieur": "Manchester City",
+       "score": [
+        2,
+        4
+       ]
+      },
+      {
+       "saison": "2013-14",
+       "domicile": "Hull City",
+       "exterieur": "Manchester City",
+       "score": [
+        0,
+        2
+       ]
+      },
+      {
+       "saison": "2013-14",
+       "domicile": "Manchester City",
+       "exterieur": "Hull City",
+       "score": [
+        2,
+        0
+       ]
+      }
+     ]
+    },
+    "equipes_au_classement": 20
+   },
+   "enquete": null,
+   "p_domicile": 0.5168,
+   "p_nul": 0.2697,
+   "p_exterieur": 0.2136,
+   "buts_attendus": [
+    1.62,
+    0.96
+   ],
+   "scores_probables": [
+    {
+     "domicile": 1,
+     "exterieur": 1,
+     "p": 0.1286
+    },
+    {
+     "domicile": 1,
+     "exterieur": 0,
+     "p": 0.1115
+    },
+    {
+     "domicile": 2,
+     "exterieur": 0,
+     "p": 0.0991
+    },
+    {
+     "domicile": 2,
+     "exterieur": 1,
+     "p": 0.0955
+    }
+   ],
+   "promu_sans_passe": [],
+   "date_a_confirmer": false
+  },
+  {
+   "id": "PL:2026-27:nottingham-forest:everton",
+   "competition": "PL",
+   "competition_nom": "Premier League",
+   "jour": "2026-12-20",
+   "date_confirmee": true,
+   "coup_d_envoi": "2026-12-20T14:00+00:00",
+   "stade": "City Ground",
+   "journee": 16,
+   "source_date": {
+    "pages": [
+     "2026–27 Everton F.C. season",
+     "2026–27 Nottingham Forest F.C. season"
+    ],
+    "modifiee_a": "2026-12-18T15:51:50Z"
+   },
+   "periode": {
+    "cle": "2026-12-18",
+    "libelle": "Week-end du 18 au 21 décembre"
+   },
+   "domicile": {
+    "id": "nottingham-forest",
+    "nom": "Nottingham Forest",
+    "court": "Nottingham"
+   },
+   "exterieur": {
+    "id": "everton",
+    "nom": "Everton",
+    "court": "Everton"
+   },
+   "contexte": {
+    "titre": "Léger avantage pour Nottingham Forest",
+    "lecture": [
+     "Selon le moteur, Nottingham Forest gagne environ 4 fois sur 10. Dans les 6 autres cas, c'est le nul ou Everton.",
+     "Au classement : Nottingham Forest 14e avec 15 points, Everton 12e avec 17 points.",
+     "Forme proche sur les 5 derniers matchs : 6 points sur 15 pour Nottingham Forest, 4 pour Everton."
+    ],
+    "angles_morts": [
+     "Les absents, les suspendus et les retours de blessure.",
+     "Les compositions et les choix des entraîneurs.",
+     "La fatigue d'un match de coupe d'Europe ou d'un long déplacement, l'enjeu et la météo."
+    ],
+    "domicile": {
+     "table": {
+      "joues": 15,
+      "v": 3,
+      "n": 6,
+      "d": 6,
+      "bp": 15,
+      "bc": 20,
+      "points": 15,
+      "rang": 14
+     },
+     "forme": [
+      {
+       "adversaire": "Sunderland",
+       "lieu": "E",
+       "score": [
+        2,
+        2
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Brighton",
+       "lieu": "D",
+       "score": [
+        0,
+        0
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Hull City",
+       "lieu": "E",
+       "score": [
+        1,
+        1
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Chelsea",
+       "lieu": "D",
+       "score": [
+        3,
+        2
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Bournemouth",
+       "lieu": "E",
+       "score": [
+        0,
+        2
+       ],
+       "issue": "D"
+      }
+     ],
+     "lieu": {
+      "joues": 7,
+      "v": 2,
+      "n": 2,
+      "d": 3,
+      "bp": 6,
+      "bc": 6
+     },
+     "forces": {
+      "attaque": 13,
+      "defense": 10,
+      "sur": 20
+     }
+    },
+    "exterieur": {
+     "table": {
+      "joues": 14,
+      "v": 4,
+      "n": 5,
+      "d": 5,
+      "bp": 16,
+      "bc": 20,
+      "points": 17,
+      "rang": 12
+     },
+     "forme": [
+      {
+       "adversaire": "Brighton",
+       "lieu": "E",
+       "score": [
+        1,
+        2
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Fulham",
+       "lieu": "D",
+       "score": [
+        2,
+        2
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Aston Villa",
+       "lieu": "E",
+       "score": [
+        1,
+        2
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Brentford",
+       "lieu": "E",
+       "score": [
+        0,
+        4
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Coventry",
+       "lieu": "D",
+       "score": [
+        3,
+        1
+       ],
+       "issue": "V"
+      }
+     ],
+     "lieu": {
+      "joues": 8,
+      "v": 1,
+      "n": 3,
+      "d": 4,
+      "bp": 6,
+      "bc": 13
+     },
+     "forces": {
+      "attaque": 17,
+      "defense": 9,
+      "sur": 20
+     }
+    },
+    "face_a_face": {
+     "depuis": "2022-23",
+     "bilan": {
+      "joues": 8,
+      "v": 1,
+      "n": 2,
+      "d": 5,
+      "bp": 5,
+      "bc": 12
+     },
+     "bilan_ici": {
+      "joues": 4,
+      "v": 0,
+      "n": 1,
+      "d": 3,
+      "bp": 2,
+      "bc": 6
+     },
+     "derniers": [
+      {
+       "saison": "2025-26",
+       "domicile": "Nottingham Forest",
+       "exterieur": "Everton",
+       "score": [
+        0,
+        2
+       ]
+      },
+      {
+       "saison": "2025-26",
+       "domicile": "Everton",
+       "exterieur": "Nottingham Forest",
+       "score": [
+        3,
+        0
+       ]
+      },
+      {
+       "saison": "2024-25",
+       "domicile": "Nottingham Forest",
+       "exterieur": "Everton",
+       "score": [
+        0,
+        1
+       ]
+      },
+      {
+       "saison": "2024-25",
+       "domicile": "Everton",
+       "exterieur": "Nottingham Forest",
+       "score": [
+        0,
+        2
+       ]
+      },
+      {
+       "saison": "2023-24",
+       "domicile": "Everton",
+       "exterieur": "Nottingham Forest",
+       "score": [
+        2,
+        0
+       ]
+      },
+      {
+       "saison": "2023-24",
+       "domicile": "Nottingham Forest",
+       "exterieur": "Everton",
+       "score": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    "equipes_au_classement": 20
+   },
+   "enquete": null,
+   "p_domicile": 0.4223,
+   "p_nul": 0.3005,
+   "p_exterieur": 0.2772,
+   "buts_attendus": [
+    1.32,
+    1.02
+   ],
+   "scores_probables": [
+    {
+     "domicile": 1,
+     "exterieur": 1,
+     "p": 0.1416
+    },
+    {
+     "domicile": 1,
+     "exterieur": 0,
+     "p": 0.115
+    },
+    {
+     "domicile": 0,
+     "exterieur": 0,
+     "p": 0.108
+    },
+    {
+     "domicile": 0,
+     "exterieur": 1,
+     "p": 0.0864
+    }
+   ],
+   "promu_sans_passe": [],
+   "date_a_confirmer": false
+  },
+  {
+   "id": "PL:2026-27:sunderland:crystal-palace",
+   "competition": "PL",
+   "competition_nom": "Premier League",
+   "jour": "2026-12-20",
+   "date_confirmee": false,
+   "coup_d_envoi": null,
+   "stade": "Stadium of Light",
+   "journee": 16,
+   "periode": {
+    "cle": "2026-12-18",
+    "libelle": "Week-end du 18 au 21 décembre"
+   },
+   "domicile": {
+    "id": "sunderland",
+    "nom": "Sunderland",
+    "court": "Sunderland"
+   },
+   "exterieur": {
+    "id": "crystal-palace",
+    "nom": "Crystal Palace",
+    "court": "C. Palace"
+   },
+   "contexte": {
+    "titre": "Match ouvert",
+    "lecture": [
+     "Aucune issue ne se détache : Sunderland 40 %, nul 29 %, Crystal Palace 31 %.",
+     "Au classement : Sunderland 20e avec 10 points, Crystal Palace 18e avec 11 points.",
+     "Forme proche sur les 5 derniers matchs : 5 points sur 15 pour Sunderland, 4 pour Crystal Palace."
+    ],
+    "angles_morts": [
+     "Les absents, les suspendus et les retours de blessure.",
+     "Les compositions et les choix des entraîneurs.",
+     "La fatigue d'un match de coupe d'Europe ou d'un long déplacement, l'enjeu et la météo."
+    ],
+    "domicile": {
+     "table": {
+      "joues": 14,
+      "v": 2,
+      "n": 4,
+      "d": 8,
+      "bp": 11,
+      "bc": 23,
+      "points": 10,
+      "rang": 20
+     },
+     "forme": [
+      {
+       "adversaire": "Nottingham Forest",
+       "lieu": "D",
+       "score": [
+        2,
+        2
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Liverpool",
+       "lieu": "E",
+       "score": [
+        1,
+        2
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Tottenham",
+       "lieu": "D",
+       "score": [
+        0,
+        2
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Aston Villa",
+       "lieu": "E",
+       "score": [
+        0,
+        0
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Chelsea",
+       "lieu": "D",
+       "score": [
+        1,
+        0
+       ],
+       "issue": "V"
+      }
+     ],
+     "lieu": {
+      "joues": 7,
+      "v": 2,
+      "n": 2,
+      "d": 3,
+      "bp": 4,
+      "bc": 8
+     },
+     "forces": {
+      "attaque": 20,
+      "defense": 13,
+      "sur": 20
+     }
+    },
+    "exterieur": {
+     "table": {
+      "joues": 14,
+      "v": 3,
+      "n": 2,
+      "d": 9,
+      "bp": 20,
+      "bc": 31,
+      "points": 11,
+      "rang": 18
+     },
+     "forme": [
+      {
+       "adversaire": "Manchester United",
+       "lieu": "D",
+       "score": [
+        2,
+        1
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Aston Villa",
+       "lieu": "E",
+       "score": [
+        3,
+        3
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Chelsea",
+       "lieu": "E",
+       "score": [
+        1,
+        2
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Hull City",
+       "lieu": "D",
+       "score": [
+        2,
+        3
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Coventry",
+       "lieu": "E",
+       "score": [
+        2,
+        3
+       ],
+       "issue": "D"
+      }
+     ],
+     "lieu": {
+      "joues": 7,
+      "v": 1,
+      "n": 2,
+      "d": 4,
+      "bp": 9,
+      "bc": 14
+     },
+     "forces": {
+      "attaque": 12,
+      "defense": 18,
+      "sur": 20
+     }
+    },
+    "face_a_face": {
+     "depuis": "2013-14",
+     "bilan": {
+      "joues": 10,
+      "v": 4,
+      "n": 3,
+      "d": 3,
+      "bp": 16,
+      "bc": 14
+     },
+     "bilan_ici": {
+      "joues": 5,
+      "v": 1,
+      "n": 2,
+      "d": 2,
+      "bp": 7,
+      "bc": 10
+     },
+     "derniers": [
+      {
+       "saison": "2025-26",
+       "domicile": "Sunderland",
+       "exterieur": "Crystal Palace",
+       "score": [
+        2,
+        1
+       ]
+      },
+      {
+       "saison": "2025-26",
+       "domicile": "Crystal Palace",
+       "exterieur": "Sunderland",
+       "score": [
+        0,
+        0
+       ]
+      },
+      {
+       "saison": "2016-17",
+       "domicile": "Crystal Palace",
+       "exterieur": "Sunderland",
+       "score": [
+        0,
+        4
+       ]
+      },
+      {
+       "saison": "2016-17",
+       "domicile": "Sunderland",
+       "exterieur": "Crystal Palace",
+       "score": [
+        2,
+        3
+       ]
+      },
+      {
+       "saison": "2015-16",
+       "domicile": "Sunderland",
+       "exterieur": "Crystal Palace",
+       "score": [
+        2,
+        2
+       ]
+      },
+      {
+       "saison": "2015-16",
+       "domicile": "Crystal Palace",
+       "exterieur": "Sunderland",
+       "score": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    "equipes_au_classement": 20
+   },
+   "enquete": null,
+   "p_domicile": 0.395,
+   "p_nul": 0.2903,
+   "p_exterieur": 0.3147,
+   "buts_attendus": [
+    1.35,
+    1.18
+   ],
+   "scores_probables": [
+    {
+     "domicile": 1,
+     "exterieur": 1,
+     "p": 0.1385
+    },
+    {
+     "domicile": 1,
+     "exterieur": 0,
+     "p": 0.0959
+    },
+    {
+     "domicile": 0,
+     "exterieur": 0,
+     "p": 0.0913
+    },
+    {
+     "domicile": 2,
+     "exterieur": 1,
+     "p": 0.0856
+    }
+   ],
+   "promu_sans_passe": [],
+   "date_a_confirmer": false
+  },
+  {
+   "id": "PL:2026-27:aston-villa:leeds-united",
+   "competition": "PL",
+   "competition_nom": "Premier League",
+   "jour": "2026-12-26",
+   "date_confirmee": true,
+   "coup_d_envoi": "2026-12-26T12:30+00:00",
+   "stade": "Villa Park",
+   "journee": 17,
+   "source_date": {
+    "pages": [
+     "2026–27 Aston Villa F.C. season",
+     "2026–27 Leeds United F.C. season"
+    ],
+    "modifiee_a": "2026-12-17T19:40:25Z"
+   },
+   "periode": {
+    "cle": "2026-12-25",
+    "libelle": "Week-end du 25 au 28 décembre"
+   },
+   "domicile": {
+    "id": "aston-villa",
+    "nom": "Aston Villa",
+    "court": "Aston Villa"
+   },
+   "exterieur": {
+    "id": "leeds-united",
+    "nom": "Leeds",
+    "court": "Leeds"
+   },
+   "contexte": {
+    "titre": "Léger avantage pour Aston Villa",
+    "lecture": [
+     "Selon le moteur, Aston Villa gagne environ 5 fois sur 10. Dans les 5 autres cas, c'est le nul ou Leeds.",
+     "Au classement : Aston Villa 7e avec 22 points, Leeds 11e avec 20 points.",
+     "Forme proche sur les 5 derniers matchs : 9 points sur 15 pour Aston Villa, 10 pour Leeds."
+    ],
+    "angles_morts": [
+     "Les absents, les suspendus et les retours de blessure.",
+     "Les compositions et les choix des entraîneurs.",
+     "La fatigue d'un match de coupe d'Europe ou d'un long déplacement, l'enjeu et la météo."
+    ],
+    "domicile": {
+     "table": {
+      "joues": 15,
+      "v": 5,
+      "n": 7,
+      "d": 3,
+      "bp": 27,
+      "bc": 23,
+      "points": 22,
+      "rang": 7
+     },
+     "forme": [
+      {
+       "adversaire": "Coventry",
+       "lieu": "E",
+       "score": [
+        6,
+        0
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Crystal Palace",
+       "lieu": "D",
+       "score": [
+        3,
+        3
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Everton",
+       "lieu": "D",
+       "score": [
+        2,
+        1
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Ipswich",
+       "lieu": "E",
+       "score": [
+        2,
+        2
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Sunderland",
+       "lieu": "D",
+       "score": [
+        0,
+        0
+       ],
+       "issue": "N"
+      }
+     ],
+     "lieu": {
+      "joues": 8,
+      "v": 2,
+      "n": 4,
+      "d": 2,
+      "bp": 11,
+      "bc": 11
+     },
+     "forces": {
+      "attaque": 5,
+      "defense": 14,
+      "sur": 20
+     }
+    },
+    "exterieur": {
+     "table": {
+      "joues": 13,
+      "v": 5,
+      "n": 5,
+      "d": 3,
+      "bp": 14,
+      "bc": 10,
+      "points": 20,
+      "rang": 11
+     },
+     "forme": [
+      {
+       "adversaire": "Liverpool",
+       "lieu": "E",
+       "score": [
+        0,
+        0
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Ipswich",
+       "lieu": "D",
+       "score": [
+        2,
+        1
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Manchester City",
+       "lieu": "E",
+       "score": [
+        0,
+        2
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Coventry",
+       "lieu": "D",
+       "score": [
+        3,
+        0
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Tottenham",
+       "lieu": "D",
+       "score": [
+        1,
+        0
+       ],
+       "issue": "V"
+      }
+     ],
+     "lieu": {
+      "joues": 7,
+      "v": 1,
+      "n": 3,
+      "d": 3,
+      "bp": 3,
+      "bc": 7
+     },
+     "forces": {
+      "attaque": 15,
+      "defense": 6,
+      "sur": 20
+     }
+    },
+    "face_a_face": {
+     "depuis": "2020-21",
+     "bilan": {
+      "joues": 8,
+      "v": 4,
+      "n": 3,
+      "d": 1,
+      "bp": 12,
+      "bc": 9
+     },
+     "bilan_ici": {
+      "joues": 4,
+      "v": 1,
+      "n": 2,
+      "d": 1,
+      "bp": 6,
+      "bc": 8
+     },
+     "derniers": [
+      {
+       "saison": "2025-26",
+       "domicile": "Aston Villa",
+       "exterieur": "Leeds",
+       "score": [
+        1,
+        1
+       ]
+      },
+      {
+       "saison": "2025-26",
+       "domicile": "Leeds",
+       "exterieur": "Aston Villa",
+       "score": [
+        1,
+        2
+       ]
+      },
+      {
+       "saison": "2022-23",
+       "domicile": "Aston Villa",
+       "exterieur": "Leeds",
+       "score": [
+        2,
+        1
+       ]
+      },
+      {
+       "saison": "2022-23",
+       "domicile": "Leeds",
+       "exterieur": "Aston Villa",
+       "score": [
+        0,
+        0
+       ]
+      },
+      {
+       "saison": "2021-22",
+       "domicile": "Leeds",
+       "exterieur": "Aston Villa",
+       "score": [
+        0,
+        3
+       ]
+      },
+      {
+       "saison": "2021-22",
+       "domicile": "Aston Villa",
+       "exterieur": "Leeds",
+       "score": [
+        3,
+        3
+       ]
+      }
+     ]
+    },
+    "equipes_au_classement": 20
+   },
+   "enquete": null,
+   "p_domicile": 0.4563,
+   "p_nul": 0.2761,
+   "p_exterieur": 0.2676,
+   "buts_attendus": [
+    1.54,
+    1.13
+   ],
+   "scores_probables": [
+    {
+     "domicile": 1,
+     "exterieur": 1,
+     "p": 0.1318
+    },
+    {
+     "domicile": 1,
+     "exterieur": 0,
+     "p": 0.0962
+    },
+    {
+     "domicile": 2,
+     "exterieur": 1,
+     "p": 0.0927
+    },
+    {
+     "domicile": 2,
+     "exterieur": 0,
+     "p": 0.0824
+    }
+   ],
+   "promu_sans_passe": [],
+   "date_a_confirmer": false
+  },
+  {
+   "id": "PL:2026-27:everton:sunderland",
+   "competition": "PL",
+   "competition_nom": "Premier League",
+   "jour": "2026-12-26",
+   "date_confirmee": true,
+   "coup_d_envoi": "2026-12-26T15:00+00:00",
+   "stade": "Hill Dickinson Stadium",
+   "journee": 17,
+   "source_date": {
+    "pages": [
+     "2026–27 Everton F.C. season",
+     "2026–27 Sunderland A.F.C. season"
+    ],
+    "modifiee_a": "2026-12-18T15:51:50Z"
+   },
+   "periode": {
+    "cle": "2026-12-25",
+    "libelle": "Week-end du 25 au 28 décembre"
+   },
+   "domicile": {
+    "id": "everton",
+    "nom": "Everton",
+    "court": "Everton"
+   },
+   "exterieur": {
+    "id": "sunderland",
+    "nom": "Sunderland",
+    "court": "Sunderland"
+   },
+   "contexte": {
+    "titre": "Léger avantage pour Everton",
+    "lecture": [
+     "Selon le moteur, Everton gagne environ 4 fois sur 10. Dans les 6 autres cas, c'est le nul ou Sunderland.",
+     "Au classement : Everton 12e avec 17 points, Sunderland 20e avec 10 points.",
+     "Forme proche sur les 5 derniers matchs : 4 points sur 15 pour Everton, 5 pour Sunderland."
+    ],
+    "angles_morts": [
+     "Les absents, les suspendus et les retours de blessure.",
+     "Les compositions et les choix des entraîneurs.",
+     "La fatigue d'un match de coupe d'Europe ou d'un long déplacement, l'enjeu et la météo."
+    ],
+    "domicile": {
+     "table": {
+      "joues": 14,
+      "v": 4,
+      "n": 5,
+      "d": 5,
+      "bp": 16,
+      "bc": 20,
+      "points": 17,
+      "rang": 12
+     },
+     "forme": [
+      {
+       "adversaire": "Brighton",
+       "lieu": "E",
+       "score": [
+        1,
+        2
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Fulham",
+       "lieu": "D",
+       "score": [
+        2,
+        2
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Aston Villa",
+       "lieu": "E",
+       "score": [
+        1,
+        2
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Brentford",
+       "lieu": "E",
+       "score": [
+        0,
+        4
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Coventry",
+       "lieu": "D",
+       "score": [
+        3,
+        1
+       ],
+       "issue": "V"
+      }
+     ],
+     "lieu": {
+      "joues": 6,
+      "v": 3,
+      "n": 2,
+      "d": 1,
+      "bp": 10,
+      "bc": 7
+     },
+     "forces": {
+      "attaque": 17,
+      "defense": 9,
+      "sur": 20
+     }
+    },
+    "exterieur": {
+     "table": {
+      "joues": 14,
+      "v": 2,
+      "n": 4,
+      "d": 8,
+      "bp": 11,
+      "bc": 23,
+      "points": 10,
+      "rang": 20
+     },
+     "forme": [
+      {
+       "adversaire": "Nottingham Forest",
+       "lieu": "D",
+       "score": [
+        2,
+        2
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Liverpool",
+       "lieu": "E",
+       "score": [
+        1,
+        2
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Tottenham",
+       "lieu": "D",
+       "score": [
+        0,
+        2
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Aston Villa",
+       "lieu": "E",
+       "score": [
+        0,
+        0
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Chelsea",
+       "lieu": "D",
+       "score": [
+        1,
+        0
+       ],
+       "issue": "V"
+      }
+     ],
+     "lieu": {
+      "joues": 7,
+      "v": 0,
+      "n": 2,
+      "d": 5,
+      "bp": 7,
+      "bc": 15
+     },
+     "forces": {
+      "attaque": 20,
+      "defense": 13,
+      "sur": 20
+     }
+    },
+    "face_a_face": {
+     "depuis": "2012-13",
+     "bilan": {
+      "joues": 12,
+      "v": 5,
+      "n": 2,
+      "d": 5,
+      "bp": 17,
+      "bc": 15
+     },
+     "bilan_ici": {
+      "joues": 6,
+      "v": 3,
+      "n": 0,
+      "d": 3,
+      "bp": 11,
+      "bc": 9
+     },
+     "derniers": [
+      {
+       "saison": "2025-26",
+       "domicile": "Everton",
+       "exterieur": "Sunderland",
+       "score": [
+        1,
+        3
+       ]
+      },
+      {
+       "saison": "2025-26",
+       "domicile": "Sunderland",
+       "exterieur": "Everton",
+       "score": [
+        1,
+        1
+       ]
+      },
+      {
+       "saison": "2016-17",
+       "domicile": "Everton",
+       "exterieur": "Sunderland",
+       "score": [
+        2,
+        0
+       ]
+      },
+      {
+       "saison": "2016-17",
+       "domicile": "Sunderland",
+       "exterieur": "Everton",
+       "score": [
+        0,
+        3
+       ]
+      },
+      {
+       "saison": "2015-16",
+       "domicile": "Sunderland",
+       "exterieur": "Everton",
+       "score": [
+        3,
+        0
+       ]
+      },
+      {
+       "saison": "2015-16",
+       "domicile": "Everton",
+       "exterieur": "Sunderland",
+       "score": [
+        6,
+        2
+       ]
+      }
+     ]
+    },
+    "equipes_au_classement": 20
+   },
+   "enquete": null,
+   "p_domicile": 0.4483,
+   "p_nul": 0.306,
+   "p_exterieur": 0.2457,
+   "buts_attendus": [
+    1.31,
+    0.9
+   ],
+   "scores_probables": [
+    {
+     "domicile": 1,
+     "exterieur": 1,
+     "p": 0.1412
+    },
+    {
+     "domicile": 1,
+     "exterieur": 0,
+     "p": 0.1312
+    },
+    {
+     "domicile": 0,
+     "exterieur": 0,
+     "p": 0.121
+    },
+    {
+     "domicile": 2,
+     "exterieur": 0,
+     "p": 0.0938
+    }
+   ],
+   "promu_sans_passe": [],
+   "date_a_confirmer": false
+  },
+  {
+   "id": "PL:2026-27:fulham:brighton-and-hove-albion",
+   "competition": "PL",
+   "competition_nom": "Premier League",
+   "jour": "2026-12-26",
+   "date_confirmee": true,
+   "coup_d_envoi": "2026-12-26T15:00+00:00",
+   "stade": "Craven Cottage",
+   "journee": 17,
+   "source_date": {
+    "pages": [
+     "2026–27 Brighton & Hove Albion F.C. season",
+     "2026–27 Fulham F.C. season"
+    ],
+    "modifiee_a": "2026-12-18T19:05:26Z"
+   },
+   "periode": {
+    "cle": "2026-12-25",
+    "libelle": "Week-end du 25 au 28 décembre"
+   },
+   "domicile": {
+    "id": "fulham",
+    "nom": "Fulham",
+    "court": "Fulham"
+   },
+   "exterieur": {
+    "id": "brighton-and-hove-albion",
+    "nom": "Brighton",
+    "court": "Brighton"
+   },
+   "contexte": {
+    "titre": "Match ouvert",
+    "lecture": [
+     "Aucune issue ne se détache : Fulham 31 %, nul 30 %, Brighton 39 %.",
+     "Au classement : Fulham 16e avec 13 points, Brighton 2e avec 24 points.",
+     "Forme proche sur les 5 derniers matchs : 4 points sur 15 pour Fulham, 5 pour Brighton."
+    ],
+    "angles_morts": [
+     "Les absents, les suspendus et les retours de blessure.",
+     "Les compositions et les choix des entraîneurs.",
+     "La fatigue d'un match de coupe d'Europe ou d'un long déplacement, l'enjeu et la météo."
+    ],
+    "domicile": {
+     "table": {
+      "joues": 14,
+      "v": 2,
+      "n": 7,
+      "d": 5,
+      "bp": 15,
+      "bc": 18,
+      "points": 13,
+      "rang": 16
+     },
+     "forme": [
+      {
+       "adversaire": "Everton",
+       "lieu": "E",
+       "score": [
+        2,
+        2
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Tottenham",
+       "lieu": "E",
+       "score": [
+        1,
+        1
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Bournemouth",
+       "lieu": "D",
+       "score": [
+        1,
+        2
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Manchester City",
+       "lieu": "E",
+       "score": [
+        1,
+        1
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Newcastle",
+       "lieu": "D",
+       "score": [
+        1,
+        1
+       ],
+       "issue": "N"
+      }
+     ],
+     "lieu": {
+      "joues": 6,
+      "v": 1,
+      "n": 2,
+      "d": 3,
+      "bp": 8,
+      "bc": 10
+     },
+     "forces": {
+      "attaque": 16,
+      "defense": 8,
+      "sur": 20
+     }
+    },
+    "exterieur": {
+     "table": {
+      "joues": 14,
+      "v": 7,
+      "n": 3,
+      "d": 4,
+      "bp": 23,
+      "bc": 11,
+      "points": 24,
+      "rang": 2
+     },
+     "forme": [
+      {
+       "adversaire": "Everton",
+       "lieu": "D",
+       "score": [
+        2,
+        1
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Nottingham Forest",
+       "lieu": "E",
+       "score": [
+        0,
+        0
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Bournemouth",
+       "lieu": "E",
+       "score": [
+        0,
+        0
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Newcastle",
+       "lieu": "D",
+       "score": [
+        0,
+        1
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Hull City",
+       "lieu": "E",
+       "score": [
+        0,
+        2
+       ],
+       "issue": "D"
+      }
+     ],
+     "lieu": {
+      "joues": 8,
+      "v": 3,
+      "n": 2,
+      "d": 3,
+      "bp": 11,
+      "bc": 8
+     },
+     "forces": {
+      "attaque": 9,
+      "defense": 4,
+      "sur": 20
+     }
+    },
+    "face_a_face": {
+     "depuis": "2018-19",
+     "bilan": {
+      "joues": 12,
+      "v": 6,
+      "n": 5,
+      "d": 1,
+      "bp": 20,
+      "bc": 11
+     },
+     "bilan_ici": {
+      "joues": 6,
+      "v": 5,
+      "n": 1,
+      "d": 0,
+      "bp": 14,
+      "bc": 5
+     },
+     "derniers": [
+      {
+       "saison": "2025-26",
+       "domicile": "Fulham",
+       "exterieur": "Brighton",
+       "score": [
+        2,
+        1
+       ]
+      },
+      {
+       "saison": "2025-26",
+       "domicile": "Brighton",
+       "exterieur": "Fulham",
+       "score": [
+        1,
+        1
+       ]
+      },
+      {
+       "saison": "2024-25",
+       "domicile": "Brighton",
+       "exterieur": "Fulham",
+       "score": [
+        2,
+        1
+       ]
+      },
+      {
+       "saison": "2024-25",
+       "domicile": "Fulham",
+       "exterieur": "Brighton",
+       "score": [
+        3,
+        1
+       ]
+      },
+      {
+       "saison": "2023-24",
+       "domicile": "Fulham",
+       "exterieur": "Brighton",
+       "score": [
+        3,
+        0
+       ]
+      },
+      {
+       "saison": "2023-24",
+       "domicile": "Brighton",
+       "exterieur": "Fulham",
+       "score": [
+        1,
+        1
+       ]
+      }
+     ]
+    },
+    "equipes_au_classement": 20
+   },
+   "enquete": null,
+   "p_domicile": 0.3099,
+   "p_nul": 0.2995,
+   "p_exterieur": 0.3907,
+   "buts_attendus": [
+    1.12,
+    1.28
+   ],
+   "scores_probables": [
+    {
+     "domicile": 1,
+     "exterieur": 1,
+     "p": 0.142
+    },
+    {
+     "domicile": 0,
+     "exterieur": 1,
+     "p": 0.1047
+    },
+    {
+     "domicile": 0,
+     "exterieur": 0,
+     "p": 0.1029
+    },
+    {
+     "domicile": 1,
+     "exterieur": 0,
+     "p": 0.0896
+    }
+   ],
+   "promu_sans_passe": [],
+   "date_a_confirmer": false
+  },
+  {
+   "id": "PL:2026-27:hull-city:liverpool",
+   "competition": "PL",
+   "competition_nom": "Premier League",
+   "jour": "2026-12-26",
+   "date_confirmee": true,
+   "coup_d_envoi": "2026-12-26T17:30+00:00",
+   "stade": "MKM Stadium",
+   "journee": 17,
+   "source_date": {
+    "pages": [
+     "2026–27 Hull City A.F.C. season",
+     "2026–27 Liverpool F.C. season"
+    ],
+    "modifiee_a": "2026-12-18T21:30:45Z"
+   },
+   "periode": {
+    "cle": "2026-12-25",
+    "libelle": "Week-end du 25 au 28 décembre"
+   },
+   "domicile": {
+    "id": "hull-city",
+    "nom": "Hull City",
+    "court": "Hull"
+   },
+   "exterieur": {
+    "id": "liverpool",
+    "nom": "Liverpool",
+    "court": "Liverpool"
+   },
+   "contexte": {
+    "titre": "Match ouvert",
+    "lecture": [
+     "Aucune issue ne se détache : Hull City 35 %, nul 30 %, Liverpool 35 %.",
+     "Au classement : Hull City 4e avec 24 points, Liverpool 6e avec 22 points.",
+     "Forme proche sur les 5 derniers matchs : 13 points sur 15 pour Hull City, 10 pour Liverpool."
+    ],
+    "angles_morts": [
+     "Les absents, les suspendus et les retours de blessure.",
+     "Les compositions et les choix des entraîneurs.",
+     "La fatigue d'un match de coupe d'Europe ou d'un long déplacement, l'enjeu et la météo."
+    ],
+    "domicile": {
+     "table": {
+      "joues": 15,
+      "v": 6,
+      "n": 6,
+      "d": 3,
+      "bp": 21,
+      "bc": 14,
+      "points": 24,
+      "rang": 4
+     },
+     "forme": [
+      {
+       "adversaire": "Tottenham",
+       "lieu": "D",
+       "score": [
+        2,
+        0
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Bournemouth",
+       "lieu": "E",
+       "score": [
+        2,
+        0
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Nottingham Forest",
+       "lieu": "D",
+       "score": [
+        1,
+        1
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Crystal Palace",
+       "lieu": "E",
+       "score": [
+        3,
+        2
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Brighton",
+       "lieu": "D",
+       "score": [
+        2,
+        0
+       ],
+       "issue": "V"
+      }
+     ],
+     "lieu": {
+      "joues": 8,
+      "v": 3,
+      "n": 5,
+      "d": 0,
+      "bp": 12,
+      "bc": 6
+     },
+     "forces": {
+      "attaque": 11,
+      "defense": 2,
+      "sur": 20
+     }
+    },
+    "exterieur": {
+     "table": {
+      "joues": 11,
+      "v": 6,
+      "n": 4,
+      "d": 1,
+      "bp": 16,
+      "bc": 8,
+      "points": 22,
+      "rang": 6
+     },
+     "forme": [
+      {
+       "adversaire": "Leeds",
+       "lieu": "D",
+       "score": [
+        0,
+        0
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Sunderland",
+       "lieu": "D",
+       "score": [
+        2,
+        1
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Crystal Palace",
+       "lieu": "E",
+       "score": [
+        3,
+        1
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Arsenal",
+       "lieu": "D",
+       "score": [
+        0,
+        1
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Brighton",
+       "lieu": "D",
+       "score": [
+        2,
+        0
+       ],
+       "issue": "V"
+      }
+     ],
+     "lieu": {
+      "joues": 5,
+      "v": 4,
+      "n": 1,
+      "d": 0,
+      "bp": 10,
+      "bc": 4
+     },
+     "forces": {
+      "attaque": 3,
+      "defense": 5,
+      "sur": 20
+     }
+    },
+    "face_a_face": {
+     "depuis": "2013-14",
+     "bilan": {
+      "joues": 6,
+      "v": 3,
+      "n": 1,
+      "d": 2,
+      "bp": 7,
+      "bc": 8
+     },
+     "bilan_ici": {
+      "joues": 3,
+      "v": 3,
+      "n": 0,
+      "d": 0,
+      "bp": 6,
+      "bc": 1
+     },
+     "derniers": [
+      {
+       "saison": "2016-17",
+       "domicile": "Hull City",
+       "exterieur": "Liverpool",
+       "score": [
+        2,
+        0
+       ]
+      },
+      {
+       "saison": "2016-17",
+       "domicile": "Liverpool",
+       "exterieur": "Hull City",
+       "score": [
+        5,
+        1
+       ]
+      },
+      {
+       "saison": "2014-15",
+       "domicile": "Hull City",
+       "exterieur": "Liverpool",
+       "score": [
+        1,
+        0
+       ]
+      },
+      {
+       "saison": "2014-15",
+       "domicile": "Liverpool",
+       "exterieur": "Hull City",
+       "score": [
+        0,
+        0
+       ]
+      },
+      {
+       "saison": "2013-14",
+       "domicile": "Liverpool",
+       "exterieur": "Hull City",
+       "score": [
+        2,
+        0
+       ]
+      },
+      {
+       "saison": "2013-14",
+       "domicile": "Hull City",
+       "exterieur": "Liverpool",
+       "score": [
+        3,
+        1
+       ]
+      }
+     ]
+    },
+    "equipes_au_classement": 20
+   },
+   "enquete": null,
+   "p_domicile": 0.3506,
+   "p_nul": 0.2973,
+   "p_exterieur": 0.3521,
+   "buts_attendus": [
+    1.22,
+    1.22
+   ],
+   "scores_probables": [
+    {
+     "domicile": 1,
+     "exterieur": 1,
+     "p": 0.1415
+    },
+    {
+     "domicile": 0,
+     "exterieur": 0,
+     "p": 0.0985
+    },
+    {
+     "domicile": 0,
+     "exterieur": 1,
+     "p": 0.0942
+    },
+    {
+     "domicile": 1,
+     "exterieur": 0,
+     "p": 0.094
+    }
+   ],
+   "promu_sans_passe": [],
+   "date_a_confirmer": false
+  },
+  {
+   "id": "PL:2026-27:ipswich-town:brentford",
+   "competition": "PL",
+   "competition_nom": "Premier League",
+   "jour": "2026-12-26",
+   "date_confirmee": true,
+   "coup_d_envoi": "2026-12-26T15:00+00:00",
+   "stade": "Portman Road",
+   "journee": 17,
+   "source_date": {
+    "pages": [
+     "2026–27 Brentford F.C. season",
+     "2026–27 Ipswich Town F.C. season"
+    ],
+    "modifiee_a": "2026-12-17T19:36:09Z"
+   },
+   "periode": {
+    "cle": "2026-12-25",
+    "libelle": "Week-end du 25 au 28 décembre"
+   },
+   "domicile": {
+    "id": "ipswich-town",
+    "nom": "Ipswich",
+    "court": "Ipswich"
+   },
+   "exterieur": {
+    "id": "brentford",
+    "nom": "Brentford",
+    "court": "Brentford"
+   },
+   "contexte": {
+    "titre": "Avantage pour Brentford",
+    "lecture": [
+     "Selon le moteur, Brentford gagne environ 6 fois sur 10. Dans les 4 autres cas, c'est le nul ou Ipswich.",
+     "Au classement : Ipswich 17e avec 12 points, Brentford 5e avec 22 points.",
+     "Forme du moment : Brentford a pris 8 points sur 15 lors de ses 5 derniers matchs, Ipswich 1.",
+     "Match annoncé ouvert : 3,2 buts attendus au total."
+    ],
+    "angles_morts": [
+     "Les absents, les suspendus et les retours de blessure.",
+     "Les compositions et les choix des entraîneurs.",
+     "La fatigue d'un match de coupe d'Europe ou d'un long déplacement, l'enjeu et la météo."
+    ],
+    "domicile": {
+     "table": {
+      "joues": 15,
+      "v": 3,
+      "n": 3,
+      "d": 9,
+      "bp": 18,
+      "bc": 31,
+      "points": 12,
+      "rang": 17
+     },
+     "forme": [
+      {
+       "adversaire": "Newcastle",
+       "lieu": "D",
+       "score": [
+        0,
+        3
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Leeds",
+       "lieu": "E",
+       "score": [
+        1,
+        2
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Coventry",
+       "lieu": "E",
+       "score": [
+        0,
+        2
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Aston Villa",
+       "lieu": "D",
+       "score": [
+        2,
+        2
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Tottenham",
+       "lieu": "E",
+       "score": [
+        0,
+        2
+       ],
+       "issue": "D"
+      }
+     ],
+     "lieu": {
+      "joues": 7,
+      "v": 2,
+      "n": 2,
+      "d": 3,
+      "bp": 8,
+      "bc": 12
+     },
+     "forces": {
+      "attaque": 18,
+      "defense": 19,
+      "sur": 20
+     }
+    },
+    "exterieur": {
+     "table": {
+      "joues": 14,
+      "v": 5,
+      "n": 7,
+      "d": 2,
+      "bp": 26,
+      "bc": 13,
+      "points": 22,
+      "rang": 5
+     },
+     "forme": [
+      {
+       "adversaire": "Manchester City",
+       "lieu": "D",
+       "score": [
+        1,
+        1
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Arsenal",
+       "lieu": "D",
+       "score": [
+        1,
+        1
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Manchester United",
+       "lieu": "E",
+       "score": [
+        4,
+        0
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Everton",
+       "lieu": "D",
+       "score": [
+        4,
+        0
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Brighton",
+       "lieu": "E",
+       "score": [
+        0,
+        2
+       ],
+       "issue": "D"
+      }
+     ],
+     "lieu": {
+      "joues": 6,
+      "v": 1,
+      "n": 4,
+      "d": 1,
+      "bp": 10,
+      "bc": 8
+     },
+     "forces": {
+      "attaque": 6,
+      "defense": 7,
+      "sur": 20
+     }
+    },
+    "face_a_face": {
+     "depuis": "2024-25",
+     "bilan": {
+      "joues": 2,
+      "v": 0,
+      "n": 0,
+      "d": 2,
+      "bp": 3,
+      "bc": 5
+     },
+     "bilan_ici": {
+      "joues": 1,
+      "v": 0,
+      "n": 0,
+      "d": 1,
+      "bp": 0,
+      "bc": 1
+     },
+     "derniers": [
+      {
+       "saison": "2024-25",
+       "domicile": "Ipswich",
+       "exterieur": "Brentford",
+       "score": [
+        0,
+        1
+       ]
+      },
+      {
+       "saison": "2024-25",
+       "domicile": "Brentford",
+       "exterieur": "Ipswich",
+       "score": [
+        4,
+        3
+       ]
+      }
+     ]
+    },
+    "equipes_au_classement": 20
+   },
+   "enquete": null,
+   "p_domicile": 0.1856,
+   "p_nul": 0.2214,
+   "p_exterieur": 0.5931,
+   "buts_attendus": [
+    1.13,
+    2.12
+   ],
+   "scores_probables": [
+    {
+     "domicile": 1,
+     "exterieur": 1,
+     "p": 0.1014
+    },
+    {
+     "domicile": 1,
+     "exterieur": 2,
+     "p": 0.0985
+    },
+    {
+     "domicile": 0,
+     "exterieur": 2,
+     "p": 0.0875
+    },
+    {
+     "domicile": 0,
+     "exterieur": 1,
+     "p": 0.074
+    }
+   ],
+   "promu_sans_passe": [],
+   "date_a_confirmer": false
+  },
+  {
+   "id": "PL:2026-27:newcastle-united:manchester-city",
+   "competition": "PL",
+   "competition_nom": "Premier League",
+   "jour": "2026-12-26",
+   "date_confirmee": true,
+   "coup_d_envoi": "2026-12-26T20:00+00:00",
+   "stade": "St James' Park",
+   "journee": 17,
+   "source_date": {
+    "pages": [
+     "2026–27 Manchester City F.C. season",
+     "2026–27 Newcastle United F.C. season"
+    ],
+    "modifiee_a": "2026-12-17T23:23:21Z"
+   },
+   "periode": {
+    "cle": "2026-12-25",
+    "libelle": "Week-end du 25 au 28 décembre"
+   },
+   "domicile": {
+    "id": "newcastle-united",
+    "nom": "Newcastle",
+    "court": "Newcastle"
+   },
+   "exterieur": {
+    "id": "manchester-city",
+    "nom": "Manchester City",
+    "court": "Man. City"
+   },
+   "contexte": {
+    "titre": "Léger avantage pour Manchester City",
+    "lecture": [
+     "Selon le moteur, Manchester City gagne environ 4 fois sur 10. Dans les 6 autres cas, c'est le nul ou Newcastle.",
+     "Au classement : Newcastle 8e avec 22 points, Manchester City 3e avec 24 points.",
+     "Forme du moment : Newcastle a pris 11 points sur 15 lors de ses 5 derniers matchs, Manchester City 6."
+    ],
+    "angles_morts": [
+     "Les absents, les suspendus et les retours de blessure.",
+     "Les compositions et les choix des entraîneurs.",
+     "La fatigue d'un match de coupe d'Europe ou d'un long déplacement, l'enjeu et la météo."
+    ],
+    "domicile": {
+     "table": {
+      "joues": 14,
+      "v": 6,
+      "n": 4,
+      "d": 4,
+      "bp": 21,
+      "bc": 19,
+      "points": 22,
+      "rang": 8
+     },
+     "forme": [
+      {
+       "adversaire": "Ipswich",
+       "lieu": "E",
+       "score": [
+        3,
+        0
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Manchester United",
+       "lieu": "D",
+       "score": [
+        2,
+        1
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Brighton",
+       "lieu": "E",
+       "score": [
+        1,
+        0
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Arsenal",
+       "lieu": "D",
+       "score": [
+        2,
+        2
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Fulham",
+       "lieu": "E",
+       "score": [
+        1,
+        1
+       ],
+       "issue": "N"
+      }
+     ],
+     "lieu": {
+      "joues": 7,
+      "v": 2,
+      "n": 3,
+      "d": 2,
+      "bp": 10,
+      "bc": 10
+     },
+     "forces": {
+      "attaque": 7,
+      "defense": 12,
+      "sur": 20
+     }
+    },
+    "exterieur": {
+     "table": {
+      "joues": 13,
+      "v": 7,
+      "n": 3,
+      "d": 3,
+      "bp": 25,
+      "bc": 18,
+      "points": 24,
+      "rang": 3
+     },
+     "forme": [
+      {
+       "adversaire": "Chelsea",
+       "lieu": "D",
+       "score": [
+        3,
+        3
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Brentford",
+       "lieu": "E",
+       "score": [
+        1,
+        1
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Leeds",
+       "lieu": "D",
+       "score": [
+        2,
+        0
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Fulham",
+       "lieu": "D",
+       "score": [
+        1,
+        1
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Nottingham Forest",
+       "lieu": "E",
+       "score": [
+        1,
+        3
+       ],
+       "issue": "D"
+      }
+     ],
+     "lieu": {
+      "joues": 5,
+      "v": 2,
+      "n": 1,
+      "d": 2,
+      "bp": 8,
+      "bc": 7
+     },
+     "forces": {
+      "attaque": 1,
+      "defense": 3,
+      "sur": 20
+     }
+    },
+    "face_a_face": {
+     "depuis": "2012-13",
+     "bilan": {
+      "joues": 26,
+      "v": 2,
+      "n": 4,
+      "d": 20,
+      "bp": 21,
+      "bc": 73
+     },
+     "bilan_ici": {
+      "joues": 13,
+      "v": 2,
+      "n": 4,
+      "d": 7,
+      "bp": 17,
+      "bc": 28
+     },
+     "derniers": [
+      {
+       "saison": "2025-26",
+       "domicile": "Manchester City",
+       "exterieur": "Newcastle",
+       "score": [
+        2,
+        1
+       ]
+      },
+      {
+       "saison": "2025-26",
+       "domicile": "Newcastle",
+       "exterieur": "Manchester City",
+       "score": [
+        2,
+        1
+       ]
+      },
+      {
+       "saison": "2024-25",
+       "domicile": "Manchester City",
+       "exterieur": "Newcastle",
+       "score": [
+        4,
+        0
+       ]
+      },
+      {
+       "saison": "2024-25",
+       "domicile": "Newcastle",
+       "exterieur": "Manchester City",
+       "score": [
+        1,
+        1
+       ]
+      },
+      {
+       "saison": "2023-24",
+       "domicile": "Newcastle",
+       "exterieur": "Manchester City",
+       "score": [
+        2,
+        3
+       ]
+      },
+      {
+       "saison": "2023-24",
+       "domicile": "Manchester City",
+       "exterieur": "Newcastle",
+       "score": [
+        1,
+        0
+       ]
+      }
+     ]
+    },
+    "equipes_au_classement": 20
+   },
+   "enquete": null,
+   "p_domicile": 0.3058,
+   "p_nul": 0.2569,
+   "p_exterieur": 0.4373,
+   "buts_attendus": [
+    1.38,
+    1.69
+   ],
+   "scores_probables": [
+    {
+     "domicile": 1,
+     "exterieur": 1,
+     "p": 0.1183
+    },
+    {
+     "domicile": 1,
+     "exterieur": 2,
+     "p": 0.0913
+    },
+    {
+     "domicile": 2,
+     "exterieur": 1,
+     "p": 0.0749
+    },
+    {
+     "domicile": 0,
+     "exterieur": 1,
+     "p": 0.0685
+    }
+   ],
+   "promu_sans_passe": [],
+   "date_a_confirmer": false
+  },
+  {
+   "id": "PL:2026-27:tottenham-hotspur:bournemouth",
+   "competition": "PL",
+   "competition_nom": "Premier League",
+   "jour": "2026-12-26",
+   "date_confirmee": true,
+   "coup_d_envoi": "2026-12-26T15:00+00:00",
+   "stade": "Tottenham Hotspur Stadium",
+   "journee": 17,
+   "source_date": {
+    "pages": [
+     "2026–27 AFC Bournemouth season",
+     "2026–27 Tottenham Hotspur F.C. season"
+    ],
+    "modifiee_a": "2026-12-17T17:57:27Z"
+   },
+   "periode": {
+    "cle": "2026-12-25",
+    "libelle": "Week-end du 25 au 28 décembre"
+   },
+   "domicile": {
+    "id": "tottenham-hotspur",
+    "nom": "Tottenham",
+    "court": "Tottenham"
+   },
+   "exterieur": {
+    "id": "bournemouth",
+    "nom": "Bournemouth",
+    "court": "Bournemouth"
+   },
+   "contexte": {
+    "titre": "Match ouvert",
+    "lecture": [
+     "Aucune issue ne se détache : Tottenham 35 %, nul 28 %, Bournemouth 37 %.",
+     "Au classement : Tottenham 13e avec 16 points, Bournemouth 9e avec 22 points.",
+     "Forme proche sur les 5 derniers matchs : 7 points sur 15 pour Tottenham, 7 pour Bournemouth."
+    ],
+    "angles_morts": [
+     "Les absents, les suspendus et les retours de blessure.",
+     "Les compositions et les choix des entraîneurs.",
+     "La fatigue d'un match de coupe d'Europe ou d'un long déplacement, l'enjeu et la météo."
+    ],
+    "domicile": {
+     "table": {
+      "joues": 13,
+      "v": 4,
+      "n": 4,
+      "d": 5,
+      "bp": 13,
+      "bc": 14,
+      "points": 16,
+      "rang": 13
+     },
+     "forme": [
+      {
+       "adversaire": "Hull City",
+       "lieu": "E",
+       "score": [
+        0,
+        2
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Fulham",
+       "lieu": "D",
+       "score": [
+        1,
+        1
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Sunderland",
+       "lieu": "E",
+       "score": [
+        2,
+        0
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Ipswich",
+       "lieu": "D",
+       "score": [
+        2,
+        0
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Leeds",
+       "lieu": "E",
+       "score": [
+        0,
+        1
+       ],
+       "issue": "D"
+      }
+     ],
+     "lieu": {
+      "joues": 7,
+      "v": 3,
+      "n": 2,
+      "d": 2,
+      "bp": 10,
+      "bc": 7
+     },
+     "forces": {
+      "attaque": 14,
+      "defense": 16,
+      "sur": 20
+     }
+    },
+    "exterieur": {
+     "table": {
+      "joues": 15,
+      "v": 6,
+      "n": 4,
+      "d": 5,
+      "bp": 21,
+      "bc": 21,
+      "points": 22,
+      "rang": 9
+     },
+     "forme": [
+      {
+       "adversaire": "Arsenal",
+       "lieu": "E",
+       "score": [
+        1,
+        4
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Hull City",
+       "lieu": "D",
+       "score": [
+        0,
+        2
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Brighton",
+       "lieu": "D",
+       "score": [
+        0,
+        0
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Fulham",
+       "lieu": "E",
+       "score": [
+        2,
+        1
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Nottingham Forest",
+       "lieu": "D",
+       "score": [
+        2,
+        0
+       ],
+       "issue": "V"
+      }
+     ],
+     "lieu": {
+      "joues": 7,
+      "v": 3,
+      "n": 1,
+      "d": 3,
+      "bp": 12,
+      "bc": 15
+     },
+     "forces": {
+      "attaque": 10,
+      "defense": 11,
+      "sur": 20
+     }
+    },
+    "face_a_face": {
+     "depuis": "2015-16",
+     "bilan": {
+      "joues": 18,
+      "v": 10,
+      "n": 3,
+      "d": 5,
+      "bp": 39,
+      "bc": 18
+     },
+     "bilan_ici": {
+      "joues": 9,
+      "v": 6,
+      "n": 1,
+      "d": 2,
+      "bp": 23,
+      "bc": 9
+     },
+     "derniers": [
+      {
+       "saison": "2025-26",
+       "domicile": "Bournemouth",
+       "exterieur": "Tottenham",
+       "score": [
+        3,
+        2
+       ]
+      },
+      {
+       "saison": "2025-26",
+       "domicile": "Tottenham",
+       "exterieur": "Bournemouth",
+       "score": [
+        0,
+        1
+       ]
+      },
+      {
+       "saison": "2024-25",
+       "domicile": "Tottenham",
+       "exterieur": "Bournemouth",
+       "score": [
+        2,
+        2
+       ]
+      },
+      {
+       "saison": "2024-25",
+       "domicile": "Bournemouth",
+       "exterieur": "Tottenham",
+       "score": [
+        1,
+        0
+       ]
+      },
+      {
+       "saison": "2023-24",
+       "domicile": "Tottenham",
+       "exterieur": "Bournemouth",
+       "score": [
+        3,
+        1
+       ]
+      },
+      {
+       "saison": "2023-24",
+       "domicile": "Bournemouth",
+       "exterieur": "Tottenham",
+       "score": [
+        0,
+        2
+       ]
+      }
+     ]
+    },
+    "equipes_au_classement": 20
+   },
+   "enquete": null,
+   "p_domicile": 0.3545,
+   "p_nul": 0.2775,
+   "p_exterieur": 0.368,
+   "buts_attendus": [
+    1.36,
+    1.39
+   ],
+   "scores_probables": [
+    {
+     "domicile": 1,
+     "exterieur": 1,
+     "p": 0.1319
+    },
+    {
+     "domicile": 1,
+     "exterieur": 2,
+     "p": 0.084
+    },
+    {
+     "domicile": 2,
+     "exterieur": 1,
+     "p": 0.0822
+    },
+    {
+     "domicile": 0,
+     "exterieur": 1,
+     "p": 0.0777
+    }
+   ],
+   "promu_sans_passe": [],
+   "date_a_confirmer": false
+  },
+  {
+   "id": "PL:2026-27:coventry-city:chelsea",
+   "competition": "PL",
+   "competition_nom": "Premier League",
+   "jour": "2026-12-27",
+   "date_confirmee": false,
+   "coup_d_envoi": null,
+   "stade": "Coventry Building Society Arena",
+   "journee": 17,
+   "source_date": {
+    "pages": [
+     "2026–27 Chelsea F.C. season",
+     "2026–27 Coventry City F.C. season"
+    ],
+    "modifiee_a": "2026-12-18T18:20:08Z"
+   },
+   "periode": {
+    "cle": "2026-12-25",
+    "libelle": "Week-end du 25 au 28 décembre"
+   },
+   "domicile": {
+    "id": "coventry-city",
+    "nom": "Coventry",
+    "court": "Coventry"
+   },
+   "exterieur": {
+    "id": "chelsea",
+    "nom": "Chelsea",
+    "court": "Chelsea"
+   },
+   "contexte": {
+    "titre": "Avantage pour Chelsea",
+    "lecture": [
+     "Selon le moteur, Chelsea gagne environ 6 fois sur 10. Dans les 4 autres cas, c'est le nul ou Coventry.",
+     "Au classement : Coventry 15e avec 15 points, Chelsea 10e avec 20 points.",
+     "Forme proche sur les 5 derniers matchs : 6 points sur 15 pour Coventry, 7 pour Chelsea.",
+     "Match annoncé ouvert : 3,6 buts attendus au total."
+    ],
+    "angles_morts": [
+     "Les absents, les suspendus et les retours de blessure.",
+     "Les compositions et les choix des entraîneurs.",
+     "La fatigue d'un match de coupe d'Europe ou d'un long déplacement, l'enjeu et la météo."
+    ],
+    "domicile": {
+     "table": {
+      "joues": 15,
+      "v": 5,
+      "n": 0,
+      "d": 10,
+      "bp": 16,
+      "bc": 33,
+      "points": 15,
+      "rang": 15
+     },
+     "forme": [
+      {
+       "adversaire": "Aston Villa",
+       "lieu": "D",
+       "score": [
+        0,
+        6
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Manchester United",
+       "lieu": "E",
+       "score": [
+        1,
+        3
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Ipswich",
+       "lieu": "D",
+       "score": [
+        2,
+        0
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Leeds",
+       "lieu": "E",
+       "score": [
+        0,
+        3
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Crystal Palace",
+       "lieu": "D",
+       "score": [
+        3,
+        2
+       ],
+       "issue": "V"
+      }
+     ],
+     "lieu": {
+      "joues": 8,
+      "v": 4,
+      "n": 0,
+      "d": 4,
+      "bp": 12,
+      "bc": 17
+     },
+     "forces": {
+      "attaque": 19,
+      "defense": 20,
+      "sur": 20
+     }
+    },
+    "exterieur": {
+     "table": {
+      "joues": 12,
+      "v": 6,
+      "n": 2,
+      "d": 4,
+      "bp": 26,
+      "bc": 21,
+      "points": 20,
+      "rang": 10
+     },
+     "forme": [
+      {
+       "adversaire": "Manchester City",
+       "lieu": "E",
+       "score": [
+        3,
+        3
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Crystal Palace",
+       "lieu": "D",
+       "score": [
+        2,
+        1
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Nottingham Forest",
+       "lieu": "E",
+       "score": [
+        2,
+        3
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Sunderland",
+       "lieu": "E",
+       "score": [
+        0,
+        1
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Manchester United",
+       "lieu": "D",
+       "score": [
+        2,
+        0
+       ],
+       "issue": "V"
+      }
+     ],
+     "lieu": {
+      "joues": 7,
+      "v": 2,
+      "n": 1,
+      "d": 4,
+      "bp": 11,
+      "bc": 14
+     },
+     "forces": {
+      "attaque": 4,
+      "defense": 15,
+      "sur": 20
+     }
+    },
+    "face_a_face": {
+     "depuis": null,
+     "bilan": {
+      "joues": 0,
+      "v": 0,
+      "n": 0,
+      "d": 0,
+      "bp": 0,
+      "bc": 0
+     },
+     "bilan_ici": {
+      "joues": 0,
+      "v": 0,
+      "n": 0,
+      "d": 0,
+      "bp": 0,
+      "bc": 0
+     },
+     "derniers": []
+    },
+    "equipes_au_classement": 20
+   },
+   "enquete": null,
+   "p_domicile": 0.1844,
+   "p_nul": 0.2043,
+   "p_exterieur": 0.6114,
+   "buts_attendus": [
+    1.25,
+    2.35
+   ],
+   "scores_probables": [
+    {
+     "domicile": 1,
+     "exterieur": 2,
+     "p": 0.0942
+    },
+    {
+     "domicile": 1,
+     "exterieur": 1,
+     "p": 0.0874
+    },
+    {
+     "domicile": 0,
+     "exterieur": 2,
+     "p": 0.0752
+    },
+    {
+     "domicile": 1,
+     "exterieur": 3,
+     "p": 0.0739
+    }
+   ],
+   "promu_sans_passe": [],
+   "date_a_confirmer": false
+  },
+  {
+   "id": "PL:2026-27:crystal-palace:arsenal",
+   "competition": "PL",
+   "competition_nom": "Premier League",
+   "jour": "2026-12-27",
+   "date_confirmee": true,
+   "coup_d_envoi": "2026-12-27T19:00+00:00",
+   "stade": "Selhurst Park",
+   "journee": 17,
+   "source_date": {
+    "pages": [
+     "2026–27 Arsenal F.C. season",
+     "2026–27 Crystal Palace F.C. season"
+    ],
+    "modifiee_a": "2026-12-18T11:26:08Z"
+   },
+   "periode": {
+    "cle": "2026-12-25",
+    "libelle": "Week-end du 25 au 28 décembre"
+   },
+   "domicile": {
+    "id": "crystal-palace",
+    "nom": "Crystal Palace",
+    "court": "C. Palace"
+   },
+   "exterieur": {
+    "id": "arsenal",
+    "nom": "Arsenal",
+    "court": "Arsenal"
+   },
+   "contexte": {
+    "titre": "Avantage pour Arsenal",
+    "lecture": [
+     "Selon le moteur, Arsenal gagne environ 6 fois sur 10. Dans les 4 autres cas, c'est le nul ou Crystal Palace.",
+     "Au classement : Crystal Palace 18e avec 11 points, Arsenal 1er avec 32 points.",
+     "Forme du moment : Arsenal a pris 11 points sur 15 lors de ses 5 derniers matchs, Crystal Palace 4."
+    ],
+    "angles_morts": [
+     "Les absents, les suspendus et les retours de blessure.",
+     "Les compositions et les choix des entraîneurs.",
+     "La fatigue d'un match de coupe d'Europe ou d'un long déplacement, l'enjeu et la météo."
+    ],
+    "domicile": {
+     "table": {
+      "joues": 14,
+      "v": 3,
+      "n": 2,
+      "d": 9,
+      "bp": 20,
+      "bc": 31,
+      "points": 11,
+      "rang": 18
+     },
+     "forme": [
+      {
+       "adversaire": "Manchester United",
+       "lieu": "D",
+       "score": [
+        2,
+        1
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Aston Villa",
+       "lieu": "E",
+       "score": [
+        3,
+        3
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Chelsea",
+       "lieu": "E",
+       "score": [
+        1,
+        2
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Hull City",
+       "lieu": "D",
+       "score": [
+        2,
+        3
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Coventry",
+       "lieu": "E",
+       "score": [
+        2,
+        3
+       ],
+       "issue": "D"
+      }
+     ],
+     "lieu": {
+      "joues": 7,
+      "v": 2,
+      "n": 0,
+      "d": 5,
+      "bp": 11,
+      "bc": 17
+     },
+     "forces": {
+      "attaque": 12,
+      "defense": 18,
+      "sur": 20
+     }
+    },
+    "exterieur": {
+     "table": {
+      "joues": 13,
+      "v": 10,
+      "n": 2,
+      "d": 1,
+      "bp": 22,
+      "bc": 9,
+      "points": 32,
+      "rang": 1
+     },
+     "forme": [
+      {
+       "adversaire": "Bournemouth",
+       "lieu": "D",
+       "score": [
+        4,
+        1
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Brentford",
+       "lieu": "E",
+       "score": [
+        1,
+        1
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Newcastle",
+       "lieu": "E",
+       "score": [
+        2,
+        2
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Hull City",
+       "lieu": "D",
+       "score": [
+        1,
+        0
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Liverpool",
+       "lieu": "E",
+       "score": [
+        1,
+        0
+       ],
+       "issue": "V"
+      }
+     ],
+     "lieu": {
+      "joues": 7,
+      "v": 4,
+      "n": 2,
+      "d": 1,
+      "bp": 8,
+      "bc": 6
+     },
+     "forces": {
+      "attaque": 2,
+      "defense": 1,
+      "sur": 20
+     }
+    },
+    "face_a_face": {
+     "depuis": "2013-14",
+     "bilan": {
+      "joues": 26,
+      "v": 3,
+      "n": 7,
+      "d": 16,
+      "bp": 29,
+      "bc": 54
+     },
+     "bilan_ici": {
+      "joues": 13,
+      "v": 2,
+      "n": 2,
+      "d": 9,
+      "bp": 16,
+      "bc": 25
+     },
+     "derniers": [
+      {
+       "saison": "2025-26",
+       "domicile": "Crystal Palace",
+       "exterieur": "Arsenal",
+       "score": [
+        1,
+        2
+       ]
+      },
+      {
+       "saison": "2025-26",
+       "domicile": "Arsenal",
+       "exterieur": "Crystal Palace",
+       "score": [
+        1,
+        0
+       ]
+      },
+      {
+       "saison": "2024-25",
+       "domicile": "Arsenal",
+       "exterieur": "Crystal Palace",
+       "score": [
+        2,
+        2
+       ]
+      },
+      {
+       "saison": "2024-25",
+       "domicile": "Crystal Palace",
+       "exterieur": "Arsenal",
+       "score": [
+        1,
+        5
+       ]
+      },
+      {
+       "saison": "2023-24",
+       "domicile": "Arsenal",
+       "exterieur": "Crystal Palace",
+       "score": [
+        5,
+        0
+       ]
+      },
+      {
+       "saison": "2023-24",
+       "domicile": "Crystal Palace",
+       "exterieur": "Arsenal",
+       "score": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    "equipes_au_classement": 20
+   },
+   "enquete": null,
+   "p_domicile": 0.1541,
+   "p_nul": 0.2379,
+   "p_exterieur": 0.6081,
+   "buts_attendus": [
+    0.85,
+    1.88
+   ],
+   "scores_probables": [
+    {
+     "domicile": 0,
+     "exterieur": 2,
+     "p": 0.1154
+    },
+    {
+     "domicile": 1,
+     "exterieur": 1,
+     "p": 0.1135
+    },
+    {
+     "domicile": 0,
+     "exterieur": 1,
+     "p": 0.113
+    },
+    {
+     "domicile": 1,
+     "exterieur": 2,
+     "p": 0.098
+    }
+   ],
+   "promu_sans_passe": [],
+   "date_a_confirmer": false
+  },
+  {
+   "id": "PL:2026-27:manchester-united:nottingham-forest",
+   "competition": "PL",
+   "competition_nom": "Premier League",
+   "jour": "2026-12-27",
+   "date_confirmee": true,
+   "coup_d_envoi": "2026-12-27T16:30+00:00",
+   "stade": "Old Trafford",
+   "journee": 17,
+   "source_date": {
+    "pages": [
+     "2026–27 Nottingham Forest F.C. season"
+    ],
+    "modifiee_a": "2026-12-15T20:02:22Z"
+   },
+   "periode": {
+    "cle": "2026-12-25",
+    "libelle": "Week-end du 25 au 28 décembre"
+   },
+   "domicile": {
+    "id": "manchester-united",
+    "nom": "Manchester United",
+    "court": "Man. United"
+   },
+   "exterieur": {
+    "id": "nottingham-forest",
+    "nom": "Nottingham Forest",
+    "court": "Nottingham"
+   },
+   "contexte": {
+    "titre": "Léger avantage pour Manchester United",
+    "lecture": [
+     "Selon le moteur, Manchester United gagne environ 4 fois sur 10. Dans les 6 autres cas, c'est le nul ou Nottingham Forest.",
+     "Au classement : Manchester United 19e avec 10 points, Nottingham Forest 14e avec 15 points.",
+     "Forme proche sur les 5 derniers matchs : 4 points sur 15 pour Manchester United, 6 pour Nottingham Forest."
+    ],
+    "angles_morts": [
+     "Les absents, les suspendus et les retours de blessure.",
+     "Les compositions et les choix des entraîneurs.",
+     "La fatigue d'un match de coupe d'Europe ou d'un long déplacement, l'enjeu et la météo."
+    ],
+    "domicile": {
+     "table": {
+      "joues": 13,
+      "v": 2,
+      "n": 4,
+      "d": 7,
+      "bp": 18,
+      "bc": 27,
+      "points": 10,
+      "rang": 19
+     },
+     "forme": [
+      {
+       "adversaire": "Crystal Palace",
+       "lieu": "E",
+       "score": [
+        1,
+        2
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Coventry",
+       "lieu": "D",
+       "score": [
+        3,
+        1
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Newcastle",
+       "lieu": "E",
+       "score": [
+        1,
+        2
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Brentford",
+       "lieu": "D",
+       "score": [
+        0,
+        4
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Aston Villa",
+       "lieu": "D",
+       "score": [
+        4,
+        4
+       ],
+       "issue": "N"
+      }
+     ],
+     "lieu": {
+      "joues": 7,
+      "v": 2,
+      "n": 2,
+      "d": 3,
+      "bp": 13,
+      "bc": 16
+     },
+     "forces": {
+      "attaque": 8,
+      "defense": 17,
+      "sur": 20
+     }
+    },
+    "exterieur": {
+     "table": {
+      "joues": 15,
+      "v": 3,
+      "n": 6,
+      "d": 6,
+      "bp": 15,
+      "bc": 20,
+      "points": 15,
+      "rang": 14
+     },
+     "forme": [
+      {
+       "adversaire": "Sunderland",
+       "lieu": "E",
+       "score": [
+        2,
+        2
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Brighton",
+       "lieu": "D",
+       "score": [
+        0,
+        0
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Hull City",
+       "lieu": "E",
+       "score": [
+        1,
+        1
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Chelsea",
+       "lieu": "D",
+       "score": [
+        3,
+        2
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Bournemouth",
+       "lieu": "E",
+       "score": [
+        0,
+        2
+       ],
+       "issue": "D"
+      }
+     ],
+     "lieu": {
+      "joues": 8,
+      "v": 1,
+      "n": 4,
+      "d": 3,
+      "bp": 9,
+      "bc": 14
+     },
+     "forces": {
+      "attaque": 13,
+      "defense": 10,
+      "sur": 20
+     }
+    },
+    "face_a_face": {
+     "depuis": "2022-23",
+     "bilan": {
+      "joues": 8,
+      "v": 4,
+      "n": 1,
+      "d": 3,
+      "bp": 16,
+      "bc": 12
+     },
+     "bilan_ici": {
+      "joues": 4,
+      "v": 3,
+      "n": 0,
+      "d": 1,
+      "bp": 11,
+      "bc": 7
+     },
+     "derniers": [
+      {
+       "saison": "2025-26",
+       "domicile": "Manchester United",
+       "exterieur": "Nottingham Forest",
+       "score": [
+        3,
+        2
+       ]
+      },
+      {
+       "saison": "2025-26",
+       "domicile": "Nottingham Forest",
+       "exterieur": "Manchester United",
+       "score": [
+        2,
+        2
+       ]
+      },
+      {
+       "saison": "2024-25",
+       "domicile": "Nottingham Forest",
+       "exterieur": "Manchester United",
+       "score": [
+        1,
+        0
+       ]
+      },
+      {
+       "saison": "2024-25",
+       "domicile": "Manchester United",
+       "exterieur": "Nottingham Forest",
+       "score": [
+        2,
+        3
+       ]
+      },
+      {
+       "saison": "2023-24",
+       "domicile": "Nottingham Forest",
+       "exterieur": "Manchester United",
+       "score": [
+        2,
+        1
+       ]
+      },
+      {
+       "saison": "2023-24",
+       "domicile": "Manchester United",
+       "exterieur": "Nottingham Forest",
+       "score": [
+        3,
+        2
+       ]
+      }
+     ]
+    },
+    "equipes_au_classement": 20
+   },
+   "enquete": null,
+   "p_domicile": 0.4343,
+   "p_nul": 0.2691,
+   "p_exterieur": 0.2966,
+   "buts_attendus": [
+    1.57,
+    1.26
+   ],
+   "scores_probables": [
+    {
+     "domicile": 1,
+     "exterieur": 1,
+     "p": 0.1273
+    },
+    {
+     "domicile": 2,
+     "exterieur": 1,
+     "p": 0.0916
+    },
+    {
+     "domicile": 1,
+     "exterieur": 0,
+     "p": 0.0816
+    },
+    {
+     "domicile": 1,
+     "exterieur": 2,
+     "p": 0.0737
+    }
+   ],
+   "promu_sans_passe": [],
+   "date_a_confirmer": false
+  },
+  {
+   "id": "PL:2026-27:everton:manchester-city",
+   "competition": "PL",
+   "competition_nom": "Premier League",
+   "jour": "2026-12-29",
+   "date_confirmee": true,
+   "coup_d_envoi": "2026-12-29T20:15+00:00",
+   "stade": "Hill Dickinson Stadium",
+   "journee": 18,
+   "source_date": {
+    "pages": [
+     "2026–27 Everton F.C. season",
+     "2026–27 Manchester City F.C. season"
+    ],
+    "modifiee_a": "2026-12-18T15:51:50Z"
+   },
+   "periode": {
+    "cle": "2026-12-29",
+    "libelle": "En semaine, du 29 au 31 décembre"
+   },
+   "domicile": {
+    "id": "everton",
+    "nom": "Everton",
+    "court": "Everton"
+   },
+   "exterieur": {
+    "id": "manchester-city",
+    "nom": "Manchester City",
+    "court": "Man. City"
+   },
+   "contexte": {
+    "titre": "Léger avantage pour Manchester City",
+    "lecture": [
+     "Selon le moteur, Manchester City gagne environ 5 fois sur 10. Dans les 5 autres cas, c'est le nul ou Everton.",
+     "Au classement : Everton 12e avec 17 points, Manchester City 3e avec 24 points.",
+     "Forme proche sur les 5 derniers matchs : 4 points sur 15 pour Everton, 6 pour Manchester City."
+    ],
+    "angles_morts": [
+     "Les absents, les suspendus et les retours de blessure.",
+     "Les compositions et les choix des entraîneurs.",
+     "La fatigue d'un match de coupe d'Europe ou d'un long déplacement, l'enjeu et la météo."
+    ],
+    "domicile": {
+     "table": {
+      "joues": 14,
+      "v": 4,
+      "n": 5,
+      "d": 5,
+      "bp": 16,
+      "bc": 20,
+      "points": 17,
+      "rang": 12
+     },
+     "forme": [
+      {
+       "adversaire": "Brighton",
+       "lieu": "E",
+       "score": [
+        1,
+        2
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Fulham",
+       "lieu": "D",
+       "score": [
+        2,
+        2
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Aston Villa",
+       "lieu": "E",
+       "score": [
+        1,
+        2
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Brentford",
+       "lieu": "E",
+       "score": [
+        0,
+        4
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Coventry",
+       "lieu": "D",
+       "score": [
+        3,
+        1
+       ],
+       "issue": "V"
+      }
+     ],
+     "lieu": {
+      "joues": 6,
+      "v": 3,
+      "n": 2,
+      "d": 1,
+      "bp": 10,
+      "bc": 7
+     },
+     "forces": {
+      "attaque": 17,
+      "defense": 9,
+      "sur": 20
+     }
+    },
+    "exterieur": {
+     "table": {
+      "joues": 13,
+      "v": 7,
+      "n": 3,
+      "d": 3,
+      "bp": 25,
+      "bc": 18,
+      "points": 24,
+      "rang": 3
+     },
+     "forme": [
+      {
+       "adversaire": "Chelsea",
+       "lieu": "D",
+       "score": [
+        3,
+        3
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Brentford",
+       "lieu": "E",
+       "score": [
+        1,
+        1
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Leeds",
+       "lieu": "D",
+       "score": [
+        2,
+        0
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Fulham",
+       "lieu": "D",
+       "score": [
+        1,
+        1
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Nottingham Forest",
+       "lieu": "E",
+       "score": [
+        1,
+        3
+       ],
+       "issue": "D"
+      }
+     ],
+     "lieu": {
+      "joues": 5,
+      "v": 2,
+      "n": 1,
+      "d": 2,
+      "bp": 8,
+      "bc": 7
+     },
+     "forces": {
+      "attaque": 1,
+      "defense": 3,
+      "sur": 20
+     }
+    },
+    "face_a_face": {
+     "depuis": "2012-13",
+     "bilan": {
+      "joues": 28,
+      "v": 2,
+      "n": 8,
+      "d": 18,
+      "bp": 24,
+      "bc": 55
+     },
+     "bilan_ici": {
+      "joues": 14,
+      "v": 2,
+      "n": 2,
+      "d": 10,
+      "bp": 16,
+      "bc": 29
+     },
+     "derniers": [
+      {
+       "saison": "2025-26",
+       "domicile": "Everton",
+       "exterieur": "Manchester City",
+       "score": [
+        3,
+        3
+       ]
+      },
+      {
+       "saison": "2025-26",
+       "domicile": "Manchester City",
+       "exterieur": "Everton",
+       "score": [
+        2,
+        0
+       ]
+      },
+      {
+       "saison": "2024-25",
+       "domicile": "Everton",
+       "exterieur": "Manchester City",
+       "score": [
+        0,
+        2
+       ]
+      },
+      {
+       "saison": "2024-25",
+       "domicile": "Manchester City",
+       "exterieur": "Everton",
+       "score": [
+        1,
+        1
+       ]
+      },
+      {
+       "saison": "2023-24",
+       "domicile": "Manchester City",
+       "exterieur": "Everton",
+       "score": [
+        2,
+        0
+       ]
+      },
+      {
+       "saison": "2023-24",
+       "domicile": "Everton",
+       "exterieur": "Manchester City",
+       "score": [
+        1,
+        3
+       ]
+      }
+     ]
+    },
+    "equipes_au_classement": 20
+   },
+   "enquete": null,
+   "p_domicile": 0.2404,
+   "p_nul": 0.2698,
+   "p_exterieur": 0.4898,
+   "buts_attendus": [
+    1.07,
+    1.61
+   ],
+   "scores_probables": [
+    {
+     "domicile": 1,
+     "exterieur": 1,
+     "p": 0.1288
+    },
+    {
+     "domicile": 0,
+     "exterieur": 1,
+     "p": 0.0998
+    },
+    {
+     "domicile": 1,
+     "exterieur": 2,
+     "p": 0.0952
+    },
+    {
+     "domicile": 0,
+     "exterieur": 2,
+     "p": 0.0892
+    }
+   ],
+   "promu_sans_passe": [],
+   "date_a_confirmer": false
+  },
+  {
+   "id": "PL:2026-27:hull-city:leeds-united",
+   "competition": "PL",
+   "competition_nom": "Premier League",
+   "jour": "2026-12-29",
+   "date_confirmee": true,
+   "coup_d_envoi": "2026-12-29T19:30+00:00",
+   "stade": "MKM Stadium",
+   "journee": 18,
+   "source_date": {
+    "pages": [
+     "2026–27 Hull City A.F.C. season",
+     "2026–27 Leeds United F.C. season"
+    ],
+    "modifiee_a": "2026-12-18T19:19:14Z"
+   },
+   "periode": {
+    "cle": "2026-12-29",
+    "libelle": "En semaine, du 29 au 31 décembre"
+   },
+   "domicile": {
+    "id": "hull-city",
+    "nom": "Hull City",
+    "court": "Hull"
+   },
+   "exterieur": {
+    "id": "leeds-united",
+    "nom": "Leeds",
+    "court": "Leeds"
+   },
+   "contexte": {
+    "titre": "Léger avantage pour Hull City",
+    "lecture": [
+     "Selon le moteur, Hull City gagne environ 4 fois sur 10. Dans les 6 autres cas, c'est le nul ou Leeds.",
+     "Au classement : Hull City 4e avec 24 points, Leeds 11e avec 20 points.",
+     "Forme proche sur les 5 derniers matchs : 13 points sur 15 pour Hull City, 10 pour Leeds.",
+     "Match annoncé fermé : 2,1 buts attendus au total."
+    ],
+    "angles_morts": [
+     "Les absents, les suspendus et les retours de blessure.",
+     "Les compositions et les choix des entraîneurs.",
+     "La fatigue d'un match de coupe d'Europe ou d'un long déplacement, l'enjeu et la météo."
+    ],
+    "domicile": {
+     "table": {
+      "joues": 15,
+      "v": 6,
+      "n": 6,
+      "d": 3,
+      "bp": 21,
+      "bc": 14,
+      "points": 24,
+      "rang": 4
+     },
+     "forme": [
+      {
+       "adversaire": "Tottenham",
+       "lieu": "D",
+       "score": [
+        2,
+        0
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Bournemouth",
+       "lieu": "E",
+       "score": [
+        2,
+        0
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Nottingham Forest",
+       "lieu": "D",
+       "score": [
+        1,
+        1
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Crystal Palace",
+       "lieu": "E",
+       "score": [
+        3,
+        2
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Brighton",
+       "lieu": "D",
+       "score": [
+        2,
+        0
+       ],
+       "issue": "V"
+      }
+     ],
+     "lieu": {
+      "joues": 8,
+      "v": 3,
+      "n": 5,
+      "d": 0,
+      "bp": 12,
+      "bc": 6
+     },
+     "forces": {
+      "attaque": 11,
+      "defense": 2,
+      "sur": 20
+     }
+    },
+    "exterieur": {
+     "table": {
+      "joues": 13,
+      "v": 5,
+      "n": 5,
+      "d": 3,
+      "bp": 14,
+      "bc": 10,
+      "points": 20,
+      "rang": 11
+     },
+     "forme": [
+      {
+       "adversaire": "Liverpool",
+       "lieu": "E",
+       "score": [
+        0,
+        0
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Ipswich",
+       "lieu": "D",
+       "score": [
+        2,
+        1
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Manchester City",
+       "lieu": "E",
+       "score": [
+        0,
+        2
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Coventry",
+       "lieu": "D",
+       "score": [
+        3,
+        0
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Tottenham",
+       "lieu": "D",
+       "score": [
+        1,
+        0
+       ],
+       "issue": "V"
+      }
+     ],
+     "lieu": {
+      "joues": 7,
+      "v": 1,
+      "n": 3,
+      "d": 3,
+      "bp": 3,
+      "bc": 7
+     },
+     "forces": {
+      "attaque": 15,
+      "defense": 6,
+      "sur": 20
+     }
+    },
+    "face_a_face": {
+     "depuis": null,
+     "bilan": {
+      "joues": 0,
+      "v": 0,
+      "n": 0,
+      "d": 0,
+      "bp": 0,
+      "bc": 0
+     },
+     "bilan_ici": {
+      "joues": 0,
+      "v": 0,
+      "n": 0,
+      "d": 0,
+      "bp": 0,
+      "bc": 0
+     },
+     "derniers": []
+    },
+    "equipes_au_classement": 20
+   },
+   "enquete": null,
+   "p_domicile": 0.4322,
+   "p_nul": 0.3173,
+   "p_exterieur": 0.2505,
+   "buts_attendus": [
+    1.23,
+    0.87
+   ],
+   "scores_probables": [
+    {
+     "domicile": 1,
+     "exterieur": 1,
+     "p": 0.1431
+    },
+    {
+     "domicile": 1,
+     "exterieur": 0,
+     "p": 0.1384
+    },
+    {
+     "domicile": 0,
+     "exterieur": 0,
+     "p": 0.1346
+    },
+    {
+     "domicile": 0,
+     "exterieur": 1,
+     "p": 0.0948
+    }
+   ],
+   "promu_sans_passe": [],
+   "date_a_confirmer": false
+  },
+  {
+   "id": "PL:2026-27:tottenham-hotspur:brighton-and-hove-albion",
+   "competition": "PL",
+   "competition_nom": "Premier League",
+   "jour": "2026-12-29",
+   "date_confirmee": true,
+   "coup_d_envoi": "2026-12-29T19:30+00:00",
+   "stade": "Tottenham Hotspur Stadium",
+   "journee": 18,
+   "source_date": {
+    "pages": [
+     "2026–27 Brighton & Hove Albion F.C. season",
+     "2026–27 Tottenham Hotspur F.C. season"
+    ],
+    "modifiee_a": "2026-12-18T19:05:26Z"
+   },
+   "periode": {
+    "cle": "2026-12-29",
+    "libelle": "En semaine, du 29 au 31 décembre"
+   },
+   "domicile": {
+    "id": "tottenham-hotspur",
+    "nom": "Tottenham",
+    "court": "Tottenham"
+   },
+   "exterieur": {
+    "id": "brighton-and-hove-albion",
+    "nom": "Brighton",
+    "court": "Brighton"
+   },
+   "contexte": {
+    "titre": "Match ouvert",
+    "lecture": [
+     "Aucune issue ne se détache : Tottenham 30 %, nul 29 %, Brighton 42 %.",
+     "Au classement : Tottenham 13e avec 16 points, Brighton 2e avec 24 points.",
+     "Forme proche sur les 5 derniers matchs : 7 points sur 15 pour Tottenham, 5 pour Brighton."
+    ],
+    "angles_morts": [
+     "Les absents, les suspendus et les retours de blessure.",
+     "Les compositions et les choix des entraîneurs.",
+     "La fatigue d'un match de coupe d'Europe ou d'un long déplacement, l'enjeu et la météo."
+    ],
+    "domicile": {
+     "table": {
+      "joues": 13,
+      "v": 4,
+      "n": 4,
+      "d": 5,
+      "bp": 13,
+      "bc": 14,
+      "points": 16,
+      "rang": 13
+     },
+     "forme": [
+      {
+       "adversaire": "Hull City",
+       "lieu": "E",
+       "score": [
+        0,
+        2
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Fulham",
+       "lieu": "D",
+       "score": [
+        1,
+        1
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Sunderland",
+       "lieu": "E",
+       "score": [
+        2,
+        0
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Ipswich",
+       "lieu": "D",
+       "score": [
+        2,
+        0
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Leeds",
+       "lieu": "E",
+       "score": [
+        0,
+        1
+       ],
+       "issue": "D"
+      }
+     ],
+     "lieu": {
+      "joues": 7,
+      "v": 3,
+      "n": 2,
+      "d": 2,
+      "bp": 10,
+      "bc": 7
+     },
+     "forces": {
+      "attaque": 14,
+      "defense": 16,
+      "sur": 20
+     }
+    },
+    "exterieur": {
+     "table": {
+      "joues": 14,
+      "v": 7,
+      "n": 3,
+      "d": 4,
+      "bp": 23,
+      "bc": 11,
+      "points": 24,
+      "rang": 2
+     },
+     "forme": [
+      {
+       "adversaire": "Everton",
+       "lieu": "D",
+       "score": [
+        2,
+        1
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Nottingham Forest",
+       "lieu": "E",
+       "score": [
+        0,
+        0
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Bournemouth",
+       "lieu": "E",
+       "score": [
+        0,
+        0
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Newcastle",
+       "lieu": "D",
+       "score": [
+        0,
+        1
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Hull City",
+       "lieu": "E",
+       "score": [
+        0,
+        2
+       ],
+       "issue": "D"
+      }
+     ],
+     "lieu": {
+      "joues": 8,
+      "v": 3,
+      "n": 2,
+      "d": 3,
+      "bp": 11,
+      "bc": 8
+     },
+     "forces": {
+      "attaque": 9,
+      "defense": 4,
+      "sur": 20
+     }
+    },
+    "face_a_face": {
+     "depuis": "2017-18",
+     "bilan": {
+      "joues": 18,
+      "v": 9,
+      "n": 3,
+      "d": 6,
+      "bp": 26,
+      "bc": 26
+     },
+     "bilan_ici": {
+      "joues": 9,
+      "v": 6,
+      "n": 1,
+      "d": 2,
+      "bp": 14,
+      "bc": 11
+     },
+     "derniers": [
+      {
+       "saison": "2025-26",
+       "domicile": "Tottenham",
+       "exterieur": "Brighton",
+       "score": [
+        2,
+        2
+       ]
+      },
+      {
+       "saison": "2025-26",
+       "domicile": "Brighton",
+       "exterieur": "Tottenham",
+       "score": [
+        2,
+        2
+       ]
+      },
+      {
+       "saison": "2024-25",
+       "domicile": "Tottenham",
+       "exterieur": "Brighton",
+       "score": [
+        1,
+        4
+       ]
+      },
+      {
+       "saison": "2024-25",
+       "domicile": "Brighton",
+       "exterieur": "Tottenham",
+       "score": [
+        3,
+        2
+       ]
+      },
+      {
+       "saison": "2023-24",
+       "domicile": "Tottenham",
+       "exterieur": "Brighton",
+       "score": [
+        2,
+        1
+       ]
+      },
+      {
+       "saison": "2023-24",
+       "domicile": "Brighton",
+       "exterieur": "Tottenham",
+       "score": [
+        4,
+        2
+       ]
+      }
+     ]
+    },
+    "equipes_au_classement": 20
+   },
+   "enquete": null,
+   "p_domicile": 0.2969,
+   "p_nul": 0.2859,
+   "p_exterieur": 0.4172,
+   "buts_attendus": [
+    1.16,
+    1.41
+   ],
+   "scores_probables": [
+    {
+     "domicile": 1,
+     "exterieur": 1,
+     "p": 0.1365
+    },
+    {
+     "domicile": 0,
+     "exterieur": 1,
+     "p": 0.0966
+    },
+    {
+     "domicile": 1,
+     "exterieur": 2,
+     "p": 0.0884
+    },
+    {
+     "domicile": 0,
+     "exterieur": 0,
+     "p": 0.0878
+    }
+   ],
+   "promu_sans_passe": [],
+   "date_a_confirmer": false
+  },
+  {
+   "id": "LIGA:2026-27:athletic:real-betis-balompie",
+   "competition": "LIGA",
+   "competition_nom": "Liga",
+   "jour": "2026-12-21",
+   "date_confirmee": true,
+   "coup_d_envoi": "2026-12-21T20:00+00:00",
+   "stade": "San Mamés",
+   "journee": 17,
+   "source_date": {
+    "pages": [
+     "2026–27 Athletic Bilbao season",
+     "2026–27 Real Betis season"
+    ],
+    "modifiee_a": "2026-12-14T10:14:20Z"
+   },
+   "periode": {
+    "cle": "2026-12-18",
+    "libelle": "Week-end du 18 au 21 décembre"
+   },
+   "domicile": {
+    "id": "athletic",
+    "nom": "Athletic Bilbao",
+    "court": "Athletic"
+   },
+   "exterieur": {
+    "id": "real-betis-balompie",
+    "nom": "Betis Séville",
+    "court": "Betis"
+   },
+   "contexte": {
+    "titre": "Léger avantage pour Athletic Bilbao",
+    "lecture": [
+     "Selon le moteur, Athletic Bilbao gagne environ 4 fois sur 10. Dans les 6 autres cas, c'est le nul ou Betis Séville.",
+     "Au classement : Athletic Bilbao 10e avec 20 points, Betis Séville 4e avec 30 points.",
+     "Forme proche sur les 5 derniers matchs : 8 points sur 15 pour Athletic Bilbao, 10 pour Betis Séville."
+    ],
+    "angles_morts": [
+     "Les absents, les suspendus et les retours de blessure.",
+     "Les compositions et les choix des entraîneurs.",
+     "La fatigue d'un match de coupe d'Europe ou d'un long déplacement, l'enjeu et la météo."
+    ],
+    "domicile": {
+     "table": {
+      "joues": 14,
+      "v": 5,
+      "n": 5,
+      "d": 4,
+      "bp": 23,
+      "bc": 15,
+      "points": 20,
+      "rang": 10
+     },
+     "forme": [
+      {
+       "adversaire": "La Corogne",
+       "lieu": "E",
+       "score": [
+        1,
+        1
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Malaga",
+       "lieu": "E",
+       "score": [
+        4,
+        3
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Espanyol Barcelone",
+       "lieu": "D",
+       "score": [
+        0,
+        1
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Osasuna",
+       "lieu": "E",
+       "score": [
+        1,
+        1
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Getafe",
+       "lieu": "D",
+       "score": [
+        4,
+        0
+       ],
+       "issue": "V"
+      }
+     ],
+     "lieu": {
+      "joues": 6,
+      "v": 2,
+      "n": 2,
+      "d": 2,
+      "bp": 9,
+      "bc": 5
+     },
+     "forces": {
+      "attaque": 9,
+      "defense": 5,
+      "sur": 20
+     }
+    },
+    "exterieur": {
+     "table": {
+      "joues": 15,
+      "v": 9,
+      "n": 3,
+      "d": 3,
+      "bp": 27,
+      "bc": 22,
+      "points": 30,
+      "rang": 4
+     },
+     "forme": [
+      {
+       "adversaire": "Racing Santander",
+       "lieu": "D",
+       "score": [
+        1,
+        1
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Atlético de Madrid",
+       "lieu": "E",
+       "score": [
+        6,
+        5
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Rayo Vallecano",
+       "lieu": "D",
+       "score": [
+        0,
+        1
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Elche",
+       "lieu": "E",
+       "score": [
+        2,
+        0
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Malaga",
+       "lieu": "D",
+       "score": [
+        2,
+        1
+       ],
+       "issue": "V"
+      }
+     ],
+     "lieu": {
+      "joues": 7,
+      "v": 4,
+      "n": 2,
+      "d": 1,
+      "bp": 14,
+      "bc": 12
+     },
+     "forces": {
+      "attaque": 5,
+      "defense": 10,
+      "sur": 20
+     }
+    },
+    "face_a_face": {
+     "depuis": "2012-13",
+     "bilan": {
+      "joues": 26,
+      "v": 14,
+      "n": 6,
+      "d": 6,
+      "bp": 45,
+      "bc": 30
+     },
+     "bilan_ici": {
+      "joues": 13,
+      "v": 10,
+      "n": 1,
+      "d": 2,
+      "bp": 28,
+      "bc": 15
+     },
+     "derniers": [
+      {
+       "saison": "2025-26",
+       "domicile": "Athletic Bilbao",
+       "exterieur": "Betis Séville",
+       "score": [
+        2,
+        1
+       ]
+      },
+      {
+       "saison": "2025-26",
+       "domicile": "Betis Séville",
+       "exterieur": "Athletic Bilbao",
+       "score": [
+        1,
+        2
+       ]
+      },
+      {
+       "saison": "2024-25",
+       "domicile": "Betis Séville",
+       "exterieur": "Athletic Bilbao",
+       "score": [
+        2,
+        2
+       ]
+      },
+      {
+       "saison": "2024-25",
+       "domicile": "Athletic Bilbao",
+       "exterieur": "Betis Séville",
+       "score": [
+        1,
+        1
+       ]
+      },
+      {
+       "saison": "2023-24",
+       "domicile": "Betis Séville",
+       "exterieur": "Athletic Bilbao",
+       "score": [
+        3,
+        1
+       ]
+      },
+      {
+       "saison": "2023-24",
+       "domicile": "Athletic Bilbao",
+       "exterieur": "Betis Séville",
+       "score": [
+        4,
+        2
+       ]
+      }
+     ]
+    },
+    "equipes_au_classement": 20
+   },
+   "enquete": null,
+   "p_domicile": 0.4207,
+   "p_nul": 0.2658,
+   "p_exterieur": 0.3135,
+   "buts_attendus": [
+    1.5,
+    1.26
+   ],
+   "scores_probables": [
+    {
+     "domicile": 1,
+     "exterieur": 1,
+     "p": 0.1261
+    },
+    {
+     "domicile": 2,
+     "exterieur": 1,
+     "p": 0.0896
+    },
+    {
+     "domicile": 1,
+     "exterieur": 0,
+     "p": 0.0888
+    },
+    {
+     "domicile": 1,
+     "exterieur": 2,
+     "p": 0.0755
+    }
+   ],
+   "promu_sans_passe": [],
+   "date_a_confirmer": false
+  },
+  {
+   "id": "LIGA:2026-27:barcelona:real-sociedad",
+   "competition": "LIGA",
+   "competition_nom": "Liga",
+   "jour": "2026-12-20",
+   "date_confirmee": false,
+   "coup_d_envoi": null,
+   "stade": "Camp Nou",
+   "journee": 17,
+   "periode": {
+    "cle": "2026-12-18",
+    "libelle": "Week-end du 18 au 21 décembre"
+   },
+   "domicile": {
+    "id": "barcelona",
+    "nom": "FC Barcelone",
+    "court": "Barcelone"
+   },
+   "exterieur": {
+    "id": "real-sociedad",
+    "nom": "Real Sociedad",
+    "court": "R. Sociedad"
+   },
+   "contexte": {
+    "titre": "Net avantage pour FC Barcelone",
+    "lecture": [
+     "Selon le moteur, FC Barcelone gagne environ 9 fois sur 10. Dans les 1 autres cas, c'est le nul ou Real Sociedad.",
+     "Au classement : FC Barcelone 1er avec 48 points, Real Sociedad 6e avec 25 points.",
+     "Forme du moment : FC Barcelone a pris 15 points sur 15 lors de ses 5 derniers matchs, Real Sociedad 3.",
+     "Match annoncé ouvert : 4,8 buts attendus au total."
+    ],
+    "angles_morts": [
+     "Les absents, les suspendus et les retours de blessure.",
+     "Les compositions et les choix des entraîneurs.",
+     "La fatigue d'un match de coupe d'Europe ou d'un long déplacement, l'enjeu et la météo."
+    ],
+    "domicile": {
+     "table": {
+      "joues": 16,
+      "v": 16,
+      "n": 0,
+      "d": 0,
+      "bp": 67,
+      "bc": 16,
+      "points": 48,
+      "rang": 1
+     },
+     "forme": [
+      {
+       "adversaire": "Atlético de Madrid",
+       "lieu": "D",
+       "score": [
+        2,
+        1
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Malaga",
+       "lieu": "E",
+       "score": [
+        6,
+        0
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Celta Vigo",
+       "lieu": "D",
+       "score": [
+        4,
+        1
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "La Corogne",
+       "lieu": "E",
+       "score": [
+        5,
+        1
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Villarreal",
+       "lieu": "D",
+       "score": [
+        3,
+        2
+       ],
+       "issue": "V"
+      }
+     ],
+     "lieu": {
+      "joues": 8,
+      "v": 8,
+      "n": 0,
+      "d": 0,
+      "bp": 32,
+      "bc": 9
+     },
+     "forces": {
+      "attaque": 1,
+      "defense": 2,
+      "sur": 20
+     }
+    },
+    "exterieur": {
+     "table": {
+      "joues": 16,
+      "v": 8,
+      "n": 1,
+      "d": 7,
+      "bp": 27,
+      "bc": 32,
+      "points": 25,
+      "rang": 6
+     },
+     "forme": [
+      {
+       "adversaire": "Real Madrid",
+       "lieu": "D",
+       "score": [
+        0,
+        4
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Getafe",
+       "lieu": "D",
+       "score": [
+        2,
+        0
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Villarreal",
+       "lieu": "E",
+       "score": [
+        1,
+        3
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "FC Séville",
+       "lieu": "D",
+       "score": [
+        2,
+        4
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Racing Santander",
+       "lieu": "E",
+       "score": [
+        2,
+        3
+       ],
+       "issue": "D"
+      }
+     ],
+     "lieu": {
+      "joues": 7,
+      "v": 3,
+      "n": 0,
+      "d": 4,
+      "bp": 15,
+      "bc": 17
+     },
+     "forces": {
+      "attaque": 6,
+      "defense": 17,
+      "sur": 20
+     }
+    },
+    "face_a_face": {
+     "depuis": "2012-13",
+     "bilan": {
+      "joues": 28,
+      "v": 19,
+      "n": 2,
+      "d": 7,
+      "bp": 62,
+      "bc": 30
+     },
+     "bilan_ici": {
+      "joues": 14,
+      "v": 13,
+      "n": 0,
+      "d": 1,
+      "bp": 37,
+      "bc": 11
+     },
+     "derniers": [
+      {
+       "saison": "2025-26",
+       "domicile": "Real Sociedad",
+       "exterieur": "FC Barcelone",
+       "score": [
+        2,
+        1
+       ]
+      },
+      {
+       "saison": "2025-26",
+       "domicile": "FC Barcelone",
+       "exterieur": "Real Sociedad",
+       "score": [
+        2,
+        1
+       ]
+      },
+      {
+       "saison": "2024-25",
+       "domicile": "FC Barcelone",
+       "exterieur": "Real Sociedad",
+       "score": [
+        4,
+        0
+       ]
+      },
+      {
+       "saison": "2024-25",
+       "domicile": "Real Sociedad",
+       "exterieur": "FC Barcelone",
+       "score": [
+        1,
+        0
+       ]
+      },
+      {
+       "saison": "2023-24",
+       "domicile": "FC Barcelone",
+       "exterieur": "Real Sociedad",
+       "score": [
+        2,
+        0
+       ]
+      },
+      {
+       "saison": "2023-24",
+       "domicile": "Real Sociedad",
+       "exterieur": "FC Barcelone",
+       "score": [
+        0,
+        1
+       ]
+      }
+     ]
+    },
+    "equipes_au_classement": 20
+   },
+   "enquete": null,
+   "p_domicile": 0.8594,
+   "p_nul": 0.0882,
+   "p_exterieur": 0.0524,
+   "buts_attendus": [
+    3.8,
+    1.0
+   ],
+   "scores_probables": [
+    {
+     "domicile": 3,
+     "exterieur": 1,
+     "p": 0.0752
+    },
+    {
+     "domicile": 3,
+     "exterieur": 0,
+     "p": 0.0752
+    },
+    {
+     "domicile": 4,
+     "exterieur": 1,
+     "p": 0.0717
+    },
+    {
+     "domicile": 4,
+     "exterieur": 0,
+     "p": 0.0716
+    }
+   ],
+   "promu_sans_passe": [],
+   "date_a_confirmer": false
+  },
+  {
+   "id": "LIGA:2026-27:celta-vigo:atletico-madrid",
+   "competition": "LIGA",
+   "competition_nom": "Liga",
+   "jour": "2026-12-20",
+   "date_confirmee": true,
+   "coup_d_envoi": "2026-12-20T15:15+00:00",
+   "stade": "Abanca-Balaídos",
+   "journee": 17,
+   "source_date": {
+    "pages": [
+     "2026–27 Atlético Madrid season"
+    ],
+    "modifiee_a": "2026-12-18T17:23:33Z"
+   },
+   "periode": {
+    "cle": "2026-12-18",
+    "libelle": "Week-end du 18 au 21 décembre"
+   },
+   "domicile": {
+    "id": "celta-vigo",
+    "nom": "Celta Vigo",
+    "court": "Celta"
+   },
+   "exterieur": {
+    "id": "atletico-madrid",
+    "nom": "Atlético de Madrid",
+    "court": "Atlético"
+   },
+   "contexte": {
+    "titre": "Léger avantage pour Atlético de Madrid",
+    "lecture": [
+     "Selon le moteur, Atlético de Madrid gagne environ 4 fois sur 10. Dans les 6 autres cas, c'est le nul ou Celta Vigo.",
+     "Au classement : Celta Vigo 16e avec 14 points, Atlético de Madrid 3e avec 35 points.",
+     "Forme du moment : Atlético de Madrid a pris 7 points sur 15 lors de ses 5 derniers matchs, Celta Vigo 2."
+    ],
+    "angles_morts": [
+     "Les absents, les suspendus et les retours de blessure.",
+     "Les compositions et les choix des entraîneurs.",
+     "La fatigue d'un match de coupe d'Europe ou d'un long déplacement, l'enjeu et la météo."
+    ],
+    "domicile": {
+     "table": {
+      "joues": 16,
+      "v": 2,
+      "n": 8,
+      "d": 6,
+      "bp": 14,
+      "bc": 19,
+      "points": 14,
+      "rang": 16
+     },
+     "forme": [
+      {
+       "adversaire": "Espanyol Barcelone",
+       "lieu": "E",
+       "score": [
+        1,
+        1
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "FC Barcelone",
+       "lieu": "E",
+       "score": [
+        1,
+        4
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Villarreal",
+       "lieu": "D",
+       "score": [
+        1,
+        2
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Real Madrid",
+       "lieu": "E",
+       "score": [
+        1,
+        2
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Levante",
+       "lieu": "D",
+       "score": [
+        0,
+        0
+       ],
+       "issue": "N"
+      }
+     ],
+     "lieu": {
+      "joues": 8,
+      "v": 2,
+      "n": 3,
+      "d": 3,
+      "bp": 10,
+      "bc": 8
+     },
+     "forces": {
+      "attaque": 12,
+      "defense": 7,
+      "sur": 20
+     }
+    },
+    "exterieur": {
+     "table": {
+      "joues": 17,
+      "v": 11,
+      "n": 2,
+      "d": 4,
+      "bp": 37,
+      "bc": 22,
+      "points": 35,
+      "rang": 3
+     },
+     "forme": [
+      {
+       "adversaire": "FC Barcelone",
+       "lieu": "E",
+       "score": [
+        1,
+        2
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Valence",
+       "lieu": "D",
+       "score": [
+        2,
+        2
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Betis Séville",
+       "lieu": "D",
+       "score": [
+        5,
+        6
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Elche",
+       "lieu": "E",
+       "score": [
+        3,
+        2
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Getafe",
+       "lieu": "E",
+       "score": [
+        3,
+        0
+       ],
+       "issue": "V"
+      }
+     ],
+     "lieu": {
+      "joues": 9,
+      "v": 7,
+      "n": 0,
+      "d": 2,
+      "bp": 18,
+      "bc": 9
+     },
+     "forces": {
+      "attaque": 3,
+      "defense": 3,
+      "sur": 20
+     }
+    },
+    "face_a_face": {
+     "depuis": "2012-13",
+     "bilan": {
+      "joues": 28,
+      "v": 3,
+      "n": 6,
+      "d": 19,
+      "bp": 18,
+      "bc": 48
+     },
+     "bilan_ici": {
+      "joues": 14,
+      "v": 2,
+      "n": 2,
+      "d": 10,
+      "bp": 8,
+      "bc": 23
+     },
+     "derniers": [
+      {
+       "saison": "2025-26",
+       "domicile": "Atlético de Madrid",
+       "exterieur": "Celta Vigo",
+       "score": [
+        0,
+        1
+       ]
+      },
+      {
+       "saison": "2025-26",
+       "domicile": "Celta Vigo",
+       "exterieur": "Atlético de Madrid",
+       "score": [
+        1,
+        1
+       ]
+      },
+      {
+       "saison": "2024-25",
+       "domicile": "Atlético de Madrid",
+       "exterieur": "Celta Vigo",
+       "score": [
+        1,
+        1
+       ]
+      },
+      {
+       "saison": "2024-25",
+       "domicile": "Celta Vigo",
+       "exterieur": "Atlético de Madrid",
+       "score": [
+        0,
+        1
+       ]
+      },
+      {
+       "saison": "2023-24",
+       "domicile": "Atlético de Madrid",
+       "exterieur": "Celta Vigo",
+       "score": [
+        1,
+        0
+       ]
+      },
+      {
+       "saison": "2023-24",
+       "domicile": "Celta Vigo",
+       "exterieur": "Atlético de Madrid",
+       "score": [
+        0,
+        3
+       ]
+      }
+     ]
+    },
+    "equipes_au_classement": 20
+   },
+   "enquete": null,
+   "p_domicile": 0.2936,
+   "p_nul": 0.2678,
+   "p_exterieur": 0.4385,
+   "buts_attendus": [
+    1.19,
+    1.5
+   ],
+   "scores_probables": [
+    {
+     "domicile": 1,
+     "exterieur": 1,
+     "p": 0.1275
+    },
+    {
+     "domicile": 0,
+     "exterieur": 1,
+     "p": 0.0956
+    },
+    {
+     "domicile": 1,
+     "exterieur": 2,
+     "p": 0.091
+    },
+    {
+     "domicile": 0,
+     "exterieur": 2,
+     "p": 0.0766
+    }
+   ],
+   "promu_sans_passe": [],
+   "date_a_confirmer": false
+  },
+  {
+   "id": "LIGA:2026-27:deportivo-alaves:elche",
+   "competition": "LIGA",
+   "competition_nom": "Liga",
+   "jour": "2026-12-20",
+   "date_confirmee": false,
+   "coup_d_envoi": null,
+   "stade": "Mendizorrotza",
+   "journee": 17,
+   "source_date": {
+    "pages": [
+     "2026–27 Deportivo Alavés season",
+     "2026–27 Elche CF season"
+    ],
+    "modifiee_a": "2026-12-14T10:33:22Z"
+   },
+   "periode": {
+    "cle": "2026-12-18",
+    "libelle": "Week-end du 18 au 21 décembre"
+   },
+   "domicile": {
+    "id": "deportivo-alaves",
+    "nom": "Alavés",
+    "court": "Alavés"
+   },
+   "exterieur": {
+    "id": "elche",
+    "nom": "Elche",
+    "court": "Elche"
+   },
+   "contexte": {
+    "titre": "Léger avantage pour Alavés",
+    "lecture": [
+     "Selon le moteur, Alavés gagne environ 5 fois sur 10. Dans les 5 autres cas, c'est le nul ou Elche.",
+     "Au classement : Alavés 8e avec 21 points, Elche 19e avec 12 points.",
+     "Forme du moment : Alavés a pris 9 points sur 15 lors de ses 5 derniers matchs, Elche 2."
+    ],
+    "angles_morts": [
+     "Les absents, les suspendus et les retours de blessure.",
+     "Les compositions et les choix des entraîneurs.",
+     "La fatigue d'un match de coupe d'Europe ou d'un long déplacement, l'enjeu et la météo."
+    ],
+    "domicile": {
+     "table": {
+      "joues": 16,
+      "v": 5,
+      "n": 6,
+      "d": 5,
+      "bp": 25,
+      "bc": 24,
+      "points": 21,
+      "rang": 8
+     },
+     "forme": [
+      {
+       "adversaire": "Levante",
+       "lieu": "E",
+       "score": [
+        3,
+        3
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Espanyol Barcelone",
+       "lieu": "D",
+       "score": [
+        2,
+        2
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Real Madrid",
+       "lieu": "E",
+       "score": [
+        2,
+        1
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "La Corogne",
+       "lieu": "D",
+       "score": [
+        3,
+        1
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "FC Séville",
+       "lieu": "E",
+       "score": [
+        0,
+        0
+       ],
+       "issue": "N"
+      }
+     ],
+     "lieu": {
+      "joues": 8,
+      "v": 4,
+      "n": 2,
+      "d": 2,
+      "bp": 16,
+      "bc": 9
+     },
+     "forces": {
+      "attaque": 11,
+      "defense": 12,
+      "sur": 20
+     }
+    },
+    "exterieur": {
+     "table": {
+      "joues": 16,
+      "v": 2,
+      "n": 6,
+      "d": 8,
+      "bp": 17,
+      "bc": 26,
+      "points": 12,
+      "rang": 19
+     },
+     "forme": [
+      {
+       "adversaire": "FC Séville",
+       "lieu": "D",
+       "score": [
+        0,
+        0
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Osasuna",
+       "lieu": "E",
+       "score": [
+        0,
+        2
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Atlético de Madrid",
+       "lieu": "D",
+       "score": [
+        2,
+        3
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Levante",
+       "lieu": "E",
+       "score": [
+        1,
+        1
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Betis Séville",
+       "lieu": "D",
+       "score": [
+        0,
+        2
+       ],
+       "issue": "D"
+      }
+     ],
+     "lieu": {
+      "joues": 8,
+      "v": 2,
+      "n": 4,
+      "d": 2,
+      "bp": 11,
+      "bc": 9
+     },
+     "forces": {
+      "attaque": 13,
+      "defense": 15,
+      "sur": 20
+     }
+    },
+    "face_a_face": {
+     "depuis": "2020-21",
+     "bilan": {
+      "joues": 6,
+      "v": 3,
+      "n": 1,
+      "d": 2,
+      "bp": 8,
+      "bc": 7
+     },
+     "bilan_ici": {
+      "joues": 3,
+      "v": 2,
+      "n": 0,
+      "d": 1,
+      "bp": 4,
+      "bc": 3
+     },
+     "derniers": [
+      {
+       "saison": "2025-26",
+       "domicile": "Elche",
+       "exterieur": "Alavés",
+       "score": [
+        1,
+        1
+       ]
+      },
+      {
+       "saison": "2025-26",
+       "domicile": "Alavés",
+       "exterieur": "Elche",
+       "score": [
+        3,
+        1
+       ]
+      },
+      {
+       "saison": "2021-22",
+       "domicile": "Elche",
+       "exterieur": "Alavés",
+       "score": [
+        3,
+        1
+       ]
+      },
+      {
+       "saison": "2021-22",
+       "domicile": "Alavés",
+       "exterieur": "Elche",
+       "score": [
+        1,
+        0
+       ]
+      },
+      {
+       "saison": "2020-21",
+       "domicile": "Elche",
+       "exterieur": "Alavés",
+       "score": [
+        0,
+        2
+       ]
+      },
+      {
+       "saison": "2020-21",
+       "domicile": "Alavés",
+       "exterieur": "Elche",
+       "score": [
+        0,
+        2
+       ]
+      }
+     ]
+    },
+    "equipes_au_classement": 20
+   },
+   "enquete": null,
+   "p_domicile": 0.478,
+   "p_nul": 0.2651,
+   "p_exterieur": 0.2569,
+   "buts_attendus": [
+    1.56,
+    1.08
+   ],
+   "scores_probables": [
+    {
+     "domicile": 1,
+     "exterieur": 1,
+     "p": 0.1264
+    },
+    {
+     "domicile": 1,
+     "exterieur": 0,
+     "p": 0.1044
+    },
+    {
+     "domicile": 2,
+     "exterieur": 1,
+     "p": 0.0939
+    },
+    {
+     "domicile": 2,
+     "exterieur": 0,
+     "p": 0.0866
+    }
+   ],
+   "promu_sans_passe": [],
+   "date_a_confirmer": false
+  },
+  {
+   "id": "LIGA:2026-27:deportivo-la-coruna:real-madrid",
+   "competition": "LIGA",
+   "competition_nom": "Liga",
+   "jour": "2026-12-20",
+   "date_confirmee": false,
+   "coup_d_envoi": null,
+   "stade": null,
+   "journee": 17,
+   "source_date": {
+    "pages": [
+     "2026–27 Deportivo de A Coruña season"
+    ],
+    "modifiee_a": "2026-11-28T16:09:13Z"
+   },
+   "periode": {
+    "cle": "2026-12-18",
+    "libelle": "Week-end du 18 au 21 décembre"
+   },
+   "domicile": {
+    "id": "deportivo-la-coruna",
+    "nom": "La Corogne",
+    "court": "La Corogne"
+   },
+   "exterieur": {
+    "id": "real-madrid",
+    "nom": "Real Madrid",
+    "court": "Real Madrid"
+   },
+   "contexte": {
+    "titre": "Avantage pour Real Madrid",
+    "lecture": [
+     "Selon le moteur, Real Madrid gagne environ 6 fois sur 10. Dans les 4 autres cas, c'est le nul ou La Corogne.",
+     "Au classement : La Corogne 11e avec 19 points, Real Madrid 2e avec 36 points.",
+     "Forme du moment : Real Madrid a pris 12 points sur 15 lors de ses 5 derniers matchs, La Corogne 5."
+    ],
+    "angles_morts": [
+     "Les absents, les suspendus et les retours de blessure.",
+     "Les compositions et les choix des entraîneurs.",
+     "La fatigue d'un match de coupe d'Europe ou d'un long déplacement, l'enjeu et la météo."
+    ],
+    "domicile": {
+     "table": {
+      "joues": 16,
+      "v": 4,
+      "n": 7,
+      "d": 5,
+      "bp": 20,
+      "bc": 24,
+      "points": 19,
+      "rang": 11
+     },
+     "forme": [
+      {
+       "adversaire": "Athletic Bilbao",
+       "lieu": "D",
+       "score": [
+        1,
+        1
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Racing Santander",
+       "lieu": "E",
+       "score": [
+        2,
+        1
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "FC Barcelone",
+       "lieu": "D",
+       "score": [
+        1,
+        5
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Alavés",
+       "lieu": "E",
+       "score": [
+        1,
+        3
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Espanyol Barcelone",
+       "lieu": "E",
+       "score": [
+        0,
+        0
+       ],
+       "issue": "N"
+      }
+     ],
+     "lieu": {
+      "joues": 8,
+      "v": 2,
+      "n": 4,
+      "d": 2,
+      "bp": 10,
+      "bc": 12
+     },
+     "forces": {
+      "attaque": 15,
+      "defense": 16,
+      "sur": 20
+     }
+    },
+    "exterieur": {
+     "table": {
+      "joues": 15,
+      "v": 12,
+      "n": 0,
+      "d": 3,
+      "bp": 41,
+      "bc": 12,
+      "points": 36,
+      "rang": 2
+     },
+     "forme": [
+      {
+       "adversaire": "Real Sociedad",
+       "lieu": "E",
+       "score": [
+        4,
+        0
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Osasuna",
+       "lieu": "D",
+       "score": [
+        5,
+        0
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Alavés",
+       "lieu": "D",
+       "score": [
+        1,
+        2
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Celta Vigo",
+       "lieu": "D",
+       "score": [
+        2,
+        1
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Valence",
+       "lieu": "E",
+       "score": [
+        3,
+        0
+       ],
+       "issue": "V"
+      }
+     ],
+     "lieu": {
+      "joues": 7,
+      "v": 5,
+      "n": 0,
+      "d": 2,
+      "bp": 16,
+      "bc": 6
+     },
+     "forces": {
+      "attaque": 2,
+      "defense": 1,
+      "sur": 20
+     }
+    },
+    "face_a_face": {
+     "depuis": "2012-13",
+     "bilan": {
+      "joues": 10,
+      "v": 0,
+      "n": 0,
+      "d": 10,
+      "bp": 9,
+      "bc": 43
+     },
+     "bilan_ici": {
+      "joues": 5,
+      "v": 0,
+      "n": 0,
+      "d": 5,
+      "bp": 5,
+      "bc": 21
+     },
+     "derniers": [
+      {
+       "saison": "2017-18",
+       "domicile": "Real Madrid",
+       "exterieur": "La Corogne",
+       "score": [
+        7,
+        1
+       ]
+      },
+      {
+       "saison": "2017-18",
+       "domicile": "La Corogne",
+       "exterieur": "Real Madrid",
+       "score": [
+        0,
+        3
+       ]
+      },
+      {
+       "saison": "2016-17",
+       "domicile": "La Corogne",
+       "exterieur": "Real Madrid",
+       "score": [
+        2,
+        6
+       ]
+      },
+      {
+       "saison": "2016-17",
+       "domicile": "Real Madrid",
+       "exterieur": "La Corogne",
+       "score": [
+        3,
+        2
+       ]
+      },
+      {
+       "saison": "2015-16",
+       "domicile": "La Corogne",
+       "exterieur": "Real Madrid",
+       "score": [
+        0,
+        2
+       ]
+      },
+      {
+       "saison": "2015-16",
+       "domicile": "Real Madrid",
+       "exterieur": "La Corogne",
+       "score": [
+        5,
+        0
+       ]
+      }
+     ]
+    },
+    "equipes_au_classement": 20
+   },
+   "enquete": null,
+   "p_domicile": 0.1476,
+   "p_nul": 0.2125,
+   "p_exterieur": 0.6398,
+   "buts_attendus": [
+    0.89,
+    2.06
+   ],
+   "scores_probables": [
+    {
+     "domicile": 0,
+     "exterieur": 2,
+     "p": 0.1113
+    },
+    {
+     "domicile": 0,
+     "exterieur": 1,
+     "p": 0.1031
+    },
+    {
+     "domicile": 1,
+     "exterieur": 1,
+     "p": 0.1011
+    },
+    {
+     "domicile": 1,
+     "exterieur": 2,
+     "p": 0.0988
+    }
+   ],
+   "promu_sans_passe": [],
+   "date_a_confirmer": false
+  },
+  {
+   "id": "LIGA:2026-27:getafe:levante",
+   "competition": "LIGA",
+   "competition_nom": "Liga",
+   "jour": "2026-12-20",
+   "date_confirmee": false,
+   "coup_d_envoi": null,
+   "stade": null,
+   "journee": null,
+   "periode": {
+    "cle": "2026-12-18",
+    "libelle": "Week-end du 18 au 21 décembre"
+   },
+   "domicile": {
+    "id": "getafe",
+    "nom": "Getafe",
+    "court": "Getafe"
+   },
+   "exterieur": {
+    "id": "levante",
+    "nom": "Levante",
+    "court": "Levante"
+   },
+   "contexte": {
+    "titre": "Match ouvert",
+    "lecture": [
+     "Aucune issue ne se détache : Getafe 36 %, nul 31 %, Levante 33 %.",
+     "Au classement : Getafe 18e avec 13 points, Levante 17e avec 13 points.",
+     "Forme proche sur les 5 derniers matchs : 1 points sur 15 pour Getafe, 3 pour Levante.",
+     "Match annoncé fermé : 2,1 buts attendus au total."
+    ],
+    "angles_morts": [
+     "Les absents, les suspendus et les retours de blessure.",
+     "Les compositions et les choix des entraîneurs.",
+     "La fatigue d'un match de coupe d'Europe ou d'un long déplacement, l'enjeu et la météo."
+    ],
+    "domicile": {
+     "table": {
+      "joues": 16,
+      "v": 3,
+      "n": 4,
+      "d": 9,
+      "bp": 8,
+      "bc": 26,
+      "points": 13,
+      "rang": 18
+     },
+     "forme": [
+      {
+       "adversaire": "Real Sociedad",
+       "lieu": "E",
+       "score": [
+        0,
+        2
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Valence",
+       "lieu": "D",
+       "score": [
+        0,
+        3
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Espanyol Barcelone",
+       "lieu": "E",
+       "score": [
+        0,
+        0
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Atlético de Madrid",
+       "lieu": "D",
+       "score": [
+        0,
+        3
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Villarreal",
+       "lieu": "E",
+       "score": [
+        0,
+        2
+       ],
+       "issue": "D"
+      }
+     ],
+     "lieu": {
+      "joues": 8,
+      "v": 3,
+      "n": 3,
+      "d": 2,
+      "bp": 8,
+      "bc": 10
+     },
+     "forces": {
+      "attaque": 20,
+      "defense": 4,
+      "sur": 20
+     }
+    },
+    "exterieur": {
+     "table": {
+      "joues": 16,
+      "v": 2,
+      "n": 7,
+      "d": 7,
+      "bp": 22,
+      "bc": 30,
+      "points": 13,
+      "rang": 17
+     },
+     "forme": [
+      {
+       "adversaire": "Alavés",
+       "lieu": "D",
+       "score": [
+        3,
+        3
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Rayo Vallecano",
+       "lieu": "E",
+       "score": [
+        1,
+        2
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Racing Santander",
+       "lieu": "D",
+       "score": [
+        1,
+        3
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Elche",
+       "lieu": "D",
+       "score": [
+        1,
+        1
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Celta Vigo",
+       "lieu": "E",
+       "score": [
+        0,
+        0
+       ],
+       "issue": "N"
+      }
+     ],
+     "lieu": {
+      "joues": 8,
+      "v": 0,
+      "n": 4,
+      "d": 4,
+      "bp": 4,
+      "bc": 11
+     },
+     "forces": {
+      "attaque": 10,
+      "defense": 18,
+      "sur": 20
+     }
+    },
+    "face_a_face": {
+     "depuis": "2012-13",
+     "bilan": {
+      "joues": 20,
+      "v": 5,
+      "n": 7,
+      "d": 8,
+      "bp": 16,
+      "bc": 16
+     },
+     "bilan_ici": {
+      "joues": 10,
+      "v": 5,
+      "n": 1,
+      "d": 4,
+      "bp": 14,
+      "bc": 6
+     },
+     "derniers": [
+      {
+       "saison": "2025-26",
+       "domicile": "Levante",
+       "exterieur": "Getafe",
+       "score": [
+        1,
+        0
+       ]
+      },
+      {
+       "saison": "2025-26",
+       "domicile": "Getafe",
+       "exterieur": "Levante",
+       "score": [
+        1,
+        1
+       ]
+      },
+      {
+       "saison": "2021-22",
+       "domicile": "Getafe",
+       "exterieur": "Levante",
+       "score": [
+        3,
+        0
+       ]
+      },
+      {
+       "saison": "2021-22",
+       "domicile": "Levante",
+       "exterieur": "Getafe",
+       "score": [
+        0,
+        0
+       ]
+      },
+      {
+       "saison": "2020-21",
+       "domicile": "Getafe",
+       "exterieur": "Levante",
+       "score": [
+        2,
+        1
+       ]
+      },
+      {
+       "saison": "2020-21",
+       "domicile": "Levante",
+       "exterieur": "Getafe",
+       "score": [
+        3,
+        0
+       ]
+      }
+     ]
+    },
+    "equipes_au_classement": 20
+   },
+   "enquete": null,
+   "p_domicile": 0.3611,
+   "p_nul": 0.3122,
+   "p_exterieur": 0.3267,
+   "buts_attendus": [
+    1.09,
+    1.02
+   ],
+   "scores_probables": [
+    {
+     "domicile": 1,
+     "exterieur": 1,
+     "p": 0.1419
+    },
+    {
+     "domicile": 0,
+     "exterieur": 0,
+     "p": 0.1277
+    },
+    {
+     "domicile": 1,
+     "exterieur": 0,
+     "p": 0.1245
+    },
+    {
+     "domicile": 0,
+     "exterieur": 1,
+     "p": 0.1164
+    }
+   ],
+   "promu_sans_passe": [],
+   "date_a_confirmer": false
+  },
+  {
+   "id": "LIGA:2026-27:osasuna:villarreal",
+   "competition": "LIGA",
+   "competition_nom": "Liga",
+   "jour": "2026-12-20",
+   "date_confirmee": false,
+   "coup_d_envoi": null,
+   "stade": "El Sadar",
+   "journee": 17,
+   "source_date": {
+    "pages": [
+     "2026–27 CA Osasuna season",
+     "2026–27 Villarreal CF season"
+    ],
+    "modifiee_a": "2026-12-11T15:59:58Z"
+   },
+   "periode": {
+    "cle": "2026-12-18",
+    "libelle": "Week-end du 18 au 21 décembre"
+   },
+   "domicile": {
+    "id": "osasuna",
+    "nom": "Osasuna",
+    "court": "Osasuna"
+   },
+   "exterieur": {
+    "id": "villarreal",
+    "nom": "Villarreal",
+    "court": "Villarreal"
+   },
+   "contexte": {
+    "titre": "Léger avantage pour Villarreal",
+    "lecture": [
+     "Selon le moteur, Villarreal gagne environ 5 fois sur 10. Dans les 5 autres cas, c'est le nul ou Osasuna.",
+     "Au classement : Osasuna 12e avec 19 points, Villarreal 7e avec 21 points.",
+     "Forme du moment : Villarreal a pris 12 points sur 15 lors de ses 5 derniers matchs, Osasuna 8."
+    ],
+    "angles_morts": [
+     "Les absents, les suspendus et les retours de blessure.",
+     "Les compositions et les choix des entraîneurs.",
+     "La fatigue d'un match de coupe d'Europe ou d'un long déplacement, l'enjeu et la météo."
+    ],
+    "domicile": {
+     "table": {
+      "joues": 16,
+      "v": 5,
+      "n": 4,
+      "d": 7,
+      "bp": 16,
+      "bc": 29,
+      "points": 19,
+      "rang": 12
+     },
+     "forme": [
+      {
+       "adversaire": "Real Madrid",
+       "lieu": "E",
+       "score": [
+        0,
+        5
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Elche",
+       "lieu": "D",
+       "score": [
+        2,
+        0
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Valence",
+       "lieu": "E",
+       "score": [
+        1,
+        1
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Malaga",
+       "lieu": "D",
+       "score": [
+        1,
+        0
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Athletic Bilbao",
+       "lieu": "D",
+       "score": [
+        1,
+        1
+       ],
+       "issue": "N"
+      }
+     ],
+     "lieu": {
+      "joues": 8,
+      "v": 4,
+      "n": 3,
+      "d": 1,
+      "bp": 8,
+      "bc": 4
+     },
+     "forces": {
+      "attaque": 16,
+      "defense": 14,
+      "sur": 20
+     }
+    },
+    "exterieur": {
+     "table": {
+      "joues": 15,
+      "v": 6,
+      "n": 3,
+      "d": 6,
+      "bp": 24,
+      "bc": 19,
+      "points": 21,
+      "rang": 7
+     },
+     "forme": [
+      {
+       "adversaire": "Rayo Vallecano",
+       "lieu": "D",
+       "score": [
+        2,
+        0
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Real Sociedad",
+       "lieu": "D",
+       "score": [
+        3,
+        1
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Celta Vigo",
+       "lieu": "E",
+       "score": [
+        2,
+        1
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "FC Barcelone",
+       "lieu": "E",
+       "score": [
+        2,
+        3
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Getafe",
+       "lieu": "D",
+       "score": [
+        2,
+        0
+       ],
+       "issue": "V"
+      }
+     ],
+     "lieu": {
+      "joues": 7,
+      "v": 2,
+      "n": 2,
+      "d": 3,
+      "bp": 11,
+      "bc": 11
+     },
+     "forces": {
+      "attaque": 4,
+      "defense": 6,
+      "sur": 20
+     }
+    },
+    "face_a_face": {
+     "depuis": "2013-14",
+     "bilan": {
+      "joues": 18,
+      "v": 4,
+      "n": 3,
+      "d": 11,
+      "bp": 21,
+      "bc": 41
+     },
+     "bilan_ici": {
+      "joues": 9,
+      "v": 2,
+      "n": 3,
+      "d": 4,
+      "bp": 10,
+      "bc": 19
+     },
+     "derniers": [
+      {
+       "saison": "2025-26",
+       "domicile": "Osasuna",
+       "exterieur": "Villarreal",
+       "score": [
+        2,
+        2
+       ]
+      },
+      {
+       "saison": "2025-26",
+       "domicile": "Villarreal",
+       "exterieur": "Osasuna",
+       "score": [
+        2,
+        1
+       ]
+      },
+      {
+       "saison": "2024-25",
+       "domicile": "Villarreal",
+       "exterieur": "Osasuna",
+       "score": [
+        4,
+        2
+       ]
+      },
+      {
+       "saison": "2024-25",
+       "domicile": "Osasuna",
+       "exterieur": "Villarreal",
+       "score": [
+        2,
+        2
+       ]
+      },
+      {
+       "saison": "2023-24",
+       "domicile": "Osasuna",
+       "exterieur": "Villarreal",
+       "score": [
+        1,
+        1
+       ]
+      },
+      {
+       "saison": "2023-24",
+       "domicile": "Villarreal",
+       "exterieur": "Osasuna",
+       "score": [
+        3,
+        1
+       ]
+      }
+     ]
+    },
+    "equipes_au_classement": 20
+   },
+   "enquete": null,
+   "p_domicile": 0.2672,
+   "p_nul": 0.2559,
+   "p_exterieur": 0.477,
+   "buts_attendus": [
+    1.18,
+    1.65
+   ],
+   "scores_probables": [
+    {
+     "domicile": 1,
+     "exterieur": 1,
+     "p": 0.1211
+    },
+    {
+     "domicile": 1,
+     "exterieur": 2,
+     "p": 0.0948
+    },
+    {
+     "domicile": 0,
+     "exterieur": 1,
+     "p": 0.0915
+    },
+    {
+     "domicile": 0,
+     "exterieur": 2,
+     "p": 0.0804
+    }
+   ],
+   "promu_sans_passe": [],
+   "date_a_confirmer": false
+  },
+  {
+   "id": "LIGA:2026-27:rayo-vallecano-madrid:malaga",
+   "competition": "LIGA",
+   "competition_nom": "Liga",
+   "jour": "2026-12-20",
+   "date_confirmee": false,
+   "coup_d_envoi": null,
+   "stade": "Vallecas",
+   "journee": 17,
+   "source_date": {
+    "pages": [
+     "2026–27 Málaga CF season",
+     "2026–27 Rayo Vallecano season"
+    ],
+    "modifiee_a": "2026-12-12T19:38:16Z"
+   },
+   "periode": {
+    "cle": "2026-12-18",
+    "libelle": "Week-end du 18 au 21 décembre"
+   },
+   "domicile": {
+    "id": "rayo-vallecano-madrid",
+    "nom": "Rayo Vallecano",
+    "court": "Rayo"
+   },
+   "exterieur": {
+    "id": "malaga",
+    "nom": "Malaga",
+    "court": "Malaga"
+   },
+   "contexte": {
+    "titre": "Net avantage pour Rayo Vallecano",
+    "lecture": [
+     "Selon le moteur, Rayo Vallecano gagne environ 7 fois sur 10. Dans les 3 autres cas, c'est le nul ou Malaga.",
+     "Au classement : Rayo Vallecano 14e avec 18 points, Malaga 20e avec 5 points.",
+     "Forme du moment : Rayo Vallecano a pris 6 points sur 15 lors de ses 5 derniers matchs, Malaga 0."
+    ],
+    "angles_morts": [
+     "Les absents, les suspendus et les retours de blessure.",
+     "Les compositions et les choix des entraîneurs.",
+     "La fatigue d'un match de coupe d'Europe ou d'un long déplacement, l'enjeu et la météo."
+    ],
+    "domicile": {
+     "table": {
+      "joues": 16,
+      "v": 5,
+      "n": 3,
+      "d": 8,
+      "bp": 18,
+      "bc": 30,
+      "points": 18,
+      "rang": 14
+     },
+     "forme": [
+      {
+       "adversaire": "Villarreal",
+       "lieu": "E",
+       "score": [
+        0,
+        2
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Levante",
+       "lieu": "D",
+       "score": [
+        2,
+        1
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Betis Séville",
+       "lieu": "E",
+       "score": [
+        1,
+        0
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Valence",
+       "lieu": "D",
+       "score": [
+        0,
+        1
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Real Sociedad",
+       "lieu": "E",
+       "score": [
+        0,
+        1
+       ],
+       "issue": "D"
+      }
+     ],
+     "lieu": {
+      "joues": 8,
+      "v": 4,
+      "n": 1,
+      "d": 3,
+      "bp": 11,
+      "bc": 14
+     },
+     "forces": {
+      "attaque": 17,
+      "defense": 11,
+      "sur": 20
+     }
+    },
+    "exterieur": {
+     "table": {
+      "joues": 16,
+      "v": 0,
+      "n": 5,
+      "d": 11,
+      "bp": 13,
+      "bc": 40,
+      "points": 5,
+      "rang": 20
+     },
+     "forme": [
+      {
+       "adversaire": "FC Barcelone",
+       "lieu": "D",
+       "score": [
+        0,
+        6
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "FC Séville",
+       "lieu": "E",
+       "score": [
+        1,
+        6
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Athletic Bilbao",
+       "lieu": "D",
+       "score": [
+        3,
+        4
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Osasuna",
+       "lieu": "E",
+       "score": [
+        0,
+        1
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Racing Santander",
+       "lieu": "D",
+       "score": [
+        1,
+        2
+       ],
+       "issue": "D"
+      }
+     ],
+     "lieu": {
+      "joues": 8,
+      "v": 0,
+      "n": 2,
+      "d": 6,
+      "bp": 4,
+      "bc": 18
+     },
+     "forces": {
+      "attaque": 19,
+      "defense": 20,
+      "sur": 20
+     }
+    },
+    "face_a_face": {
+     "depuis": "2012-13",
+     "bilan": {
+      "joues": 8,
+      "v": 3,
+      "n": 1,
+      "d": 4,
+      "bp": 10,
+      "bc": 17
+     },
+     "bilan_ici": {
+      "joues": 4,
+      "v": 2,
+      "n": 0,
+      "d": 2,
+      "bp": 7,
+      "bc": 6
+     },
+     "derniers": [
+      {
+       "saison": "2015-16",
+       "domicile": "Malaga",
+       "exterieur": "Rayo Vallecano",
+       "score": [
+        1,
+        1
+       ]
+      },
+      {
+       "saison": "2015-16",
+       "domicile": "Rayo Vallecano",
+       "exterieur": "Malaga",
+       "score": [
+        1,
+        2
+       ]
+      },
+      {
+       "saison": "2014-15",
+       "domicile": "Rayo Vallecano",
+       "exterieur": "Malaga",
+       "score": [
+        1,
+        0
+       ]
+      },
+      {
+       "saison": "2014-15",
+       "domicile": "Malaga",
+       "exterieur": "Rayo Vallecano",
+       "score": [
+        4,
+        0
+       ]
+      },
+      {
+       "saison": "2013-14",
+       "domicile": "Rayo Vallecano",
+       "exterieur": "Malaga",
+       "score": [
+        4,
+        1
+       ]
+      },
+      {
+       "saison": "2013-14",
+       "domicile": "Malaga",
+       "exterieur": "Rayo Vallecano",
+       "score": [
+        5,
+        0
+       ]
+      }
+     ]
+    },
+    "equipes_au_classement": 20
+   },
+   "enquete": null,
+   "p_domicile": 0.6602,
+   "p_nul": 0.2106,
+   "p_exterieur": 0.1293,
+   "buts_attendus": [
+    2.03,
+    0.78
+   ],
+   "scores_probables": [
+    {
+     "domicile": 2,
+     "exterieur": 0,
+     "p": 0.1236
+    },
+    {
+     "domicile": 1,
+     "exterieur": 0,
+     "p": 0.1166
+    },
+    {
+     "domicile": 1,
+     "exterieur": 1,
+     "p": 0.1003
+    },
+    {
+     "domicile": 2,
+     "exterieur": 1,
+     "p": 0.0968
+    }
+   ],
+   "promu_sans_passe": [],
+   "date_a_confirmer": false
+  },
+  {
+   "id": "LIGA:2026-27:sevilla:real-racing-santander",
+   "competition": "LIGA",
+   "competition_nom": "Liga",
+   "jour": "2026-12-20",
+   "date_confirmee": false,
+   "coup_d_envoi": null,
+   "stade": "Anoeta",
+   "journee": 17,
+   "periode": {
+    "cle": "2026-12-18",
+    "libelle": "Week-end du 18 au 21 décembre"
+   },
+   "domicile": {
+    "id": "sevilla",
+    "nom": "FC Séville",
+    "court": "Séville"
+   },
+   "exterieur": {
+    "id": "real-racing-santander",
+    "nom": "Racing Santander",
+    "court": "Santander"
+   },
+   "contexte": {
+    "titre": "Avantage pour FC Séville",
+    "lecture": [
+     "Selon le moteur, FC Séville gagne environ 6 fois sur 10. Dans les 4 autres cas, c'est le nul ou Racing Santander.",
+     "Au classement : FC Séville 5e avec 25 points, Racing Santander 9e avec 21 points.",
+     "Forme proche sur les 5 derniers matchs : 8 points sur 15 pour FC Séville, 10 pour Racing Santander.",
+     "Match annoncé ouvert : 3,6 buts attendus au total."
+    ],
+    "angles_morts": [
+     "Les absents, les suspendus et les retours de blessure.",
+     "Les compositions et les choix des entraîneurs.",
+     "La fatigue d'un match de coupe d'Europe ou d'un long déplacement, l'enjeu et la météo."
+    ],
+    "domicile": {
+     "table": {
+      "joues": 15,
+      "v": 7,
+      "n": 4,
+      "d": 4,
+      "bp": 27,
+      "bc": 22,
+      "points": 25,
+      "rang": 5
+     },
+     "forme": [
+      {
+       "adversaire": "Elche",
+       "lieu": "E",
+       "score": [
+        0,
+        0
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Malaga",
+       "lieu": "D",
+       "score": [
+        6,
+        1
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Real Sociedad",
+       "lieu": "E",
+       "score": [
+        4,
+        2
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Alavés",
+       "lieu": "D",
+       "score": [
+        0,
+        0
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Getafe",
+       "lieu": "E",
+       "score": [
+        1,
+        3
+       ],
+       "issue": "D"
+      }
+     ],
+     "lieu": {
+      "joues": 7,
+      "v": 4,
+      "n": 1,
+      "d": 2,
+      "bp": 13,
+      "bc": 8
+     },
+     "forces": {
+      "attaque": 8,
+      "defense": 13,
+      "sur": 20
+     }
+    },
+    "exterieur": {
+     "table": {
+      "joues": 16,
+      "v": 6,
+      "n": 3,
+      "d": 7,
+      "bp": 25,
+      "bc": 36,
+      "points": 21,
+      "rang": 9
+     },
+     "forme": [
+      {
+       "adversaire": "Betis Séville",
+       "lieu": "E",
+       "score": [
+        1,
+        1
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "La Corogne",
+       "lieu": "D",
+       "score": [
+        1,
+        2
+       ],
+       "issue": "D"
+      },
+      {
+       "adversaire": "Levante",
+       "lieu": "E",
+       "score": [
+        3,
+        1
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Real Sociedad",
+       "lieu": "D",
+       "score": [
+        3,
+        2
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Malaga",
+       "lieu": "E",
+       "score": [
+        2,
+        1
+       ],
+       "issue": "V"
+      }
+     ],
+     "lieu": {
+      "joues": 8,
+      "v": 2,
+      "n": 1,
+      "d": 5,
+      "bp": 10,
+      "bc": 21
+     },
+     "forces": {
+      "attaque": 7,
+      "defense": 19,
+      "sur": 20
+     }
+    },
+    "face_a_face": {
+     "depuis": null,
+     "bilan": {
+      "joues": 0,
+      "v": 0,
+      "n": 0,
+      "d": 0,
+      "bp": 0,
+      "bc": 0
+     },
+     "bilan_ici": {
+      "joues": 0,
+      "v": 0,
+      "n": 0,
+      "d": 0,
+      "bp": 0,
+      "bc": 0
+     },
+     "derniers": []
+    },
+    "equipes_au_classement": 20
+   },
+   "enquete": null,
+   "p_domicile": 0.5947,
+   "p_nul": 0.2017,
+   "p_exterieur": 0.2037,
+   "buts_attendus": [
+    2.33,
+    1.32
+   ],
+   "scores_probables": [
+    {
+     "domicile": 2,
+     "exterieur": 1,
+     "p": 0.0931
+    },
+    {
+     "domicile": 1,
+     "exterieur": 1,
+     "p": 0.0843
+    },
+    {
+     "domicile": 3,
+     "exterieur": 1,
+     "p": 0.0722
+    },
+    {
+     "domicile": 2,
+     "exterieur": 0,
+     "p": 0.0705
+    }
+   ],
+   "promu_sans_passe": [],
+   "date_a_confirmer": false
+  },
+  {
+   "id": "LIGA:2026-27:valencia:espanyol-barcelona",
+   "competition": "LIGA",
+   "competition_nom": "Liga",
+   "jour": "2026-12-20",
+   "date_confirmee": false,
+   "coup_d_envoi": null,
+   "stade": null,
+   "journee": 17,
+   "source_date": {
+    "pages": [
+     "2026–27 RCD Espanyol season",
+     "2026–27 Valencia CF season"
+    ],
+    "modifiee_a": "2026-11-29T23:48:01Z"
+   },
+   "periode": {
+    "cle": "2026-12-18",
+    "libelle": "Week-end du 18 au 21 décembre"
+   },
+   "domicile": {
+    "id": "valencia",
+    "nom": "Valence",
+    "court": "Valence"
+   },
+   "exterieur": {
+    "id": "espanyol-barcelona",
+    "nom": "Espanyol Barcelone",
+    "court": "Espanyol"
+   },
+   "contexte": {
+    "titre": "Léger avantage pour Valence",
+    "lecture": [
+     "Selon le moteur, Valence gagne environ 4 fois sur 10. Dans les 6 autres cas, c'est le nul ou Espanyol Barcelone.",
+     "Au classement : Valence 15e avec 17 points, Espanyol Barcelone 13e avec 18 points.",
+     "Forme proche sur les 5 derniers matchs : 8 points sur 15 pour Valence, 7 pour Espanyol Barcelone.",
+     "Match annoncé fermé : 2,2 buts attendus au total."
+    ],
+    "angles_morts": [
+     "Les absents, les suspendus et les retours de blessure.",
+     "Les compositions et les choix des entraîneurs.",
+     "La fatigue d'un match de coupe d'Europe ou d'un long déplacement, l'enjeu et la météo."
+    ],
+    "domicile": {
+     "table": {
+      "joues": 15,
+      "v": 4,
+      "n": 5,
+      "d": 6,
+      "bp": 14,
+      "bc": 21,
+      "points": 17,
+      "rang": 15
+     },
+     "forme": [
+      {
+       "adversaire": "Atlético de Madrid",
+       "lieu": "E",
+       "score": [
+        2,
+        2
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Getafe",
+       "lieu": "E",
+       "score": [
+        3,
+        0
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Osasuna",
+       "lieu": "D",
+       "score": [
+        1,
+        1
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Rayo Vallecano",
+       "lieu": "E",
+       "score": [
+        1,
+        0
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "Real Madrid",
+       "lieu": "D",
+       "score": [
+        0,
+        3
+       ],
+       "issue": "D"
+      }
+     ],
+     "lieu": {
+      "joues": 7,
+      "v": 0,
+      "n": 3,
+      "d": 4,
+      "bp": 3,
+      "bc": 13
+     },
+     "forces": {
+      "attaque": 14,
+      "defense": 9,
+      "sur": 20
+     }
+    },
+    "exterieur": {
+     "table": {
+      "joues": 16,
+      "v": 4,
+      "n": 6,
+      "d": 6,
+      "bp": 17,
+      "bc": 17,
+      "points": 18,
+      "rang": 13
+     },
+     "forme": [
+      {
+       "adversaire": "Celta Vigo",
+       "lieu": "D",
+       "score": [
+        1,
+        1
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Alavés",
+       "lieu": "E",
+       "score": [
+        2,
+        2
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Getafe",
+       "lieu": "D",
+       "score": [
+        0,
+        0
+       ],
+       "issue": "N"
+      },
+      {
+       "adversaire": "Athletic Bilbao",
+       "lieu": "E",
+       "score": [
+        1,
+        0
+       ],
+       "issue": "V"
+      },
+      {
+       "adversaire": "La Corogne",
+       "lieu": "D",
+       "score": [
+        0,
+        0
+       ],
+       "issue": "N"
+      }
+     ],
+     "lieu": {
+      "joues": 8,
+      "v": 3,
+      "n": 2,
+      "d": 3,
+      "bp": 10,
+      "bc": 9
+     },
+     "forces": {
+      "attaque": 18,
+      "defense": 8,
+      "sur": 20
+     }
+    },
+    "face_a_face": {
+     "depuis": "2012-13",
+     "bilan": {
+      "joues": 24,
+      "v": 11,
+      "n": 9,
+      "d": 4,
+      "bp": 37,
+      "bc": 30
+     },
+     "bilan_ici": {
+      "joues": 12,
+      "v": 7,
+      "n": 4,
+      "d": 1,
+      "bp": 20,
+      "bc": 13
+     },
+     "derniers": [
+      {
+       "saison": "2025-26",
+       "domicile": "Valence",
+       "exterieur": "Espanyol Barcelone",
+       "score": [
+        3,
+        2
+       ]
+      },
+      {
+       "saison": "2025-26",
+       "domicile": "Espanyol Barcelone",
+       "exterieur": "Valence",
+       "score": [
+        2,
+        2
+       ]
+      },
+      {
+       "saison": "2024-25",
+       "domicile": "Valence",
+       "exterieur": "Espanyol Barcelone",
+       "score": [
+        1,
+        1
+       ]
+      },
+      {
+       "saison": "2024-25",
+       "domicile": "Espanyol Barcelone",
+       "exterieur": "Valence",
+       "score": [
+        1,
+        1
+       ]
+      },
+      {
+       "saison": "2022-23",
+       "domicile": "Valence",
+       "exterieur": "Espanyol Barcelone",
+       "score": [
+        2,
+        2
+       ]
+      },
+      {
+       "saison": "2022-23",
+       "domicile": "Espanyol Barcelone",
+       "exterieur": "Valence",
+       "score": [
+        2,
+        2
+       ]
+      }
+     ]
+    },
+    "equipes_au_classement": 20
+   },
+   "enquete": null,
+   "p_domicile": 0.4239,
+   "p_nul": 0.3025,
+   "p_exterieur": 0.2736,
+   "buts_attendus": [
+    1.24,
+    0.94
+   ],
+   "scores_probables": [
+    {
+     "domicile": 1,
+     "exterieur": 1,
+     "p": 0.1387
+    },
+    {
+     "domicile": 1,
+     "exterieur": 0,
+     "p": 0.1332
+    },
+    {
+     "domicile": 0,
+     "exterieur": 0,
+     "p": 0.12
+    },
+    {
+     "domicile": 0,
+     "exterieur": 1,
+     "p": 0.0994
+    }
+   ],
+   "promu_sans_passe": [],
+   "date_a_confirmer": false
+  }
+ ],
+ "resultats_recents": [
+  {
+   "id": "LIGA:2026-27:real-betis-balompie:real-racing-santander",
+   "competition": "LIGA",
+   "competition_nom": "Liga",
+   "jour": "2926-12-12",
+   "date_confirmee": false,
+   "coup_d_envoi": null,
+   "domicile": {
+    "id": "real-betis-balompie",
+    "nom": "Betis Séville",
+    "court": "Betis"
+   },
+   "exterieur": {
+    "id": "real-racing-santander",
+    "nom": "Racing Santander",
+    "court": "Santander"
+   },
+   "score": [
+    1,
+    1
+   ],
+   "prevision": null
+  },
+  {
+   "id": "PL:2026-27:hull-city:tottenham-hotspur",
+   "competition": "PL",
+   "competition_nom": "Premier League",
+   "jour": "2026-12-14",
+   "date_confirmee": true,
+   "coup_d_envoi": "2026-12-14T20:00+00:00",
+   "domicile": {
+    "id": "hull-city",
+    "nom": "Hull City",
+    "court": "Hull"
+   },
+   "exterieur": {
+    "id": "tottenham-hotspur",
+    "nom": "Tottenham",
+    "court": "Tottenham"
+   },
+   "score": [
+    2,
+    0
+   ],
+   "prevision": [
+    0.4726,
+    0.2893,
+    0.2381
+   ]
+  },
+  {
+   "id": "PL:2026-27:sunderland:nottingham-forest",
+   "competition": "PL",
+   "competition_nom": "Premier League",
+   "jour": "2026-12-13",
+   "date_confirmee": true,
+   "coup_d_envoi": "2026-12-13T14:00+00:00",
+   "domicile": {
+    "id": "sunderland",
+    "nom": "Sunderland",
+    "court": "Sunderland"
+   },
+   "exterieur": {
+    "id": "nottingham-forest",
+    "nom": "Nottingham Forest",
+    "court": "Nottingham"
+   },
+   "score": [
+    2,
+    2
+   ],
+   "prevision": [
+    0.3271,
+    0.3176,
+    0.3553
+   ]
+  },
+  {
+   "id": "PL:2026-27:crystal-palace:manchester-united",
+   "competition": "PL",
+   "competition_nom": "Premier League",
+   "jour": "2026-12-13",
+   "date_confirmee": true,
+   "coup_d_envoi": "2026-12-13T19:00+00:00",
+   "domicile": {
+    "id": "crystal-palace",
+    "nom": "Crystal Palace",
+    "court": "C. Palace"
+   },
+   "exterieur": {
+    "id": "manchester-united",
+    "nom": "Manchester United",
+    "court": "Man. United"
+   },
+   "score": [
+    2,
+    1
+   ],
+   "prevision": [
+    0.3587,
+    0.2539,
+    0.3874
+   ]
+  },
+  {
+   "id": "PL:2026-27:coventry-city:aston-villa",
+   "competition": "PL",
+   "competition_nom": "Premier League",
+   "jour": "2026-12-13",
+   "date_confirmee": true,
+   "coup_d_envoi": "2026-12-13T16:30+00:00",
+   "domicile": {
+    "id": "coventry-city",
+    "nom": "Coventry",
+    "court": "Coventry"
+   },
+   "exterieur": {
+    "id": "aston-villa",
+    "nom": "Aston Villa",
+    "court": "Aston Villa"
+   },
+   "score": [
+    0,
+    6
+   ],
+   "prevision": [
+    0.2622,
+    0.2441,
+    0.4937
+   ]
+  },
+  {
+   "id": "PL:2026-27:brighton-and-hove-albion:everton",
+   "competition": "PL",
+   "competition_nom": "Premier League",
+   "jour": "2026-12-13",
+   "date_confirmee": true,
+   "coup_d_envoi": "2026-12-13T14:00+00:00",
+   "domicile": {
+    "id": "brighton-and-hove-albion",
+    "nom": "Brighton",
+    "court": "Brighton"
+   },
+   "exterieur": {
+    "id": "everton",
+    "nom": "Everton",
+    "court": "Everton"
+   },
+   "score": [
+    2,
+    1
+   ],
+   "prevision": [
+    0.5144,
+    0.278,
+    0.2075
+   ]
+  },
+  {
+   "id": "PL:2026-27:arsenal:bournemouth",
+   "competition": "PL",
+   "competition_nom": "Premier League",
+   "jour": "2026-12-13",
+   "date_confirmee": true,
+   "coup_d_envoi": "2026-12-13T14:00+00:00",
+   "domicile": {
+    "id": "arsenal",
+    "nom": "Arsenal",
+    "court": "Arsenal"
+   },
+   "exterieur": {
+    "id": "bournemouth",
+    "nom": "Bournemouth",
+    "court": "Bournemouth"
+   },
+   "score": [
+    4,
+    1
+   ],
+   "prevision": [
+    0.6074,
+    0.2444,
+    0.1481
+   ]
+  },
+  {
+   "id": "LIGA:2026-27:villarreal:rayo-vallecano-madrid",
+   "competition": "LIGA",
+   "competition_nom": "Liga",
+   "jour": "2026-12-13",
+   "date_confirmee": false,
+   "coup_d_envoi": null,
+   "domicile": {
+    "id": "villarreal",
+    "nom": "Villarreal",
+    "court": "Villarreal"
+   },
+   "exterieur": {
+    "id": "rayo-vallecano-madrid",
+    "nom": "Rayo Vallecano",
+    "court": "Rayo"
+   },
+   "score": [
+    2,
+    0
+   ],
+   "prevision": [
+    0.5964,
+    0.2274,
+    0.1762
+   ]
+  },
+  {
+   "id": "LIGA:2026-27:real-sociedad:getafe",
+   "competition": "LIGA",
+   "competition_nom": "Liga",
+   "jour": "2026-12-13",
+   "date_confirmee": true,
+   "coup_d_envoi": "2026-12-13T17:30+00:00",
+   "domicile": {
+    "id": "real-sociedad",
+    "nom": "Real Sociedad",
+    "court": "R. Sociedad"
+   },
+   "exterieur": {
+    "id": "getafe",
+    "nom": "Getafe",
+    "court": "Getafe"
+   },
+   "score": [
+    2,
+    0
+   ],
+   "prevision": [
+    0.4978,
+    0.279,
+    0.2232
+   ]
+  },
+  {
+   "id": "LIGA:2026-27:real-madrid:osasuna",
+   "competition": "LIGA",
+   "competition_nom": "Liga",
+   "jour": "2026-12-13",
+   "date_confirmee": false,
+   "coup_d_envoi": null,
+   "domicile": {
+    "id": "real-madrid",
+    "nom": "Real Madrid",
+    "court": "Real Madrid"
+   },
+   "exterieur": {
+    "id": "osasuna",
+    "nom": "Osasuna",
+    "court": "Osasuna"
+   },
+   "score": [
+    5,
+    0
+   ],
+   "prevision": [
+    0.7448,
+    0.1662,
+    0.089
+   ]
+  },
+  {
+   "id": "LIGA:2026-27:levante:deportivo-alaves",
+   "competition": "LIGA",
+   "competition_nom": "Liga",
+   "jour": "2026-12-13",
+   "date_confirmee": false,
+   "coup_d_envoi": null,
+   "domicile": {
+    "id": "levante",
+    "nom": "Levante",
+    "court": "Levante"
+   },
+   "exterieur": {
+    "id": "deportivo-alaves",
+    "nom": "Alavés",
+    "court": "Alavés"
+   },
+   "score": [
+    3,
+    3
+   ],
+   "prevision": [
+    0.3921,
+    0.2672,
+    0.3408
+   ]
+  },
+  {
+   "id": "LIGA:2026-27:espanyol-barcelona:celta-vigo",
+   "competition": "LIGA",
+   "competition_nom": "Liga",
+   "jour": "2026-12-13",
+   "date_confirmee": false,
+   "coup_d_envoi": null,
+   "domicile": {
+    "id": "espanyol-barcelona",
+    "nom": "Espanyol Barcelone",
+    "court": "Espanyol"
+   },
+   "exterieur": {
+    "id": "celta-vigo",
+    "nom": "Celta Vigo",
+    "court": "Celta"
+   },
+   "score": [
+    1,
+    1
+   ],
+   "prevision": [
+    0.3769,
+    0.3033,
+    0.3198
+   ]
+  },
+  {
+   "id": "LIGA:2026-27:deportivo-la-coruna:athletic",
+   "competition": "LIGA",
+   "competition_nom": "Liga",
+   "jour": "2026-12-13",
+   "date_confirmee": true,
+   "coup_d_envoi": "2026-12-13T15:15+00:00",
+   "domicile": {
+    "id": "deportivo-la-coruna",
+    "nom": "La Corogne",
+    "court": "La Corogne"
+   },
+   "exterieur": {
+    "id": "athletic",
+    "nom": "Athletic Bilbao",
+    "court": "Athletic"
+   },
+   "score": [
+    1,
+    1
+   ],
+   "prevision": [
+    0.3153,
+    0.2776,
+    0.4071
+   ]
+  },
+  {
+   "id": "LIGA:2026-27:atletico-madrid:valencia",
+   "competition": "LIGA",
+   "competition_nom": "Liga",
+   "jour": "2026-12-13",
+   "date_confirmee": true,
+   "coup_d_envoi": "2026-12-13T13:00+00:00",
+   "domicile": {
+    "id": "atletico-madrid",
+    "nom": "Atlético de Madrid",
+    "court": "Atlético"
+   },
+   "exterieur": {
+    "id": "valencia",
+    "nom": "Valence",
+    "court": "Valence"
+   },
+   "score": [
+    2,
+    2
+   ],
+   "prevision": [
+    0.6325,
+    0.218,
+    0.1495
+   ]
+  },
+  {
+   "id": "L1:2026-27:rennais:monaco",
+   "competition": "L1",
+   "competition_nom": "Ligue 1",
+   "jour": "2026-12-13",
+   "date_confirmee": true,
+   "coup_d_envoi": "2026-12-13T16:15+00:00",
+   "domicile": {
+    "id": "rennais",
+    "nom": "Rennes",
+    "court": "Rennes"
+   },
+   "exterieur": {
+    "id": "monaco",
+    "nom": "Monaco",
+    "court": "Monaco"
+   },
+   "score": [
+    4,
+    2
+   ],
+   "prevision": [
+    0.4103,
+    0.2188,
+    0.3709
+   ]
+  },
+  {
+   "id": "L1:2026-27:lorient:lille",
+   "competition": "L1",
+   "competition_nom": "Ligue 1",
+   "jour": "2026-12-13",
+   "date_confirmee": true,
+   "coup_d_envoi": "2026-12-13T14:00+00:00",
+   "domicile": {
+    "id": "lorient",
+    "nom": "Lorient",
+    "court": "Lorient"
+   },
+   "exterieur": {
+    "id": "lille",
+    "nom": "Lille",
+    "court": "Lille"
+   },
+   "score": [
+    2,
+    0
+   ],
+   "prevision": [
+    0.3248,
+    0.3057,
+    0.3695
+   ]
+  },
+  {
+   "id": "PL:2026-27:manchester-city:chelsea",
+   "competition": "PL",
+   "competition_nom": "Premier League",
+   "jour": "2026-12-12",
+   "date_confirmee": true,
+   "coup_d_envoi": "2026-12-12T17:30+00:00",
+   "domicile": {
+    "id": "manchester-city",
+    "nom": "Manchester City",
+    "court": "Man. City"
+   },
+   "exterieur": {
+    "id": "chelsea",
+    "nom": "Chelsea",
+    "court": "Chelsea"
+   },
+   "score": [
+    3,
+    3
+   ],
+   "prevision": [
+    0.5796,
+    0.2218,
+    0.1986
+   ]
+  },
+  {
+   "id": "PL:2026-27:liverpool:leeds-united",
+   "competition": "PL",
+   "competition_nom": "Premier League",
+   "jour": "2026-12-12",
+   "date_confirmee": true,
+   "coup_d_envoi": "2026-12-12T15:00+00:00",
+   "domicile": {
+    "id": "liverpool",
+    "nom": "Liverpool",
+    "court": "Liverpool"
+   },
+   "exterieur": {
+    "id": "leeds-united",
+    "nom": "Leeds",
+    "court": "Leeds"
+   },
+   "score": [
+    0,
+    0
+   ],
+   "prevision": [
+    0.5395,
+    0.2557,
+    0.2048
+   ]
+  },
+  {
+   "id": "PL:2026-27:ipswich-town:newcastle-united",
+   "competition": "PL",
+   "competition_nom": "Premier League",
+   "jour": "2026-12-12",
+   "date_confirmee": true,
+   "coup_d_envoi": "2026-12-12T15:00+00:00",
+   "domicile": {
+    "id": "ipswich-town",
+    "nom": "Ipswich",
+    "court": "Ipswich"
+   },
+   "exterieur": {
+    "id": "newcastle-united",
+    "nom": "Newcastle",
+    "court": "Newcastle"
+   },
+   "score": [
+    0,
+    3
+   ],
+   "prevision": [
+    0.2581,
+    0.2385,
+    0.5034
+   ]
+  },
+  {
+   "id": "LIGA:2026-27:malaga:barcelona",
+   "competition": "LIGA",
+   "competition_nom": "Liga",
+   "jour": "2026-12-12",
+   "date_confirmee": true,
+   "coup_d_envoi": "2026-12-12T17:30+00:00",
+   "domicile": {
+    "id": "malaga",
+    "nom": "Malaga",
+    "court": "Malaga"
+   },
+   "exterieur": {
+    "id": "barcelona",
+    "nom": "FC Barcelone",
+    "court": "Barcelone"
+   },
+   "score": [
+    0,
+    6
+   ],
+   "prevision": [
+    0.0364,
+    0.0732,
+    0.8904
+   ]
+  },
+  {
+   "id": "L1:2026-27:nice:lens",
+   "competition": "L1",
+   "competition_nom": "Ligue 1",
+   "jour": "2026-12-12",
+   "date_confirmee": false,
+   "coup_d_envoi": null,
+   "domicile": {
+    "id": "nice",
+    "nom": "Nice",
+    "court": "Nice"
+   },
+   "exterieur": {
+    "id": "lens",
+    "nom": "Lens",
+    "court": "Lens"
+   },
+   "score": [
+    1,
+    2
+   ],
+   "prevision": [
+    0.3283,
+    0.2553,
+    0.4163
+   ]
+  },
+  {
+   "id": "L1:2026-27:le-havre:le-mans",
+   "competition": "L1",
+   "competition_nom": "Ligue 1",
+   "jour": "2026-12-12",
+   "date_confirmee": false,
+   "coup_d_envoi": null,
+   "domicile": {
+    "id": "le-havre",
+    "nom": "Le Havre",
+    "court": "Le Havre"
+   },
+   "exterieur": {
+    "id": "le-mans",
+    "nom": "Le Mans",
+    "court": "Le Mans"
+   },
+   "score": [
+    2,
+    0
+   ],
+   "prevision": [
+    0.3372,
+    0.2715,
+    0.3913
+   ]
+  },
+  {
+   "id": "L1:2026-27:brestois:troyes",
+   "competition": "L1",
+   "competition_nom": "Ligue 1",
+   "jour": "2026-12-12",
+   "date_confirmee": false,
+   "coup_d_envoi": null,
+   "domicile": {
+    "id": "brestois",
+    "nom": "Brest",
+    "court": "Brest"
+   },
+   "exterieur": {
+    "id": "troyes",
+    "nom": "Troyes",
+    "court": "Troyes"
+   },
+   "score": [
+    0,
+    1
+   ],
+   "prevision": [
+    0.5912,
+    0.223,
+    0.1858
+   ]
+  },
+  {
+   "id": "L1:2026-27:auxerre:toulouse",
+   "competition": "L1",
+   "competition_nom": "Ligue 1",
+   "jour": "2026-12-12",
+   "date_confirmee": false,
+   "coup_d_envoi": null,
+   "domicile": {
+    "id": "auxerre",
+    "nom": "Auxerre",
+    "court": "Auxerre"
+   },
+   "exterieur": {
+    "id": "toulouse",
+    "nom": "Toulouse",
+    "court": "Toulouse"
+   },
+   "score": [
+    1,
+    1
+   ],
+   "prevision": [
+    0.3305,
+    0.2736,
+    0.3959
+   ]
+  },
+  {
+   "id": "L1:2026-27:angers:strasbourg-alsace",
+   "competition": "L1",
+   "competition_nom": "Ligue 1",
+   "jour": "2026-12-12",
+   "date_confirmee": false,
+   "coup_d_envoi": null,
+   "domicile": {
+    "id": "angers",
+    "nom": "Angers",
+    "court": "Angers"
+   },
+   "exterieur": {
+    "id": "strasbourg-alsace",
+    "nom": "Strasbourg",
+    "court": "Strasbourg"
+   },
+   "score": [
+    1,
+    0
+   ],
+   "prevision": [
+    0.2365,
+    0.2421,
+    0.5214
+   ]
+  },
+  {
+   "id": "LIGA:2026-27:elche:sevilla",
+   "competition": "LIGA",
+   "competition_nom": "Liga",
+   "jour": "2026-12-11",
+   "date_confirmee": true,
+   "coup_d_envoi": "2026-12-11T20:00+00:00",
+   "domicile": {
+    "id": "elche",
+    "nom": "Elche",
+    "court": "Elche"
+   },
+   "exterieur": {
+    "id": "sevilla",
+    "nom": "FC Séville",
+    "court": "Séville"
+   },
+   "score": [
+    0,
+    0
+   ],
+   "prevision": [
+    0.4001,
+    0.2536,
+    0.3463
+   ]
+  }
+ ]
+}
